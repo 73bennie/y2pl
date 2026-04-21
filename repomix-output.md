@@ -1,0 +1,17877 @@
+This file is a merged representation of a subset of the codebase, containing files not matching ignore patterns, combined into a single document by Repomix.
+The content has been processed where content has been compressed (code blocks are separated by ⋮---- delimiter).
+
+# File Summary
+
+## Purpose
+This file contains a packed representation of a subset of the repository's contents that is considered the most important context.
+It is designed to be easily consumable by AI systems for analysis, code review,
+or other automated processes.
+
+## File Format
+The content is organized as follows:
+1. This summary section
+2. Repository information
+3. Directory structure
+4. Repository files (if enabled)
+5. Multiple file entries, each consisting of:
+  a. A header with the file path (## File: path/to/file)
+  b. The full contents of the file in a code block
+
+## Usage Guidelines
+- This file should be treated as read-only. Any changes should be made to the
+  original repository files, not this packed version.
+- When processing this file, use the file path to distinguish
+  between different files in the repository.
+- Be aware that this file may contain sensitive information. Handle it with
+  the same level of security as you would the original repository.
+
+## Notes
+- Some files may have been excluded based on .gitignore rules and Repomix's configuration
+- Binary files are not included in this packed representation. Please refer to the Repository Structure section for a complete list of file paths, including binary files
+- Files matching these patterns are excluded: data/logfile
+- Files matching patterns in .gitignore are excluded
+- Files matching default ignore patterns are excluded
+- Content has been compressed - code blocks are separated by ⋮---- delimiter
+- Files are sorted by Git change count (files with more changes are at the bottom)
+
+# Directory Structure
+```
+data/
+  bkp/
+    normalization-rules.tsv.bkp
+  errors.txt
+  normalization-rules.tsv
+  playlist-genres.txt
+  plist.txt
+  spotify-api.txt
+lib/
+  bkp/
+    normalize-lib.sh.bkp
+  bootstrap.sh
+  common.sh
+  config.sh
+  download-db.sh
+  download-genre.sh
+  download-lib.sh
+  download-tagging.sh
+  download-ui.sh
+  functions.sh
+  metadata-old.sh
+  metadata.sh
+  normalize-lib.sh
+  ytplm_sanitize.awk
+tools/
+  bkp/
+    apply-normalization-rules.sh.bkp
+    rebuild-metadata.db.sh.bkp
+  apply-normalization-rules.sh
+  backfill-genres.sh
+  build-tracksOnDisk-db.sh
+  check-album-paths.sh
+  check-artist-paths-v2.sh
+  check-artist-paths.sh
+  check-track-paths.sh
+  harvest-unexpected-playlist-urls.sh
+  missing-tracks.txt
+  rebuild-metadata.db.sh
+  rebuild.sh
+  reconcile-opus-names.sh
+.gitignore
+check-album-opus-tags-vs-db.sh
+check-opus-tags-vs-db.sh
+download.sh
+fetch-download.sh
+fix-problem-albums.sh
+get-metadata.sh
+menu
+normalize.sh
+old-2-check-opus-tags-vs-db.sh
+old-3-check-opus-tags-vs-db.sh
+old-check-opus-tags-vs-db.sh
+problem-albums.queue
+rebuild-music2.sh
+renameThese.txt
+repomix-output.compressed.xml
+scan-problem-albums.sh
+test.txt
+```
+
+# Files
+
+## File: repomix-output.compressed.xml
+```xml
+This file is a merged representation of a subset of the codebase, containing files not matching ignore patterns, combined into a single document by Repomix.
+The content has been processed where content has been compressed (code blocks are separated by ⋮---- delimiter).
+
+<file_summary>
+This section contains a summary of this file.
+
+<purpose>
+This file contains a packed representation of a subset of the repository's contents that is considered the most important context.
+It is designed to be easily consumable by AI systems for analysis, code review,
+or other automated processes.
+</purpose>
+
+<file_format>
+The content is organized as follows:
+1. This summary section
+2. Repository information
+3. Directory structure
+4. Repository files (if enabled)
+5. Multiple file entries, each consisting of:
+  - File path as an attribute
+  - Full contents of the file
+</file_format>
+
+<usage_guidelines>
+- This file should be treated as read-only. Any changes should be made to the
+  original repository files, not this packed version.
+- When processing this file, use the file path to distinguish
+  between different files in the repository.
+- Be aware that this file may contain sensitive information. Handle it with
+  the same level of security as you would the original repository.
+</usage_guidelines>
+
+<notes>
+- Some files may have been excluded based on .gitignore rules and Repomix's configuration
+- Binary files are not included in this packed representation. Please refer to the Repository Structure section for a complete list of file paths, including binary files
+- Files matching these patterns are excluded: data/logfile
+- Files matching patterns in .gitignore are excluded
+- Files matching default ignore patterns are excluded
+- Content has been compressed - code blocks are separated by ⋮---- delimiter
+- Files are sorted by Git change count (files with more changes are at the bottom)
+</notes>
+
+</file_summary>
+
+<directory_structure>
+data/
+  bkp/
+    normalization-rules.tsv.bkp
+  errors.txt
+  normalization-rules.tsv
+  playlist-genres.txt
+  plist.txt
+  spotify-api.txt
+lib/
+  bkp/
+    normalize-lib.sh.bkp
+  bootstrap.sh
+  common.sh
+  config.sh
+  download-db.sh
+  download-genre.sh
+  download-lib.sh
+  download-tagging.sh
+  download-ui.sh
+  functions.sh
+  metadata-old.sh
+  metadata.sh
+  normalize-lib.sh
+  ytplm_sanitize.awk
+tools/
+  bkp/
+    apply-normalization-rules.sh.bkp
+    rebuild-metadata.db.sh.bkp
+  apply-normalization-rules.sh
+  backfill-genres.sh
+  build-tracksOnDisk-db.sh
+  check-album-paths.sh
+  check-artist-paths-v2.sh
+  check-artist-paths.sh
+  check-track-paths.sh
+  harvest-unexpected-playlist-urls.sh
+  missing-tracks.txt
+  rebuild-metadata.db.sh
+  rebuild.sh
+  reconcile-opus-names.sh
+.gitignore
+check-album-opus-tags-vs-db.sh
+check-opus-tags-vs-db.sh
+download.sh
+fetch-download.sh
+fix-problem-albums.sh
+get-metadata.sh
+menu
+normalize.sh
+old-2-check-opus-tags-vs-db.sh
+old-3-check-opus-tags-vs-db.sh
+old-check-opus-tags-vs-db.sh
+problem-albums.queue
+rebuild-music2.sh
+renameThese.txt
+scan-problem-albums.sh
+test.txt
+</directory_structure>
+
+<files>
+This section contains the contents of the repository's files.
+
+<file path="data/bkp/normalization-rules.tsv.bkp">
+playlist_id|library_artist|library_album
+PLAu_Y6V7IbIcZ-aQrckrjC67t77ekI--P|Bluerunners|Bluerunners
+OLAK5uy_k4ftkHx5Gd7uZ1m3m-Tb16LKiwsuJ-4pY|The Black Crowes|Happiness Bastards
+OLAK5uy_k5TQ1P3EgIgG3ZA0Qqjr2-YKhoV3Awkks|John Lennon|John Lennon in Jazz
+OLAK5uy_k6n1I9dhpaX5o1BVQwc_4RrWj4AdJjpgM|John Lennon|Sometime In New York City
+OLAK5uy_kD_T0zCQRM413uCb9grK6kzRLWq3E5hOs|Prince|The Hits 2
+OLAK5uy_kIvQvfpDjY0m9CFceIIVq90my_i-UlJW4|Tom Petty And The Heartbreakers|Pack Up The Plantation: Live!
+OLAK5uy_kMYUf67KBKajdfVs1yLtSmN1ZpKo-hPFQ|Bonnie Raitt|Road Tested
+OLAK5uy_kQdrECE-ozwNQzDlLQT2vsgVQp8DfHElE|Miles Davis|Kind Of Blue
+OLAK5uy_kZooKkh-Lb77Hy3yzX0D9xz9JkFkpNbME|Motown|Hitsville USA
+OLAK5uy_ksQwLFsgGKre9GMXQSDVz5g2nyduEwvOQ|Ozzy Osbourne|No More Tears (30th Anniversary Expanded Edition)
+OLAK5uy_kbNnLNPcv2u6DieeCum5qb3V-SdGKfSgo|The Rolling Stones|Hackney Diamonds
+OLAK5uy_kdrB_rMjfQs5GPH6ZJW-ZypUd3MAuEhHk|Willie Nelson|Greatest Hits (& Some That Will Be)
+OLAK5uy_kjYlAtRb2Qw6zw9PRXoZJH6I1O-lqy6v0|Black Flag|The First Four Years
+OLAK5uy_kjarqu6U5bZTMfN9Ujv7NWddOVxMdUBqE|Black Flag|My War
+OLAK5uy_kkt1I7Hk5rLiRSWPSVyKi9cIBup9VFG4Q|David Allan Coe|The Essential David Allan Coe
+OLAK5uy_klevBMgxMePyY1P8DscOlTkWIa7gUf1mc|The Black Crowes|Warpaint
+OLAK5uy_kmOhQd3NCpXY4Grg7QK_3SZSaVjyx1ZHA|Elton John|Tumbleweed Connection
+OLAK5uy_kmSk6_uxmKKhJEPXwx9Js7V8h6DOsfQfY|Motorhead|Motorhead
+OLAK5uy_kpLyJAg74RdANHwB2VZBzGQf5nUlaxFFY|Black Flag|Slip It In
+OLAK5uy_ksDoX0IMBEvkV82BosJpfbkdugjWd7MkE|Elvis Costello|North
+OLAK5uy_kt9c4Zzw5ATPgd37LvPJkONkYL-QQBAIk|Minutemen|Double Nickels on the Dime
+OLAK5uy_kvvMQ2mdkMKoxl7osF-x0rqPfpZg058pg|The Pretenders|Pretenders
+OLAK5uy_kzO4h4S6E5iMeJltMnIufj5WLzYh3YM6Q|Badgerino|Psychedelic Blues Covers
+OLAK5uy_l5TVNATbFQoCOdE83BGKxsmNR1v6-iOug|John Mellencamp|Scarecrow
+OLAK5uy_l6Q4-PMK3jpIi4sVx11CsdzIdoDSvtgUg|Edie Brickell|Hunter and the Dog Star
+OLAK5uy_l8lPd6dtzAJOZAgYGRRH0E-Gpw2lzb554|Minutemen|What Makes a Man Start Fires
+</file>
+
+<file path="data/errors.txt">
+wal
+</file>
+
+<file path="data/normalization-rules.tsv">
+playlist_id|artist|album
+PLAu_Y6V7IbIcZ-aQrckrjC67t77ekI--P|bluerunners|bluerunners
+PLvpYo_2ILJrwu5ccBynJ-umjVwgqi-Oqa|metallica|and justice for jason
+PLLqHvCY0wW0s34Ksj3fTwdwVzZFKovWZ8|the beatles|full albums in mono
+PLuRfAMqRDX-ZQjRZ-r1gv2W58NLVetThF|the beatles|mono masters
+PLuRfAMqRDX-a4i_gYKLPPScfhyW7E4ROC|the beatles|the beatles in mono
+OLAK5uy_nlKGiuSIRlQ6FG-uqLMlYk3rPC5HIt8yw|WingS|WinGsPan
+</file>
+
+<file path="data/playlist-genres.txt">
+OLAK5uy_k0gfN9Dv56gM2tqobucrSw5DWY2zeszl0|
+OLAK5uy_k0iZf7vsCq1vMLTR2oGYjKBHGh7nH9Eis|progressive rock
+OLAK5uy_k0N28ttgCjdEqyy02W7h0v1Kg78hs9AnM|60s
+OLAK5uy_k0_Xh7KGER1bueFffcZA9oFpWI6FA_cws|
+OLAK5uy_k29gB0WNbYN6jXzabBljTBqVb4LWB7CI8|
+OLAK5uy_k2Af-xmTCmUcdqgfwkim_7Qqz4OHVVVpA|country
+OLAK5uy_k2IGS4v_Qk0BMwu803Ar8dgC9IRr1eEXc|heavy metal
+OLAK5uy_k2xMJGlq0qobYSxMFIh0en3VKJJXp3k3g|heavy metal
+OLAK5uy_k3CV9Z9Nd0AXjXHYVU2cYpGpG6EReiHAY|progressive rock
+OLAK5uy_k3EChYtrHBdpK08w_ub-xkk7RhJtdTDds|heavy metal
+OLAK5uy_k3eeaTNdPpwG8mFKNSNhNhX4RNAa-55nc|heavy metal
+OLAK5uy_k3ZTak5Mcvdtxq02BCxN3v4z2Fgp0Ij_Q|soul
+OLAK5uy_k426cnT4CG8q80oaphmtIwHQTKqv6wvbo|rock
+OLAK5uy_k4bwalTX-iwYNPWLioyZOjLFtfoSu2nv8|rock
+OLAK5uy_k4ftkHx5Gd7uZ1m3m-Tb16LKiwsuJ-4pY|
+OLAK5uy_k5pf3m3GdhpBee1jeIwh5_IjLE_poqeCA|
+OLAK5uy_k5pzN9U-lJgenxRhwP0y-Cwmy_esolnzk|hard rock
+OLAK5uy_k5TQ1P3EgIgG3ZA0Qqjr2-YKhoV3Awkks|
+OLAK5uy_k6DHdfZd_y-IM51r33fR9xL7pL1x6MuEo|rock
+OLAK5uy_k6DQIzfcQ94K-SZ2nlQicUOafxFeTCRaQ|progressive rock
+OLAK5uy_k6n1I9dhpaX5o1BVQwc_4RrWj4AdJjpgM|
+OLAK5uy_k6n1I9dhpaX5o1BVQwc_4RrWj4AdJjpgM|john lennon
+OLAK5uy_k6xkcPFZlo0JEPkumMjojUL6KoCMho3N4|zappa
+OLAK5uy_k6XYxSwB24rwY5ekZAUMedS7bXeQK72KE|70s
+OLAK5uy_k7EoPeNS9DwvuEyj3xXEH2OF-Alibn9fI|thrash metal
+OLAK5uy_k7nNzka5c9hg6tmtQSxe1QmdSlDRj6Y4E|
+OLAK5uy_k7ylnJx506ySWdZ2r0r2JYbffwVYVSvEo|country
+OLAK5uy_k83LnktoK-oaQTewclmEpN03Vmpb_TKhc|
+OLAK5uy_k8cDZerhuv_CHXLnWwmMropbtgUvLuQNs|1975
+OLAK5uy_k9_2x-CvYa00OAdQzOaWttiyMlA_QOxqk|hard rock
+OLAK5uy_k9b5_yJ08Vt8sVR4YXCd2TDWW5yIFk00o|rock
+OLAK5uy_k9RN8DufONinhbetlKhqXoZ_6lFpEz-NA|soul
+OLAK5uy_k9ysaCFUMMFKLKOT4AYanElpK3GLR4SO0|classic rock
+OLAK5uy_k9-ZhyB92Te_8yKPw6kgz4pxv_I2I6sDI|new wave
+OLAK5uy_kagQ05SsQ8MQpJzCyOmmcwSzpALCf_86M|rock
+OLAK5uy_kaoQovbvTr-LX0doHI5bl6keF5Nd81E-Y|
+OLAK5uy_kb4Anb5fee1qsOp0pHkIoN2-XsQmHcj3M|art rock
+OLAK5uy_kBeH46xYcGZhofOtWQG2Ug_ZWLPkz5mqw|hard rock
+OLAK5uy_kBn3RHxq1iHLF0cuGjuqoVhRlLpaIY3Zc|classic rock
+OLAK5uy_kbNnLNPcv2u6DieeCum5qb3V-SdGKfSgo|
+OLAK5uy_kbNnLNPcv2u6DieeCum5qb3V-SdGKfSgo|blues rock
+OLAK5uy_k_bRIGv5-r_sxDmmTu-JnivN-aXCn1nRg|cover
+OLAK5uy_kbVNzIsyqha_GSv8CYOCIuCIZltV5Apr4|1978
+OLAK5uy_kCFyTpqoxRbaqe3JJ4CMERagtAmGMyORI|rock
+OLAK5uy_kchEQX6Umfz-ZQ0F16uzfHWhBTiyFHSek|reggae
+OLAK5uy_kCoHT5U0FINFd64LT0o2BDbipda1fPYtE|classic rock
+OLAK5uy_kcqLxDCEFuUX9_Rvh5jurfs1yh2yp7T7c|blues rock
+OLAK5uy_kcVOKl6kTpD0O9IxnRB9V9oj6NXsXpcS0|ycdtosa
+OLAK5uy_kD0zJnWpTI9OmMe1cbVjJR01QZQhbIQwI|southern rock
+OLAK5uy_kD-jD_AcErp3xrD4-fwRblxx5k0fjl4v8|alternative rock
+OLAK5uy_kdrB_rMjfQs5GPH6ZJW-ZypUd3MAuEhHk|
+OLAK5uy_kdrB_rMjfQs5GPH6ZJW-ZypUd3MAuEhHk|country
+OLAK5uy_kD_T0zCQRM413uCb9grK6kzRLWq3E5hOs|
+OLAK5uy_kD_T0zCQRM413uCb9grK6kzRLWq3E5hOs|funk
+OLAK5uy_kdzBDJnZy4Utd2MEVjtYHBtGvZXia3x1A|blues rock
+OLAK5uy_kEq35sdv03UabwLVcLRHHksbFoQrT79mE|rock
+OLAK5uy_keqT6PR9wJuSmtrD12vtr_4MaZLMEjAIw|classic rock
+OLAK5uy_keVPaeBfSVyA7L-XV1_jwbxUBXV18asV4|classic rock
+OLAK5uy_keWoQUGetv5n5E7f2Zrg36XPMeLcKNXl4|punk
+OLAK5uy_keYKTqaf5aK0b524biizplBP9B0LdXWu0|hard rock
+OLAK5uy_kF1tSkfCPi6KlOPP3zFX_lmtyYljh-UI4|19731221
+OLAK5uy_kf6RHys1xNrhy9Ml2mC0inmh7aKs5IF1Y|
+OLAK5uy_kFPkBcUCUuulw0SizfN76f4nWpT9-rC9Y|hard rock
+OLAK5uy_kfU_RqNLVWT34nLv5siYiOpR_WdnD0-2E|covers
+OLAK5uy_kFWZs2ZO2r9ziIQGQro8UcbbXntwKKeXM|alternative rock
+OLAK5uy_kg1KzZektfalMGXrqJ9JHjWGnLlZw26uk|hard rock
+OLAK5uy_kgBdKqHRKIY5H955PK3vHldkf-7jDoaGM|rock
+OLAK5uy_kgCtUHo22K1suEgDIhU1HV2PSY80UKztY|soul
+OLAK5uy_kgToHv9eG73Qpdj-KS2zxytdSjJgKuOAg|2013
+OLAK5uy_kGtT0ha1q6Wkw6d6r9zKr1DRoJBP43cDY|80s
+OLAK5uy_kHEoXoGzDlGV8yfCBV5LZWQ8NTixajnvA|alt-country
+OLAK5uy_kHqKBd_z4X-Q9hLeX-Xzd1Juhqf2WqyVM|funk
+OLAK5uy_khrjVieGs3OZAo9feb5vAcV_yNnmtEzIQ|folk
+OLAK5uy_khSutEqk2ajAqCnJXjh7hIlzDqZTy_Br8|70s
+OLAK5uy_khWlApljMD_HuqnXTnQ85P4fGeUYMfZwo|classic rock
+OLAK5uy_khXK7KbblH9w8Zo5Zvwo3fofDH4AOAPSo|1992
+OLAK5uy_khXl-cDz4iVmOZ_TrVPV7YSi2rznVM2zE|soundtrack
+OLAK5uy_khyHk48SgDrcWCvu_KGFWZowUKf5lMOLY|glam rock
+OLAK5uy_ki0_erVsB4F7PQxgU3cls0dNSeRXocjCc|country
+OLAK5uy_kI3Tm2L8DXgnJ2qmvEoDOgONoMSlPzYTs|80s
+OLAK5uy_ki4CcAmh2YmIwFlnkkQbci4hgeNjbCTc8|country
+OLAK5uy_kIbOox9RytA3KmYwpZarSqqMuCBBBPoPI|hard rock
+OLAK5uy_kiHew0Nj9ww0dsaBdvymKukKGnXS59-_w|blues rock
+OLAK5uy_kImXj3ZAx51xGZkDg0ckBkOSGDteudxBk|christmas
+OLAK5uy_kIvQvfpDjY0m9CFceIIVq90my_i-UlJW4|
+OLAK5uy_kIvQvfpDjY0m9CFceIIVq90my_i-UlJW4|classic rock
+OLAK5uy_kIwnt2yUlsWb01S_iB_z9Gt_96tnut7Kw|
+OLAK5uy_kiyNpybro_snrUqF4hQ6dU0Q4NjHphkRw|christmas
+OLAK5uy_kIzCuwkECvcJgM0awvX4ACzkt3EvPydqI|progressive rock
+OLAK5uy_kjarqu6U5bZTMfN9Ujv7NWddOVxMdUBqE|
+OLAK5uy_kJEfOW8A1Js3Jy5R1csK6JlzqJZ5y9Zbg|hard rock
+OLAK5uy_kjYlAtRb2Qw6zw9PRXoZJH6I1O-lqy6v0|
+OLAK5uy_kJzHkEWEyBRGneZbEMRuwyid5M6fsyG-M|classic rock
+OLAK5uy_kk2yyO0of3EkFtWNquTeyXQm1Anugk0uQ|punk
+OLAK5uy_kKb13NwE5i0J04VZnfJIwmwgqG1rIBIg8|jazz
+OLAK5uy_kKg6HBIxhrZ7W9OGaMoAFREGLXOuxYVC8|
+OLAK5uy_kKI9nyjBB-K98YGh4IBnhbUG1QgBt8Obk|alternative
+OLAK5uy_kKisVJMcbhLEgrDw4ixoyr3lwB0-YBu9M|best new reissues
+OLAK5uy_kKQiQsogza8hCBmXmMr1pXBkZG9b9KaaY|rock
+OLAK5uy_kkt1I7Hk5rLiRSWPSVyKi9cIBup9VFG4Q|
+OLAK5uy_kkt1I7Hk5rLiRSWPSVyKi9cIBup9VFG4Q|country
+OLAK5uy_kKzmiwGsUH5BhqqgOfHDefQWiixN1q2EQ|progressive metal
+OLAK5uy_klevBMgxMePyY1P8DscOlTkWIa7gUf1mc|
+OLAK5uy_kLlK1R7ZFo96xsoRYAim3DyZDdG5faGmE|pop
+OLAK5uy_kLphbZs1ntyeiWP1sxka8yixfN7d2pDc8|
+OLAK5uy_klU9jB4SMO5SqEyFazPAVbDek2j0JVQxY|progressive rock
+OLAK5uy_kLVt5ClEGoKSgwu-sfPJ10dHCgZg9Eh10|1969
+OLAK5uy_klxWDedbSRqgjGzYYSvyq3KdHY1wbTt_U|glam rock
+OLAK5uy_km0pQRQlIvL23JQi4ytajSxs-mXdvXLO8|classic rock
+OLAK5uy_kMHNxLGpo4NxdhX6syKMEIDM0SmiR_cmo|blues
+OLAK5uy_kMIyGpXvjXzolKe-l03jBEYeAsJSpq7cw|progressive rock
+OLAK5uy_kMn5xWxiCoNjKCFgYZeNVvzbdTRPu3QEk|
+OLAK5uy_kmOhQd3NCpXY4Grg7QK_3SZSaVjyx1ZHA|
+OLAK5uy_kmOhQd3NCpXY4Grg7QK_3SZSaVjyx1ZHA|elton john
+OLAK5uy_kmOkE8sVdkfkKd_rDGwtK5EEXiCiPMF9o|classic rock
+OLAK5uy_kmSk6_uxmKKhJEPXwx9Js7V8h6DOsfQfY|
+OLAK5uy_kmszdTaX5IPeJbLbV5qUN4LB4OCZRBXY8|punk
+OLAK5uy_kMyT0K6BvbRzpwuy59YBLdvshPJyeJhBY|rock
+OLAK5uy_kMYUf67KBKajdfVs1yLtSmN1ZpKo-hPFQ|
+OLAK5uy_kMYUf67KBKajdfVs1yLtSmN1ZpKo-hPFQ|blues rock
+OLAK5uy_kN7LnIV4Cx6m2fby70GIDF1eZjyzxCBfQ|classic rock
+OLAK5uy_knAeAwrGnA2jt-8rQdTItV6mpnB3ytyKg|
+OLAK5uy_kNANFuHzr_3bZH3S5aXxOT4X1ouKnjY4k|classic rock
+OLAK5uy_kndOdg7qYSgwaz6fSrAD_V19pIFY1IhnM|thrash metal
+OLAK5uy_kN_eOO1v_gvMqxxN3hEVl3cG9Ky7TkBkc|country
+OLAK5uy_kNgILgPamHVtH6ViimWURgA-xQWaSL3_4|progressive metal
+OLAK5uy_kNH5_0dq0SINuzQFBDRKoCCcO0aTcGxoo|rock
+OLAK5uy_knhaXYOzWbFWvs5LMj3gJBy1mYNoCDkHE|
+OLAK5uy_knIlPHJfSPB1IRisWphNq07FHLukcLOCg|rock
+OLAK5uy_knL2ghZiZSi7x3MmQXj7ztT9xIRhVNYnU|grunge
+OLAK5uy_kNvKgLcw0FDc5Z8PeUjY1nm79v_8UmsH4|grunge
+OLAK5uy_kOE9ITaROONkCzsqNfQvzQ42-aB9BDfdw|
+OLAK5uy_kojS0C3l6gUvDaGXWmRH8_lYvIyfvVk_M|post-punk
+OLAK5uy_kOr4-fO2SdJ2W-SbK2fJ2qz_JK97XMm3g|grunge
+OLAK5uy_kozaitB4Phd0USTgxXmXUOljGh5_oiKEQ|
+OLAK5uy_kPj-T7Je8Gi6II4NvNq4LFmhDJhKObVy8|hard rock
+OLAK5uy_kpKwA3SP20ORU9oBNyG_rETXhgpjpblHs|
+OLAK5uy_kpLyJAg74RdANHwB2VZBzGQf5nUlaxFFY|
+OLAK5uy_kQdrECE-ozwNQzDlLQT2vsgVQp8DfHElE|
+OLAK5uy_kQdrECE-ozwNQzDlLQT2vsgVQp8DfHElE|jazz
+OLAK5uy_kQDTosvXUaAbu4fxXkkfWx_rOsNg6iR9E|blues rock
+OLAK5uy_kqF9F8pTNDZKZ6Rhz9I0eEiVwr0QjWPSw|progressive rock
+OLAK5uy_kQXpKyItmIHaMppZYVYwQf93kWTKRBJsU|new wave
+OLAK5uy_kQY8qgFIwQj7c88qgCIRgPF0JcjlGuFHE|1980
+OLAK5uy_krtGKMzfNPdEtbDNnmpyWttAMXSRpDtAQ|
+OLAK5uy_ks6Tmwa2Nu9V4Oie7s9F90-Lw4hYx2oXE|blues
+OLAK5uy_ksDoX0IMBEvkV82BosJpfbkdugjWd7MkE|
+OLAK5uy_ksDoX0IMBEvkV82BosJpfbkdugjWd7MkE|opelmelange
+OLAK5uy_kSgM5dzdvSBrY6kD9dx396t1ms08HvpM8|progressive rock
+OLAK5uy_ksQwLFsgGKre9GMXQSDVz5g2nyduEwvOQ|
+OLAK5uy_ksQwLFsgGKre9GMXQSDVz5g2nyduEwvOQ|heavy metal
+OLAK5uy_ksTfZWvyak68vBorwY-4_7WAGEuIkt92I|
+OLAK5uy_kSxA3IV3xpP1jCo4iNFKPLcaA8trAJGf0|60s
+OLAK5uy_ksxDdqa18SAotMAInqbvsE4Z4sPS_bDE8|1965
+OLAK5uy_kT4WsarfRaytnvA8aSj-Wq-JtcFN8JQyc|jazz
+OLAK5uy_kt69CfsTXgg1Bh61F-wdL0pdyMeeMAhcM|soul
+OLAK5uy_kt9c4Zzw5ATPgd37LvPJkONkYL-QQBAIk|
+OLAK5uy_kucQtk6X-_IdJ8vF0ABF5AchcM45K9efw|classic rock
+OLAK5uy_kUEc5xIdhqaiYLksdRtedB-6fSCxN06RQ|female vocalists
+OLAK5uy_kUIbl1Rp9UVmAqjoB7kZ85SWA61C-2rFs|progressive rock
+OLAK5uy_kunInnOpcKECWIBQGB0Qj6ZjquxDvfckg|
+OLAK5uy_kupcx3348L6ZzmZ-iYWTxog8RAoE0HR3A|classic rock
+OLAK5uy_kUskD6rnSs7KST66vOiWShLIJFamUB6ao|rock
+OLAK5uy_kuW7_dQz4fQv7e3wvQhsjbhYQIl2aF_NM|blues
+OLAK5uy_kv0B7MbmcuYOCQNPPhFwldndq7lEzN8wM|jazz
+OLAK5uy_kV46z21hKQdr-gQuUi-a3fA8BEfKmV61o|jazz rock
+OLAK5uy_kv4BkqFGrloB1NmhcGZMqyr2xp8RcSEB4|stoner rock
+OLAK5uy_kV93Y4QRzNYIFVNo83unlOX0U6T-Ux96k|country
+OLAK5uy_kVH4y-mWuX0UlJi2rQXDPxVHCee_eaA-k|female vocalists
+OLAK5uy_kvpUWhdcqiofjNmwnO7bfVlGDCcfsPGD4|
+OLAK5uy_kvvMQ2mdkMKoxl7osF-x0rqPfpZg058pg|
+OLAK5uy_kvvMQ2mdkMKoxl7osF-x0rqPfpZg058pg|new wave
+OLAK5uy_kW6F6fOt6wx-2JEBS20wvIUvjj6I2T0Mw|punk
+OLAK5uy_kw8rDAlIt5yGYp_bQlG1TLeD1NdePx9lo|hard rock
+OLAK5uy_kwHm7IYsHPYkH7jgJx6nx0NSvHLUybCVA|britpop
+OLAK5uy_kWOD5SIti5T9SnlycbgjbscENvJdsx2G0|female vocalists
+OLAK5uy_kwsC8S1zlLwYatugOScASIq458rEzS41Y|progressive rock
+OLAK5uy_kxBXANIDGPDv0b8ksyn1dDXn4aW1rWrdU|rock
+OLAK5uy_kxIFMg46LgPgPliGiTfn1Cjueb9yevHcI|60s
+OLAK5uy_kxk_lSv8ZOf-eZeqp627XdaEIOozc34Ec|60s
+OLAK5uy_kXqhyDIzuZJ9AL1FOjZk6gIE4o9ML5yeM|rock
+OLAK5uy_kY0DJKFka21mSIJrfWtTsErTnNeYvK8rA|heavy metal
+OLAK5uy_kYAAiz3XE0ss55bgZ9d1v5Tzqr6vvyRVo|heavy metal
+OLAK5uy_ky-ihvTuvMxTWOsW_ICT6ZQQgqU62NrTA|grunge
+OLAK5uy_kYMuqmwf_9mUwTm_gq41qnVr6lehi8W3o|
+OLAK5uy_kynAU1oQ9BgUqD1N9TujSDfcwA_s_dfK0|psychedelic rock
+OLAK5uy_kYu4TXksHDwoN11ncCodJM_gw-nqtmwn0|ycdtosa
+OLAK5uy_kz0J7csz9OTpLf6xN7qvsSZiSU9KcH1Xc|rock
+OLAK5uy_kZ6OR6OP9f1CdUy6GYkV9iYApnxr3eoGA|ambient
+OLAK5uy_kzeFzqprHkQM8-VhF8ZfdnXbXa90yoyvM|alternative rock
+OLAK5uy_kzJn69CejR-_vwm7mYt-QSzxeyiR-X0pI|classic rock
+OLAK5uy_kzkAUUUf7oxsCGOOMmfxMzBUTbUG0jIf0|alt-country
+OLAK5uy_kZLU0R3GFbJ1_87WIRSDYUu93L3ZViBu4|rock
+OLAK5uy_kzO4h4S6E5iMeJltMnIufj5WLzYh3YM6Q|
+OLAK5uy_kzOf9h56AtPeb02WftExUrxLWwc2LGlmo|jazz fusion
+OLAK5uy_kZooKkh-Lb77Hy3yzX0D9xz9JkFkpNbME|
+OLAK5uy_kZooKkh-Lb77Hy3yzX0D9xz9JkFkpNbME|the contours
+OLAK5uy_kZSE_SIuIp2MM6gf6p4ybazfLlqKX9vkE|experimental
+OLAK5uy_l0Nk0p9e2YptXqZz0MeGG13yGijONsKyk|classic rock
+OLAK5uy_l1NsSbjWZJTpuuRUctsKKd56vxOENrXMI|
+OLAK5uy_l2Pn2Sj5gbWaJ6TLOvZB8m4bBqSWajwAE|
+OLAK5uy_l33lV-pSSSn7IHoVBPYrblCO9mLI5ICVc|grunge
+OLAK5uy_l36dm0tsMgF_IV0ML8GjhSiX2GgglsA2E|hard rock
+OLAK5uy_l3Iw5bEiF8yqp47G59JlDBiSoanRALAXU|
+OLAK5uy_l3yCl4IOFKJ4vpj2jl6_gL3gZQOJPVP3w|rock
+OLAK5uy_l4hf_VRlD_teeL0xTUaH5gcf_0c_KO2oI|funk
+OLAK5uy_l5TVNATbFQoCOdE83BGKxsmNR1v6-iOug|
+OLAK5uy_l5TVNATbFQoCOdE83BGKxsmNR1v6-iOug|rock
+OLAK5uy_l5wUff32bitKYLH3DySXAjJ1D0G0lnJt4|latin
+OLAK5uy_l67o4oCkkTkhemg_cyZskVVv0XyOjZOIo|female vocalists
+OLAK5uy_l6a4oOu9fMEduILEcZIPv4P9l5D3gWTHo|hard rock
+OLAK5uy_l6J0IYQQ9zTbh_teJb7GYlx9T1nUKIyro|progressive rock
+OLAK5uy_l6Q4-PMK3jpIi4sVx11CsdzIdoDSvtgUg|
+OLAK5uy_l6qkzXKoUosWEzwpoEMk5MXszeG5z8hgw|psychedelic rock
+OLAK5uy_l8-G6hpZizryG-0_cSw-OpM31xeK-ZE9E|country
+OLAK5uy_l8lPd6dtzAJOZAgYGRRH0E-Gpw2lzb554|
+OLAK5uy_l8RKJfva67-Mch_gbOW4L-44g-S23UfZk|grunge
+OLAK5uy_l8vqOyheJ7cTWMxaOOPGBnceUaGRTIsgo|thrash metal
+OLAK5uy_l917qR4IwrYiDXKrLOYFgy6xm3sucOMTw|classic rock
+OLAK5uy_l91ZsrgK4Gvn-mXCity7SjLGWtHChZtB4|rock
+OLAK5uy_l9CRP7Wu2dQJNkSnGhKnikYwHwKLI3JO8|
+OLAK5uy_l9CRP7Wu2dQJNkSnGhKnikYwHwKLI3JO8|80s
+OLAK5uy_lA0kWh6Mkkj3mZhzV0vJ429vsjwmBzF_Y|progressive metal
+OLAK5uy_la3SlVKmeEMaTaSjkA1gZMjf1I3cF2x5o|80s
+OLAK5uy_lA8BT2pGn1uyL21AF_m2kxz17tsGcjZWI|blues
+OLAK5uy_lAAvxX4j9gsleHYGMauqu9NJETwiYR0FM|2003
+OLAK5uy_lAdyeErsKKmnJbxjrZW58jvVgKIt34HfE|tdhassociation
+OLAK5uy_lAfntKnDoESPIyOlo06thePfhfE8YrBf4|grunge
+OLAK5uy_lAhJ7nZt6ne3Tw3eG_y36X1xZLb--5N0g|classic rock
+OLAK5uy_lamQx0oSRDVKz7lLbwieBeBFGFEnXaKBk|
+OLAK5uy_lAmxF4_3NcwdErQCVL4lrhBwBa6Srzcdc|progressive rock
+OLAK5uy_lAsfq9CsdKxYHgIPuTQtyIZw_r38prpWs|progressive rock
+OLAK5uy_laTrfJPzy17ZokLNIuq7U79bhIK_OJdho|ambient
+OLAK5uy_lB37BzkW5_zrKhhazQmrn5J4JlPqA2Ckk|1987
+OLAK5uy_lb7YNh-cPHZnacF4gw_iVI29IZ01yv_3Y|
+OLAK5uy_lb7YNh-cPHZnacF4gw_iVI29IZ01yv_3Y|bossa nova
+OLAK5uy_lBeJPOZTQP5v0jK0KMSecV28c9l2-Pllk|grunge
+OLAK5uy_lBEUTh4nphUo59M4wD5jKtaXdMVZJJbxE|90s
+OLAK5uy_lbOpMMxw8R_c4rEUx7dUhselux-958NXg|classic rock
+OLAK5uy_lbp-A5S0NszcJ-lXiTsvfESsTKB6QVGEk|punk rock
+OLAK5uy_lBQbb9yRPtpLV0hp3QRHNiix0hbIvWGZI|1969
+OLAK5uy_l_b-W_ss_19Cy7L9BrZuv1vS0VUzhFlaU|
+OLAK5uy_l_b-W_ss_19Cy7L9BrZuv1vS0VUzhFlaU|jazz
+OLAK5uy_lc4VneYj0pzEUYrnPkpdiPDbD7jQGFG7Q|jazz
+OLAK5uy_lcb4s6uwVFUB_CPNlVu-M3wxmFuplfBko|psychedelic
+OLAK5uy_lce6EsjUS8c1l0Lv24KJeShZAuedk2wLs|1971
+OLAK5uy_lchEgkncI75rpPCNrHUxQJjgWVNB6Hexk|progressive rock
+OLAK5uy_lCL51K1he4XOlvJhf05I7CsrKKCZC238I|blues
+OLAK5uy_lcQR3_itj5ZqeRVJZiu-nqsAiVIyFQohg|progressive rock
+OLAK5uy_lcRPsPJruuPI2QUPNt6KoZ2ysrw9-L0lQ|punk
+OLAK5uy_lcTQbpl9wVGiCbRr__zXJQHqfDxsnm8IY|
+OLAK5uy_lD82hRPMacmRgwRiSljvVgZw-P4Ez7jos|classic rock
+OLAK5uy_lD9aKPLSGbivafRkBTGuqtERj2WrvhGH0|hard rock
+OLAK5uy_lDIdg0kspPl6L88QlehbvbhzMZB271SB4|classic rock
+OLAK5uy_ldqEXpWZkYIGfg4_vlL78qv2TuM2oa3sE|female vocalists
+OLAK5uy_ldvHbidgqbR8SNN-42YNz_yKq8gH2PQBg|
+OLAK5uy_lDXihQ1ZDYmlnvs3D6x9AV1V8IDC9g0pw|jazz
+OLAK5uy_lE2vdhO71rMV1lGNwnJD_Br-Z4RgMHzSI|grunge
+OLAK5uy_lE7-JRyPmUGss_n6K0X4vTpuF3Y1_BcLs|
+OLAK5uy_le901nudKAXeQsFl1S0Ao__k3e6rJaTlM|90s
+OLAK5uy_lEcRIwq2vQLbidjVJZI4K55-gL5-2hbJU|classic rock
+OLAK5uy_lEGkWxxgrk8oHUdle0vsjftOeOaibz4II|classic rock
+OLAK5uy_lEic7T301tolf9gWls_wVksT2MnZwYa4I|hard rock
+OLAK5uy_lETvxzRtORYQtaEiNU3qfsWcprSps9_Ec|
+OLAK5uy_lETvxzRtORYQtaEiNU3qfsWcprSps9_Ec|country
+OLAK5uy_levUP6rl1i5LQcG6TIbmfRsdPHdinQCLg|1980
+OLAK5uy_lE_VZ01BqJlt8AjBt7aaVbi7uPtVBL0dw|progressive rock
+OLAK5uy_lezVVTcABENkQUiMQqjrNovZm9maCf1n4|classic rock
+OLAK5uy_lf1dDNiso7Z7_aFBnzLypi481Ew6Wcf5I|
+OLAK5uy_lf1dDNiso7Z7_aFBnzLypi481Ew6Wcf5I|classic rock
+OLAK5uy_lf6Eb8sAbRopI_EWnIh7I905bB3h0Odlo|blues
+OLAK5uy_lf6jsYkBOcfA6eAzNNIr2PeQv0Cns519A|alternative rock
+OLAK5uy_lfBlhBZMlaqZCHE5LR-kEo7kIrB4QWCDw|hard rock
+OLAK5uy_lfC3cHIX2Cb4h0ojH22sTDeco9Hk4ZQdA|progressive rock
+OLAK5uy_lfVRToLvBOLorv3R_263WYMjBqWoL-4rg|
+OLAK5uy_lfVRToLvBOLorv3R_263WYMjBqWoL-4rg|progressive rock
+OLAK5uy_lGjuUDlcgnQ6YMs3P4nbQy4MqtGr3LzDs|rock
+OLAK5uy_lgK_Z_5aPuvfxssCNpKXW21tArjmS3q54|
+OLAK5uy_lGPZ2U6HO3yeFVijxu0OMzTK86JJtLB_M|cover
+OLAK5uy_lGQF0wFfqfFkG_sTpOeJR9cSwJIo_JOx8|classic rock
+OLAK5uy_lguFPkmP1bxxgSInS827JFq-54s-4VHUY|funk
+OLAK5uy_l-gXxtv23EojUteRu5Zq1rKW3InI_bwsU|heavy metal
+OLAK5uy_lH02vaYSQ5Btcp3GmLRNSK9tLxLjnrJNo|punk rock
+OLAK5uy_lH0hZKqa1s1pYxXMYLXy3-pk0fUFxIKVw|classic rock
+OLAK5uy_lH7-LfX5qh7TLysyHa1PxKi4NKv_WWyHk|70s
+OLAK5uy_lH7_UaJMlA1zETQnq3f1p19c0al_3yZU0|rock
+OLAK5uy_lhNc2Lur7AwLhM-PTQ3D5dCECGz4mhT8Q|
+OLAK5uy_lhNc2Lur7AwLhM-PTQ3D5dCECGz4mhT8Q|funk
+OLAK5uy_lHVr3Qxigj9TgO9hsVpdeYcI7-3-Prolc|1989
+OLAK5uy_lIdiyHN99MznMXy7PD28Yub_C-AeqikgU|ambient
+OLAK5uy_l_IHkBqod_I10ymISr_mroAz-T1rsfrsw|
+OLAK5uy_liIUyODUpn1meTUJ8JwepV794sC9_fElA|blues rock
+OLAK5uy_lIJAOiLu1-OmqZNjhO-QYRSibwfy1Tf3Q|horror punk
+OLAK5uy_lIkvxmpOVkHEt5IlaDlShYkRqfSntWw1I|1975
+OLAK5uy_lInVpvsoll6f0Bv4hyPsFZvtyVuc0MpS8|80s
+OLAK5uy_lirCIxLpU2odTVLZ_Sbo1wZaeu5IStivs|60s
+OLAK5uy_lIzq3mtJrIEo2RsGP8sJ6AXWYZBXsd84k|
+OLAK5uy_lj0iLHllpVY5axRBiuKkszeujAbG3UyWs|1973
+OLAK5uy_l-J6CgA2O1fdVDIXe4y3hteWVf3sGDtYQ|alternative
+OLAK5uy_ljbg-mrFL6J5XqfRQT06ResYBaXoX9QE8|classic rock
+OLAK5uy_ljCzkwI83r25upN0GqTnL0pSlKu5V7Es8|hard rock
+OLAK5uy_lJFAGYu5-AQI-uuo933xfsw242oiR2Efo|progressive rock
+OLAK5uy_lJ-FMxRxV5G3qhTT1Rw4-pKqcPvUXWj_Y|hard rock
+OLAK5uy_ljJ9e8laC6hHvDqhrTntFN-kacTFI-4P4|classic rock
+OLAK5uy_lJJQQKb6i5-emYEUz_R5bxQIuJmatmWSA|sxsw 2005
+OLAK5uy_ljl53ju7Xl5VoVDML8q_28J0NksjH6C9c|2002
+OLAK5uy_lJlBwY8J0ezSODyk5eXLUlq8wCBVGybD4|rock
+OLAK5uy_lJp4-HEvm5DBTHbHvuvv_VnVVqHT_8ViE|post-hardcore
+OLAK5uy_lJPNT-pOYasXKUdduvjasSLhVuKto_y9k|hard rock
+OLAK5uy_lJQ5mueGhfIGCVdWGk90CtIfEo_GQur_k|
+OLAK5uy_ljtk3jjt7WY-6UkPj2nqHaYXDmfSS7uEc|
+OLAK5uy_ljZLZszpotMuJ2oE67NKmwDWfMhAV6doI|ws2010 - 20
+OLAK5uy_lK1VEsK7WlNeAG_DFg8vvy-nCTIVExwU0|hard rock
+OLAK5uy_lK6mwRDxEm4umV4pTR3UIA_KD-K59kKsk|post-hardcore
+OLAK5uy_lkbTKmuRx_xHJne6K_g4trmA2NKXjaolQ|punk
+OLAK5uy_lkEGq1lsQg1cRzbu2RAsmTjlEbzziNMMI|
+OLAK5uy_lkEGq1lsQg1cRzbu2RAsmTjlEbzziNMMI|funk
+OLAK5uy_lkwlTkDVA4fPcHdY3bxJuwDuWYdWnLjsk|classic rock
+OLAK5uy_ll4_yn_BiBk6WohOyHRGvbKHTB9PMGuqA|country
+OLAK5uy_lldHrTGSmfmbacfgcFp5y2IVFUyI3CIec|
+OLAK5uy_lldHrTGSmfmbacfgcFp5y2IVFUyI3CIec|rock
+OLAK5uy_lLDKLjo4mYbk4-Aq05aVqwOLjX9N58C_k|psychedelic rock
+OLAK5uy_llFar0uV6rAoFc_RR3bptsvLdX-8TgxkM|
+OLAK5uy_lLTN5rDT7EE5e7FuJEtkum7V-y4ATo3mM|alternative metal
+OLAK5uy_llWTZwXAMnKFMwtPVFY7p92sgt-Bo3A74|
+OLAK5uy_lm7bPUx7Wirsops8aszD6KiKzl9k1ufQ0|progressive rock
+OLAK5uy_lmNLfFyYSZQ8Zu9pB9pjQNOfalhR-XwVo|rock
+OLAK5uy_lMRxP2OM9jM0x51e4N_nvzJXoWwV5jAjM|hard rock
+OLAK5uy_lmvSrMjpO_Z1gjlBm7XT-KeVu7HZ1EgjE|southern rock
+OLAK5uy_lmxDI1DRsYsCZFN5bulenXV8bRfN_GZTU|punk
+OLAK5uy_lNi80v38Iox3CDpOpQlcN1VaoJTfhrRNg|
+OLAK5uy_lNi80v38Iox3CDpOpQlcN1VaoJTfhrRNg|jazz rock
+OLAK5uy_lnLc37w2ZjJDjgqvEVMZTvid7QI6DmepU|
+OLAK5uy_lno9TRSHksq_rJEBKvGHDZ5jDvjpkVVew|soul
+OLAK5uy_lnpTBqlOSluLqcPkjV8LTh_OmYbycPCHE|ambient
+OLAK5uy_lNQqtzLdMd5awW9bsxBOjNRfSx57wld-A|soul
+OLAK5uy_lNsfYEuQjf5su5k4HuOZrwcmfvXU2WQwI|punk
+OLAK5uy_lNW2ONqq2MjZr4yzbSLJQUD72KO6xRKwI|rock
+OLAK5uy_lNwGc23NGlheu6wE11hik3sSwQk58knnM|vinyl
+OLAK5uy_loCQWFKewLl161lkwPJbPZ6wEtB3gywqA|progressive rock
+OLAK5uy_loiUHPsrO8IDyl4bw2nMP4MH0PC7VFL_g|ska punk
+OLAK5uy_loKmzl_a690GUTO3O3irATW-Q60Czk9BI|progressive rock
+OLAK5uy_lOoq3-8nztHs3jECpTMugg17x-hWqnZz8|classic rock
+OLAK5uy_loRrUdY8QFWtQ5IZco1AxYdl2-HbEYP7w|
+OLAK5uy_loRrUdY8QFWtQ5IZco1AxYdl2-HbEYP7w|soul
+OLAK5uy_lOWvxbyxSakNJBr3T4taG96SuTihpHGn4|classic rock
+OLAK5uy_lOXBsol0uKU5GVg8S2VIHHm29hhIMC4Tg|2021
+OLAK5uy_lp6BoQQvvS78moYBUPdzb87d-xV0_KHnE|hard rock
+OLAK5uy_lpfzOMX65pT4l5gs0S2lUklATJLNJZV9I|hard rock
+OLAK5uy_lPJoMreedGkio8Uu1e3Bx0W1QYUJWDXxQ|1968
+OLAK5uy_lPo6Be50btWb_ECf0HFbeQmC647EYqFaQ|80s
+OLAK5uy_lPp-jqBS8UtWe9J4F_uADQZzFXr8JoOGA|psychedelic rock
+OLAK5uy_lQ5s3VaxqwEa6JhVGpvSI0ZIbGXyGF-iE|
+OLAK5uy_lqa-dSnQjl2x6IR-phdw8m96YUhmR4xiA|horror punk
+OLAK5uy_lQcBan-SG3JELTFtc7_ODB8vEM2QY-IXo|
+OLAK5uy_lQcBan-SG3JELTFtc7_ODB8vEM2QY-IXo|blues rock
+OLAK5uy_lqcFZTOPHGwcnP0nYMzNuY0IES0fl7Fe4|rock
+OLAK5uy_lqqAEWczHypm7VjzSqxe6EfpzhHyruY4w|punk rock
+OLAK5uy_lqQBwE7DtXZJrHsB6B0919YUz7anQLDow|jazz rock
+OLAK5uy_lQtQWeCtUo6kayIvBCz2WVCUpGtRTsCOs|grunge
+OLAK5uy_lQy0vV46sKm1poxzhz2tjsGLPn4EA_xRQ|blues
+OLAK5uy_lqzAf09Y8WZshvhR6MeJs-XbZ7Ly6VbTU|classic rock
+OLAK5uy_lQzcFwDdzIDlyXWlYnjVoAYSMkIPSDKFo|classic rock
+OLAK5uy_lR50n7_ieBlL3erf845xrSu_oHNi53sVE|progressive rock
+OLAK5uy_lrCrcAdxFG4aMzMrebs7o9TU384xyF240|progressive rock
+OLAK5uy_lrE1hYFVT9EzIyp6J7u2Hf_ad3Drop6nA|psychedelic rock
+OLAK5uy_lrh_71uBaj3bQrw5Optcvp6l4470dGkyk|jazz rock
+OLAK5uy_lRKQMzppYcAuSCzyP48V_Z-Djf5xKcdxs|
+OLAK5uy_lRKQMzppYcAuSCzyP48V_Z-Djf5xKcdxs|rock
+OLAK5uy_lrnd85ZXf8cJ6nxdLiha9BjWzkor94x9c|country
+OLAK5uy_lRqfXlwC52jQL0q5s79gQDVPy9DzHbiJM|classic rock
+OLAK5uy_lruvjYysW7BB-jL94f3-Xrghi1I7-_EcU|classic rock
+OLAK5uy_ls3FjPARWMLnehXFa-HJwk7SOfJZ3O_K8|
+OLAK5uy_ls3FjPARWMLnehXFa-HJwk7SOfJZ3O_K8|classic rock
+OLAK5uy_l_s8jw39YioWnXLPkHyjEDkma8TXQPlZY|psychedelic rock
+OLAK5uy_lScsDKDTMLRU739uuA1pVp1MYCQP94PI4|
+OLAK5uy_lScsDKDTMLRU739uuA1pVp1MYCQP94PI4|rock
+OLAK5uy_lSEvd_S13obnUuFDZvc71tUW0ipFAgMH8|progressive rock
+OLAK5uy_lshQ_24C727fzoU34ePFtEW8mNnjOuDdE|
+OLAK5uy_lsKwBEVkZb9fbggGUn56hBKQWWP2JN5zs|heavy metal
+OLAK5uy_lsX-V6h560-2wDUOjSLZENTO6rwrUNetM|classic rock
+OLAK5uy_lSza7aA85vMKSEiQ0wDr1nkAXpwO80x9Q|thrash metal
+OLAK5uy_ltMk1ALyNFZQfYLvqLqUAh8Wu1YwiyhXY|hard rock
+OLAK5uy_lTn3jWrUC4Z8LuEnLAauddIMmkTtjI5io|1993
+OLAK5uy_lTopx2WjmJac6TQCC1whxH371bGbHVxaY|90s
+OLAK5uy_ltSYX8Pr3q93oKGFLv5-EqXA7HA-e1AuM|classic rock
+OLAK5uy_lttalAatK3sje7VkUpiP_-_q4YJW_GcRs|rock
+OLAK5uy_ltyDjZ-7kvUm95JCxdLwa8UUkEPGynPpk|
+OLAK5uy_ltyDjZ-7kvUm95JCxdLwa8UUkEPGynPpk|classic rock
+OLAK5uy_luF4g-Dnf0lQg9iX5QGWavQklfZunnO7I|
+OLAK5uy_luwi0OaFxxAjxl3SZsCTLsngkwZ8ITkq4|grunge
+OLAK5uy_lVFI9jW3ThM5tjoLs5eL2zeYNWtVKDUU8|hard rock
+OLAK5uy_lvo6onB1RK9-rjWgEMgX-IUvjFbIGoV1A|hard rock
+OLAK5uy_lVZYiIyjziB75okImh7TGniLeG51_WJJ0|
+OLAK5uy_lWDPQRtAD5OYnqtCB5In2LABlGyOSr8e8|60s
+OLAK5uy_lWFGzDJxJDubx5-hluH_jkfoestezWraQ|classic rock
+OLAK5uy_lw_ujBBtCBnkQNmWcDV0Myrks9cZcbRDg|
+OLAK5uy_lw_ujBBtCBnkQNmWcDV0Myrks9cZcbRDg|country
+OLAK5uy_lX0StmNeHHPwwnrRwsLxNrkSMwj3GnXAs|psychedelic rock
+OLAK5uy_lX2umEPK83z-3dPQMc-7tqndpX08eclKc|
+OLAK5uy_lx9K5RpiBEwd3E4C1GKqY7e06qTlwydvs|70s
+OLAK5uy_lxAxNBdtjmNF0Cbkwi9QAU8-G2dlQRZVg|blues
+OLAK5uy_lxcjqPUS96AsxEJnHnWIovtH8OYwlBIkw|hard rock
+OLAK5uy_lxHbXpp0Gk4SRCIdavkny4SRc9S6uuWfk|
+OLAK5uy_lxHbXpp0Gk4SRCIdavkny4SRc9S6uuWfk|country
+OLAK5uy_lxhcv7ileyWBhOcUx-9UOP_R5z5AHND7A|rock
+OLAK5uy_lxI4dzwFJw87NktOMQhDcbO3Zo6mFud50|new wave
+OLAK5uy_lxjsRZ9On7jUPbgSa4CX2rkEJNXn3iXZU|
+OLAK5uy_lXO30xbTb64u9y4eBGEl8KFgHf7HVVc4E|alternative rock
+OLAK5uy_lY9ogwwjXTNY47v6bolSPmWE5gihcV8aQ|60s
+OLAK5uy_lY_cp6cZ9qTZimae6njBiThkG4I24Nl4g|1973
+OLAK5uy_lymwlZaqRu9ri8s6B7WwvpRgR3yXAMAew|rock
+OLAK5uy_lY-O2GkTHATSm6gwB8c9l7v-bUCY8V6r8|1986
+OLAK5uy_lZ9vbh2HnNM5uaZeuubEkaUxc7c59Rc8w|alternative rock
+OLAK5uy_lzbk6Gh3DGEfAVu2We1aQn2RXcPc4Bae4|soul
+OLAK5uy_lZNSjcdKH9_PEFpoQJt_SuyglQ6lLyYNA|hard rock
+OLAK5uy_lZsYBdcv3RDKwbaX88U6jcGrxpCmZrLoE|classic country
+OLAK5uy_lZwODEzpGzRiv4Jv0rifde6PAGDKw5ixY|
+OLAK5uy_lzx_G2VkrfQwt4cTTesNOehMbjeHcOErs|hard rock
+OLAK5uy_lzz-rInmu0YZhE91IFB0BSpcM8G-zeYpU|
+OLAK5uy_lzz-rInmu0YZhE91IFB0BSpcM8G-zeYpU|country
+OLAK5uy_lzZvS4QYhfLUAS-jJV_rtQwalwEh9CYPQ|hard rock
+OLAK5uy_m0khWue9lezPbQVJ34cInc8KWtrwY13Uw|female vocalists
+OLAK5uy_m0sKTwWZ6En_PHaZ-UwHw_A__LemCwIN4|
+OLAK5uy_m0sKTwWZ6En_PHaZ-UwHw_A__LemCwIN4|december 11 1968
+OLAK5uy_m0sKTwWZ6En_PHaZ-UwHw_A__LemCwIN4|the rolling stones
+OLAK5uy_m0sKTwWZ6En_PHaZ-UwHw_A__LemCwIN4|time machine destination
+OLAK5uy_m1LoD-mvQS6-pE9y_3mPBclHT9KOKFpzs|80s
+OLAK5uy_m1MC7wnuWqQKTwjy28tI7snjIY4hFfJww|rock
+OLAK5uy_m1VmKfbSYyUQl0KRtb3EdwBhtAH0_f3J4|jazz
+OLAK5uy_m1vOScnlMWpGBfXxrMozGmVP1mhnv95-w|southern rock
+OLAK5uy_m29GwhumdGlZ0NAwOxTWvo4XbE3XbLX-U|
+OLAK5uy_m29GwhumdGlZ0NAwOxTWvo4XbE3XbLX-U|blues
+OLAK5uy_m2CrjiXkmOY7P469ZDdkZyrRqhGrSoN0c|77davez-all-tracks
+OLAK5uy_m2DIVW-zlf5mWuTWHuLi9CUuVFO78lcZs|blues rock
+OLAK5uy_m-35U84Nfew9lXmlFNJD_DStZacRYoqWo|metal
+OLAK5uy_m3j5AY2WtZWWJi5MxLCgsG9BTsH5JMxmc|1979
+OLAK5uy_m3Mr9Vs3Hs85a1sIZBPYgv761KS9YorRU|80s
+OLAK5uy_m3v2NeZ9-AwNTfR7ONhqek2bWzaioYXQo|southern rock
+OLAK5uy_m4eXAb_Tux5VF-iHSPywqTRET5GcdAVl4|alternative
+OLAK5uy_m4LYEsa_IPl00OKnWMF9_ZgXGhPsEp5ew|1975
+OLAK5uy_m4oH0MlcSO_9MADlNSvGWbiGPACnT7nqQ|
+OLAK5uy_m4WaQkoMAKVu8FP8wFKYN-VKuqCFi2Ols|blues rock
+OLAK5uy_m5QwbFneeFr_ev9np1bdPWuOlCYAdroMQ|
+OLAK5uy_m5QwbFneeFr_ev9np1bdPWuOlCYAdroMQ|country
+OLAK5uy_m5RnxrFtwBPRpQd1qwjcI9sgv9AQeSf3s|thrash metal
+OLAK5uy_m663ebjKVF9FTeknzn1GrCgFlzyHXyhcI|psychedelic rock
+OLAK5uy_m6ar2VP39LMXkXYWkizxXD23XR_RJBaos|alternative rock
+OLAK5uy_m6Eb8Tmj_vCs0Gl3_-4IQiSAyVyWRFBU8|soul
+OLAK5uy_m6N6kCwnmfoWTo9bya6ecKRL4E8HElTqw|
+OLAK5uy_m70nIfToD6bt6Bqtbx-h8tJIsEzLUbDnM|classic rock
+OLAK5uy_m7QeRIInopDMjlXuC_hiNQfQTnu2cQtxs|rock
+OLAK5uy_m7y0E5yL3Cul4TtjG81p3j8OKcmvAv5Eg|
+OLAK5uy_m8mO_gk-BVsQd12kZ_WRCvFvvOtHDFyjM|punk rock
+OLAK5uy_m8WewJNC8QkhjSDqznlQq4sWKHlTkcXeg|classic rock
+OLAK5uy_m9ziWC49hJIid5hCUJoLkuErfuV5yQxZw|southern rock
+OLAK5uy_mA3W1cV28PxZxlVXzSKTfUe_zQ8P_92aw|punk
+OLAK5uy_mAbKBs8eHi1hV2HP99v9brseD68FbPxZE|70s
+OLAK5uy_majeP4GW8tafu1VFAPhs9ABgwjPh7qKGI|classic rock
+OLAK5uy_maMunJ5XI-8LHZspICdPQ7Ndrm3_Mrwp0|
+OLAK5uy_maPl9G0e-iNrbDn_jb3jHMhK-If3060s0|grunge
+OLAK5uy_maR4OltrCuMZQC0Uv36g8QyY7ah17JnLc|
+OLAK5uy_maR4OltrCuMZQC0Uv36g8QyY7ah17JnLc|60s
+OLAK5uy_mauVy3n3BHdxGx_bj7MPVplgFMhNdm_2w|
+OLAK5uy_mauVy3n3BHdxGx_bj7MPVplgFMhNdm_2w|hardcore punk
+OLAK5uy_mbbhlCEsFCnATuJtTxkFX3yRDBl7DRLPU|jazz-rock fusion
+OLAK5uy_mbgDsLy2OxXCdfuQ0CTekNrPi69IDj4Kk|rock
+OLAK5uy_mbIk7q-eV6JlSL-QBKfLNLg7-uM5ErXeU|1989
+OLAK5uy_mB-L8AsJSKV2R1MulrHk92ph4O9ywL0nQ|post-punk
+OLAK5uy_mbnYI_o_BOki5JfGXfYRm5glojzCiAUBg|rock
+OLAK5uy_mBRwfJ6ASjQfLV0yGQDqw25qMFWj9thZw|progressive rock
+OLAK5uy_mC564-hDkfTAqimxq_gG05VAcJh61td-4|classic rock
+OLAK5uy_mCBS48bhGwgL4rYLMg1joP2i-l-2KQfzc|classic rock
+OLAK5uy_mcJIwtWftPBeh_HvD2odlyCMLRe6qLHAE|grunge
+OLAK5uy_mcL5K5E9IHM5GPQ-8AyzPM7JgQMMn1uhs|heavy metal
+OLAK5uy_mcMasqxmsTIgrfFBemdLc-SciJgoEZzyw|hard rock
+OLAK5uy_mDA_79GX6bq1jbqvovfvHeE7P0XVu5EUY|alternative rock
+OLAK5uy_mDdxFXz0pvBZ6XD0GqkWrzcNzqJ-8KCgk|psychedelic rock
+OLAK5uy_mdFS1HlQLQTfjXtUMbUZIWCBZwT173S4g|new wave
+OLAK5uy_mDJe5CigLikDlEVsVWyYgbWpEMO7KOVQ0|country rock
+OLAK5uy_mdW6w5gR9Oaf-7MK1HuRKMbcth5z8DZHI|classic rock
+OLAK5uy_mdXB4Fj4nKdwNwy8R8RaPCgqeIi0UDLb8|
+OLAK5uy_mEcaeTzfcj_8T-dljptGNpeueXLiFOA4U|1993
+OLAK5uy_meIfPtlgHRjfEBkNgylV0qNZo1VD4xw68|hard rock
+OLAK5uy_mEiHRafDfKi89KpHKtMBZf5L-6IWbaZbA|
+OLAK5uy_mem50J_qB6fRKsw6mjIdL7l7ICzgMYNAI|folk
+OLAK5uy_mF9PLmxQGSHQ-YWaNXHsRbM_i5iOQLidI|soul
+OLAK5uy_mfFe9ydRS0s74BjlaMNFXkHF8ZGRNA1YE|blues
+OLAK5uy_mFjAXYt4XJn3aneriprAVQaOvxCBO5AWw|
+OLAK5uy_mfQmpoxrLUsB_WwC_vJHEQ-kWo-WyeFFs|mixtaperoom
+OLAK5uy_mfqVV-hpFyMzhef1wWZ-PMkAmeYuFWljA|80s
+OLAK5uy_mfSABxaFHtJk2XsIEl_KRPWyHlFEzMmd8|blues rock
+OLAK5uy_mFzYfx-kguYY9pDhyaodkjPFZ8yJKPTlk|
+OLAK5uy_mG7jWQ9SFZ2fEX0SsrfUi2bvxgEitYO3o|
+OLAK5uy_mG7jWQ9SFZ2fEX0SsrfUi2bvxgEitYO3o|female vocalists
+OLAK5uy_mghP0aAiAdau-mMijnbWpGx8upiisA39c|horror punk
+OLAK5uy_mGKEm5-ER1NZhpWiMD27kzSkLhuWMhFsk|blues rock
+OLAK5uy_mGR_R8SnyfX250Oy5Z3FVWmkESuCN_nVU|progressive rock
+OLAK5uy_mgTadYStrL_6Ku_dx1TflIqTqabJKHB6U|
+OLAK5uy_mgTadYStrL_6Ku_dx1TflIqTqabJKHB6U|soul
+OLAK5uy_mH1Wdh7jVmSuwyxpavfaTgWUHlGHGlTMU|new wave
+OLAK5uy_mH2EyQKausm2aOH81mLsFCdo822GDhlgY|heavy metal
+OLAK5uy_m_HGfcGMDBGX4u6z735fPNTC48-rMbeRA|classic rock
+OLAK5uy_mhoU3URgsWoEi1S-3dG_Dbn3lLUc4vQ0I|heavy metal
+OLAK5uy_mHSPWHCtdBiqMc7ESEt5LWO6dGoWK2SS0|wsum 91.7 fm madison
+OLAK5uy_micILf5EAXWM4T1W6PuCyZcTk0N26uDig|indie
+OLAK5uy_miReBePh4pdJIYIe0qr29T_6Cntgtnmik|
+OLAK5uy_miReBePh4pdJIYIe0qr29T_6Cntgtnmik|country
+OLAK5uy_miT4yxiBPPyV6xHClICCWbkb68VV9CEKE|stoner rock
+OLAK5uy_mIUXGtQST1Le_5ySFj9ifrA7u7LlDiR6w|progressive rock
+OLAK5uy_mJ54ZdoNORQX2H1Sb79qvIp_y8p14rmYk|classic rock
+OLAK5uy_mjT64qv7WL50Ufi7Q5VKMni49kc4kmRr0|hard rock
+OLAK5uy_mKDvITl8E2_Ii3nk2WYy5X5tQry9s1H1M|progressive rock
+OLAK5uy_mke-M0Te-Uxe1cRvE9vFxNfaf2IwB0avA|classic rock
+OLAK5uy_mKGnImZcMHq9bHT6uqVcjilikFAopKi1M|progressive rock
+OLAK5uy_ml6FroEsQ8i3oiTjJNgpTbb-DzmOtxFvU|trip-hop
+OLAK5uy_mLHjM5NsmwIHi3xPaTwme_7YCcgSTjafo|rock
+OLAK5uy_mli_2FVRhG2Z9D7sSpWtJ0OivFyjqt9yM|rock
+OLAK5uy_mliVOPTJGhRW1gaINgGYFyuuR-CxFY5AU|james taylor
+OLAK5uy_mlluVSGw9z9sYcYE52PhxXMnVdFOJMwIM|classic rock
+OLAK5uy_mLOIPaZ04p9bGI_8PAQOaPIPlCvorZUog|heavy metal
+OLAK5uy_mm4TrfQ9M5Osh3Ipg7r4jlfvjQjtm3Qgc|horror punk
+OLAK5uy_mm4Y_hc15Xsw2Vu0Ptd-yM23-xpdccqw0|folk rock
+OLAK5uy_mM7D2y0gEKaLqXbK-nWgih4f-YHCmU-Ac|rock
+OLAK5uy_m-MlxteHFuFhZ5NnkegA2mSJwJ2UShNQo|hard rock
+OLAK5uy_mN0E_SDauTXQTydnLuHeNs7UUMSMJNS7E|
+OLAK5uy_mNAf1PYIcbToO44q5oW4bmzsuPSjIhs5c|
+OLAK5uy_mn-MpwVjDlA228kMT2lHhVCRt98EUqkPQ|soul
+OLAK5uy_mnQmwmdTbuQRCxN6NpUB9VNJl9B1ZEJ6c|
+OLAK5uy_mnQmwmdTbuQRCxN6NpUB9VNJl9B1ZEJ6c|soul
+OLAK5uy_mNqx-iWQKySNlnq4ZAZpwq3RLzOQHW3J4|jazz
+OLAK5uy_mNqz7YpeNJ7dECxHZRsQXEdIpUFFWyoLc|rock
+OLAK5uy_mnR83R71pRaufcEiBtzdJ3r4u-qbar1RA|alternative rock
+OLAK5uy_mnsXjPJVq8NEN4iD7usTjUG_Q6zBQssss|blues rock
+OLAK5uy_mN_VTA_34gCcqV1wKxryVr_CKxM4CuGLQ|classic rock
+OLAK5uy_mnwoM8u3_ggNMtvgV6VTP_gsrt86aRboc|classic rock
+OLAK5uy_mnzfP7oL39n2IZ3MN_a8jELbq9moZ59RU|hard rock
+OLAK5uy_mO5-8IKV098kkCm31z3BK_8Kei99cUpq8|pop
+OLAK5uy_mO6LoBQmkXq6ZPyLQ6snqEs_IBlmbZAao|rock
+OLAK5uy_moHa8omKrEZ1c_pL0zDrfXmPK5nTZRJz8|noise rock
+OLAK5uy_moODfiNK6nLsFS9CjXwFPqtQgUnWeRDNE|rock
+OLAK5uy_mPOpG9nPewSF2Lwni-YSc8UX7dkERtzT0|alt-country
+OLAK5uy_mQ2Uc-JIGLc_6BAEPskR932gQaNFuMkNw|1970s
+OLAK5uy_mq8ceWkrkqnf5tek1WDc9BEnH6T-WVGGM|
+OLAK5uy_mQh9UCNWKTE3YPxdp4no1s02kl2tSqto0|
+OLAK5uy_mq-iuhEPD1s0CaNyYvHjCjnG4dTtdwvKQ|hard rock
+OLAK5uy_mqJ0hd7fV1mrP6rMYNTXJAICDmHCek0D4|hard rock
+OLAK5uy_mQlnZodgaQux0Nhu4g8UWgy00Q1rK-3bU|new wave
+OLAK5uy_mQNQB-FywLNfGDOXCPrHLFXJF2YfRCz4g|steely dan
+OLAK5uy_mQPsLZYj_Ie0Q3y03hA8HuxiH4zEJdfKQ|
+OLAK5uy_mQPuK3dyeS70hTM30wKgKpBrvEVWAFKdk|rock
+OLAK5uy_mQUVoxyFtRfWqOOQB1Qj7Xhd6N3EemzOw|progressive rock
+OLAK5uy_mr8s6EmjGPjEO-gGHIDNW4D1u36w3oR8c|
+OLAK5uy_mrDZNrebsGvNzO_9MqCDkQWvguT6RQXCE|progressive rock
+OLAK5uy_mrHs2ZWf2QuVEVmlJ74mff68T9sCqTqmw|pop
+OLAK5uy_mrHs2ZWf2QuVEVmlJ74mff68T9sCqTqmw|rock
+OLAK5uy_mRMeD3vqk97ABPe3_5Yh_slD8oN4Zqfmg|
+OLAK5uy_mRMeD3vqk97ABPe3_5Yh_slD8oN4Zqfmg|soul
+OLAK5uy_mRQlOkmYYrAVM_v7ex44EIY71-oChkSgs|classic rock
+OLAK5uy_ms4gaa32_AAiAZZNr0t8mekuDtkaHq6q4|
+OLAK5uy_mSLYy6VbBM2AKoINMY7nZHFSkH8VkCBv0|progressive rock
+OLAK5uy_mSn7xiR8rt0NW9iTM5GZV-MMR2yDvnISo|singer-songwriter
+OLAK5uy_mSOhVYfA4mGwMGSRP_OIh3B7yQXu8I0b0|rock
+OLAK5uy_mSOj7odRf-b721NSZfUbawo7sKOh8ZSKY|roots rock
+OLAK5uy_mSQvIHDf7UlQDi_TcmXbq_7aY8-7-99W8|60s
+OLAK5uy_mswpc45kJJbIQMRbd7h1EvGOHRIE0PSV8|
+OLAK5uy_mT2qbC-lJBJZUa6RNIO8H3_B0TayfdSpw|alternative rock
+OLAK5uy_mT4_wj5w5pfWHUCiv3sW_vGWaIydqurM4|
+OLAK5uy_mt-OahVphecbeYwXSUl4l5pd_pj6LYOgY|classic rock
+OLAK5uy_mTVqvXbI51wgQ-R8pwha-1zHnffISPkLc|1974
+OLAK5uy_mU842GmhU5NLeisEksfI07-DWpJpUCWYc|
+OLAK5uy_mUajdRETPlzBUyUUAevotKnUmgTF7hnHc|rock
+OLAK5uy_mUl5-vH1oAcnpAr8dD8ojl_lVps40L-zM|rock
+OLAK5uy_mUuAURd9jPo3N3xkkMSWV4isdR3gNSMb0|new wave
+OLAK5uy_muVyAKpgtRXe8gQhy-6jp205s4LWOGdrw|classic rock
+OLAK5uy_mU_XJ9x8IBLFQGkXbYuthHl1KG5rSOUFY|new wave
+OLAK5uy_mv1S_DNrmrMldalEdo5OGPYMU855Owb8k|blues rock
+OLAK5uy_mv8L7u6_1KnHF5VsJ_IhzCI2bEGwqpIH8|hard rock
+OLAK5uy_mvC8Ybkny_vR4HJtwxjLc_HugW0o5wHQQ|
+OLAK5uy_mvC8Ybkny_vR4HJtwxjLc_HugW0o5wHQQ|rock
+OLAK5uy_mvCYahOtFCS0MgoduyXA7CrlCI9IsOpho|rock
+OLAK5uy_mVjoBOrBDL31CRuC-8tWklxLxvDGdQsoA|folk
+OLAK5uy_mvTwNdvZ1O8lOQojlg2i9IPrdF_nDi8JU|grunge
+OLAK5uy_m_vv8ZDg0Fquxsw21fPf6ceww7BWjwn-0|experimental rock
+OLAK5uy_mW72-D61XdKoWs8AJHWsoduSDRRYiUR1Y|
+OLAK5uy_mWlKvnZrlUxjuznijKJZrFw6apTwDv-UY|1972
+OLAK5uy_mwqPX6X9pdi9FlQxQoYILlqOWOxKK4U0c|
+OLAK5uy_mwRd8XLsEPb5G1IKU7re3yANIvUZFBBYE|
+OLAK5uy_mwTv5rr5UVyLNdkJyE80mSA5yheLIcctE|
+OLAK5uy_mwTv5rr5UVyLNdkJyE80mSA5yheLIcctE|70s
+OLAK5uy_mwwXL00w1u4EyTZtxZMIxyyE-Pslc1ht8|80s
+OLAK5uy_mx8SQGOmniRjTG39cys6DXw3g4JBmodS0|progressive rock
+OLAK5uy_mxv-NTNq7O3ZQ77Zy_S-RHHx22gtym0AE|
+OLAK5uy_mY9_HvpUSqlIZC_wgCRNoLX2ECLQzak08|1964
+OLAK5uy_my9t8aKi1O3SFKz_NxPA61DzxhIeKPKJw|
+OLAK5uy_my9t8aKi1O3SFKz_NxPA61DzxhIeKPKJw|funk
+OLAK5uy_myaCvWMHggSLDqdAlbKRhwj6BZlsRPj3I|progressive rock
+OLAK5uy_myICtttUH4i4V7vLB9U0xgPnPlwRjZaw4|hard rock
+OLAK5uy_myknz_P4NL6gCh7eixdDY1RefSrQEHZik|classic rock
+OLAK5uy_mYp2X6OH03hsFOLZHrnMk7griAOuA9kuA|80s
+OLAK5uy_mYq4gxdQ-HjhNUXxEZW0qKb-HAB5hb4qk|progressive metal
+OLAK5uy_mywfH7lvXfIqImNQjLvYfG4uVh-kY3qAA|classic rock
+OLAK5uy_mZ30nX-j5-6tlw6-tF9b_HqsW7XmIklPc|hard rock
+OLAK5uy_mz6yoUOJXZzgMr4WLF2y0FX3nfQnhioco|psychedelic rock
+OLAK5uy_mZNbD4iHK4tmwo_IzNPpsOJoavFqEvIJw|
+OLAK5uy_mZNbD4iHK4tmwo_IzNPpsOJoavFqEvIJw|heavy metal
+OLAK5uy_mZoIfsyoICrL6_wCYcnTKhp2vaZRRh7-g|1974
+OLAK5uy_mzSMoxjVij8fCZffYNg7UvFsmKWnjtqz4|
+OLAK5uy_mZTo-c1QZ2_bsoxK3eChP4FnGq0ECREIA|experimental
+OLAK5uy_mzY0u4h9ezBYnT5Zxzxe5foXqfKvYx3Xc|
+OLAK5uy_n0G_dg7mTxrWUFfRy2fFxQ3Y-8Jav9MH0|1969
+OLAK5uy_n0kzB8tjXv1dd-2hZmNkRUfd55kg9QR28|southern rock
+OLAK5uy_n16vdcK75ifiBD2ZOVGxAK4EuV28877Ak|
+OLAK5uy_n1cSDHB1XQeRQ7eDSGFrjL9C1G_8pmvXM|hard rock
+OLAK5uy_n1Kuc0es0T2OWzFnrBgmlHkGn1PB_nFGI|
+OLAK5uy_n1Kuc0es0T2OWzFnrBgmlHkGn1PB_nFGI|country
+OLAK5uy_n1puzrqoAW5xmKJ5Wp_N1srpQm8gryt8M|
+OLAK5uy_n1puzrqoAW5xmKJ5Wp_N1srpQm8gryt8M|grunge
+OLAK5uy_n-24Ww2oyL9FTfNcXEKPp3iHI_fkHPKPQ|
+OLAK5uy_n-24Ww2oyL9FTfNcXEKPp3iHI_fkHPKPQ|female vocalists
+OLAK5uy_n2PBA0lTbDxyrkDThY1L9pxLNMzLPv414|
+OLAK5uy_n2vYa4mhFwf-sz4OfG-iG57oi9l4WPQz0|blues rock
+OLAK5uy_n3yBCMpPuwZamZQIQuVft_FaABKuNsMEg|rock
+OLAK5uy_n4fmQJjqRnQaITTPP-2XLFLvgFlHgTvNs|progressive metal
+OLAK5uy_n4GsS_ICsnACE3vIGkU7dX5GDHavDWILM|
+OLAK5uy_n4peXtEyyPRAXiBaw92bnaNlmMSg_WF4k|
+OLAK5uy_n5tjXDn4LoSAUQJ4A1Z9d1jts7_CULNKI|punk rock
+OLAK5uy_n6a6ycEPnVjBwiYVj4NuuuC8sCqjYN5bc|
+OLAK5uy_n6a6ycEPnVjBwiYVj4NuuuC8sCqjYN5bc|classic rock
+OLAK5uy_n6baRkGdWILK0jQRA8-TVnSZbNiSvfsdY|hardcore punk
+OLAK5uy_n7JxvHG_VFsSj2jaJjtnhcPhjHfLCulU0|classic rock
+OLAK5uy_n85FiP1e6lxTds0-IqzCqBh49XEiXCJ7I|
+OLAK5uy_n_89SVjXDX5t8MaUZHDFtifNiO5ABFIqE|heavy metal
+OLAK5uy_n8bLpsKeuaCnpeyQIjLNzlqq-cQBRsOwA|
+OLAK5uy_n93jj0bdRbpuuHaUdKS0-FDUwm_ymPy60|singer-songwriter
+OLAK5uy_n9q2SvUasU-oXgwjMiH5NmoGWu0_IQEOw|1977
+OLAK5uy_n9WUTB_4OQrdWpYLJE6XEWZi9UswQjD7E|punk
+OLAK5uy_nA3edJlN6r4WdeS3nug2h1NNby7cRelvo|blues
+OLAK5uy_na4MzAClFFEttejQCqpFZRlKLQBzY-tBE|hard rock
+OLAK5uy_na9_BObnxUFZVc0z49S6OfCK6WCOgRiPg|classic rock
+OLAK5uy_nAj-BIp8wDSOORJ6Jt5Ng6XBl24m3Qebo|classic rock
+OLAK5uy_naLmM9BmGkvsHHSIYwqiZM_x75M6RRdio|hard rock
+OLAK5uy_nAo6PhA5P11RFsWbF3nj_MyyKbfKtVFwo|country
+OLAK5uy_nAqB5WAcQA8tgWv9CM7rt1jyaS1x3gJ2U|
+OLAK5uy_nA_rr6h17W03VjaCdozrVqUyS7tkn8bQI|hard rock
+OLAK5uy_naXh1w8DGiEW7pwoeQYaNIGUc-og2Uci4|funk
+OLAK5uy_nBeB5VCo7D3GHKXFSUkHLGTq78t1vEyZ8|1976
+OLAK5uy_nbenzcZWNgIp5c11SgfqLRh90Ef2lHFtA|rock
+OLAK5uy_nBHPxu_x10TYhO4vbP895bER4a70ru0aI|rock
+OLAK5uy_nBNehyT7Ka_d3e0PMBBpIJAtH4Nir_WeU|
+OLAK5uy_nBn-zVZHQ_5qKb_-vdjJ3AszoTvI9dlwk|country
+OLAK5uy_nbWu_ol7b_qBH07AVXMABk06H32sXfmUc|heavy metal
+OLAK5uy_nc3dHmM6xdsySO1SSxYLYzlm82rVZ1pfM|1970
+OLAK5uy_nCBf4OZxhktV5fD5m1MSPW-MT5Q5X1M3Y|progressive rock
+OLAK5uy_ncdOEu73BZOK8QYb_xGUK0hpQXdisdPLg|
+OLAK5uy_ncdOEu73BZOK8QYb_xGUK0hpQXdisdPLg|bryan adams
+OLAK5uy_nCgOPExk_WaDhRdaNUk-gGQYeZrXD5l0k|
+OLAK5uy_nCmmq03HsHVw9jrLUPm1SfKXIwuCQ1hXk|grunge
+OLAK5uy_nCr_RgI5zqHZe4xKMF_h__vrHZN-_Ebn0|electronic
+OLAK5uy_ncZyG7XAJeDMvCLXsLZaMq_ufCjQ9XZ7s|
+OLAK5uy_ncZyG7XAJeDMvCLXsLZaMq_ufCjQ9XZ7s|funk
+OLAK5uy_ndfSxYbwhD5eNvGI-WXYwx8Z_R4dTQSZ8|hard rock
+OLAK5uy_nDM_zUf4Mu7IF9LLjii2b6Gjg6Li3HXmM|soul
+OLAK5uy_nDRKpm1p4Q4CvBLtxtJQ1J-EZtt4fkIv0|
+OLAK5uy_nDRKpm1p4Q4CvBLtxtJQ1J-EZtt4fkIv0|psychedelic rock
+OLAK5uy_ndUE4Qs7Ef0ZcuhsfkD_LvrbFvp8ElUjU|ws2010 - 20
+OLAK5uy_neb5SwFCMWMYFHXcREm18G3fBAjaIzqj0|glam rock
+OLAK5uy_nEbMw9FToP5riZ-fOhZbRnG8NnFgZFBP8|
+OLAK5uy_nEbMw9FToP5riZ-fOhZbRnG8NnFgZFBP8|classic rock
+OLAK5uy_nEcSGRXq5GYSDxiBrekAwAapU_tueTYh4|
+OLAK5uy_nEcSGRXq5GYSDxiBrekAwAapU_tueTYh4|classic rock
+OLAK5uy_nEfB6Pdk2gmyNmtnqZ9vVVGfb13heBtfE|
+OLAK5uy_nejPGU7GjFc8IdQN4HQAIyu8FqyD49Ag8|classic rock
+OLAK5uy_nESHpF6slX75XhAkZvaSnWgStdVR-n8-0|progressive rock
+OLAK5uy_nevDDy7yyBtRGQMRKMhHTdbCSIcq4rh_s|rock
+OLAK5uy_nEwnIlyPLaExxC4804wr3m7pmh7LESFMo|alternative
+OLAK5uy_nexdS2oZVSF1a0kUJaYg3lHNkuENijmVs|1979
+OLAK5uy_nf6d4JBHVXTocEWoellwztN0Y9nVndffk|singer-songwriter
+OLAK5uy_nfd04cpVQ9Xv0UsOTBshL1TU6O2vz-rhg|
+OLAK5uy_nfGR4qQpyP_b5KxHWKYN1HJx1uaWGu7Mc|gospel
+OLAK5uy_nFIub2OLD7vijOwlF9anPRpB5movwRdyg|punk
+OLAK5uy_nfrHu3aJ-rueCk2EoMILFd0SkbRULRrFc|2002
+OLAK5uy_nfuEf9EQoHtYY0843SNSAakFW996PFDFU|
+OLAK5uy_nfUQQk_nM_uL7WZbtrLTMMEFEqbmwJ_yg|rock
+OLAK5uy_nFVCzKC33_pbXod8tkEAizslcGoDq5fRY|new wave
+OLAK5uy_nFVCzKC33_pbXod8tkEAizslcGoDq5fRY|rock
+OLAK5uy_n_fyQF2s8mD_vYN-7uQyvNgwXd5xZNrFY|progressive rock
+OLAK5uy_ngCWyaLkgWs5_SxW-M3DJnXrO2KmwlRDM|grunge
+OLAK5uy_ngFkZaiOccd84mOWCf4mZKbJrvsPzm8BE|rock
+OLAK5uy_nGfmB-byu_2jnN9DRnA5G-cwkq1MpzSo4|glam rock
+OLAK5uy_nghuCcaK-UarkqQvAOjUxFTzQe9yn6eYg|heavy metal
+OLAK5uy_ngjRhh6VCLrVhv5TizS5kzhVNZy728OkA|rock
+OLAK5uy_nGU-h1JJpwYZnNBNy04ayYC6X_ys0Qs50|punk
+OLAK5uy_nH1sruN0JXdPZvupgKbOMNO7ht-sW4y9M|progressive rock
+OLAK5uy_nHB9DSjQxYMXFKwFIZz1WXXoZuQ4AxYuQ|
+OLAK5uy_nhbc5zfiPX5pBd676rnSHuP7GUUBiyAGU|
+OLAK5uy_nHWCTvQI-G4uNRNvC0AjQr9hVXG54TeSU|folk
+OLAK5uy_ni2_CeutNY820QQnzZQVLVD1smUWAUpFE|
+OLAK5uy_nIDvA68GQU6dFSErUt5wnrNRt0d0jnMVk|folk
+OLAK5uy_niUQbP4XRyCQI8jL_oiEHhgD3kyEIFMSI|classic rock
+OLAK5uy_nJUSkHSwNQxoJvqcTqT9gKUcyPvFEW694|country
+OLAK5uy_njvhAtIk9DaVLT-tGcFIN2b2Pea8-tJ30|funk
+OLAK5uy_nK8u9Q4-Kl8gqK5tHMH0-_Zg-JjLsexkU|hardcore punk
+OLAK5uy_nkb1JLPJDGYlR1_AvMVRgFkipQHwMy3wo|country
+OLAK5uy_nkD6Zio3U9FFS8sBHX6ytnqUc_zEopOj8|
+OLAK5uy_nKpfkOZyL4-IKjk-PcXkCf3A_4lm0Y-A0|hard rock
+OLAK5uy_nkUkeXRFRK4HysGQuhsuUM-kywrlVaJy8|blues
+OLAK5uy_n-lE02j8pQkwGhsL5JLAPvbBAoAmxh9n8|progressive rock
+OLAK5uy_nLFs0lIXlN_2EdZLb8whNOi4K2fjGusyY|
+OLAK5uy_nLFs0lIXlN_2EdZLb8whNOi4K2fjGusyY|soul
+OLAK5uy_nLkgG4TQqe_7FWe7mTT5p_Cxps-kRfEGQ|rock
+OLAK5uy_nlKGiuSIRlQ6FG-uqLMlYk3rPC5HIt8yw|
+OLAK5uy_nlKGiuSIRlQ6FG-uqLMlYk3rPC5HIt8yw|70s
+OLAK5uy_nM21H5TlB6qhDvSPM0ojEwywI-Kwp79gU|new wave
+OLAK5uy_nm3C0nN-sovADKdh74Mgm5spUGFBzoO8Q|grunge
+OLAK5uy_nM82AUr-l5OxTITeZBbC6MqZpk9JxD_OE|progressive rock
+OLAK5uy_nMi553Un-V3VCacIvHuLPUgXfEdPmHaP8|thrash metal
+OLAK5uy_nmPk2SNLs3Yr4kPTCWzlx8uS2ua4aWr5g|rock
+OLAK5uy_nN2dwnkmHvgUw4ns3H2M_5KHJEVFOdI5s|1970
+OLAK5uy_nN7s2YbrVf-n8q-sNHiI0AgH46Zqyzl4U|blues rock
+OLAK5uy_nN7YtSXBt-g3KQAlMn-LV4wSdqfII5PwU|
+OLAK5uy_nnCYsn6_-pTPImZ_UqWiA3DxaaNczxEMA|hard rock
+OLAK5uy_nnN9DS-fyIfzCLTHvi9s5dGhvhFhmGYeo|psychedelic rock
+OLAK5uy_nnOwq7Kt8RYSdV45H-_RQC_CEge7zpQ1Q|90s
+OLAK5uy_nnpEqSSXskT3FlNQBeQBjzfC3BdWGMXSM|1971
+OLAK5uy_nNpWSAbcthQR3MiOdE7Z7zmM-yPsoEOBE|steely dan
+OLAK5uy_nNviG7A7YJM6hXKDYHSheEcy-G0ZY2-Tw|rock
+OLAK5uy_nOHurvpMmjqo5aYFCxC8E25zkQvliHEM8|classic rock
+OLAK5uy_noIcH0mBeZWrm6rU5jPW_Jya8ksytYcEg|rock
+OLAK5uy_nooo3JC0outjzVM0ApvBkpYiQ5wkRzBNo|funk
+OLAK5uy_no-vU9LxxJrL6bFY-xmQTHCxLcF-41y-A|classic rock
+OLAK5uy_noYlvmiTpl1yiZe77jpBiuIHdqVoEZuXo|country
+OLAK5uy_nPb6iug2QaD3yptHN4sCvSIqCUyR7pVKg|soul
+OLAK5uy_n-pdHwksMVR4C5B1H6_dmtNkJ-iKVgSKo|classic rock
+OLAK5uy_npsqlXDiCIU5J2Hvz6iHxTfFeZUf3tuH8|jazz
+OLAK5uy_nPUeM-5XX4WoMWkkzpnqVWZdMj0zKGAdo|progressive rock
+OLAK5uy_nq8TIfZ-S-rUV0seOM62g6Q0laHAni_VM|post-punk
+OLAK5uy_nqG96Z8zstHqd-PULzqLHakGadraYmEjI|progressive rock
+OLAK5uy_n_qg-cX94HK0ye9ARjsnOlbB32Jx2Vt4E|
+OLAK5uy_n_qg-cX94HK0ye9ARjsnOlbB32Jx2Vt4E|library
+OLAK5uy_n_qg-cX94HK0ye9ARjsnOlbB32Jx2Vt4E|rock
+OLAK5uy_nqIG2YEjCh4DEX7rj7nP3psr0WRSHDeH8|rock
+OLAK5uy_nQjwDAhgYABjZ9X1e5TunKwGvOkcHTb3s|soul
+OLAK5uy_nQU3QsLLg_l4dT8wNKtd0qOJ_0EwoDUIo|
+OLAK5uy_nQU3QsLLg_l4dT8wNKtd0qOJ_0EwoDUIo|80s
+OLAK5uy_nQZJkw-UdjOttfrJTIWo3Z3zeD9YkGYfs|alt-country
+OLAK5uy_nR58tkLDhg526MZrPiWFKvOmJr4XFeoKQ|progressive rock
+OLAK5uy_nr7ohxTFj02Z7O7eA_qlHzSmq83oSw8S0|southern rock
+OLAK5uy_nr8YnDrluwaR9wcLdR_mADsZAr3wMQrNc|1973
+OLAK5uy_nRCYWU0eoouz-p_SSkU2qD7XGRoeC9ztQ|classic rock
+OLAK5uy_nrEpf5AAIWuNyg6r-wLZCpVa0y6kfXfkA|hard rock
+OLAK5uy_nRHU8CpOy9HdclgOKop8rWO3m8HtCMqyI|blues
+OLAK5uy_nrTf4uK4d14vKnEk4dm0MBhS_nF2fAY0I|
+OLAK5uy_nrTf4uK4d14vKnEk4dm0MBhS_nF2fAY0I|pop
+OLAK5uy_nrukZ7g5IKTUEAygMuP2f4_TQ6Y3NpNbc|
+OLAK5uy_nSd6GJhWlAe8tiF02DFtYdIxGjEz7a_Ns|soul
+OLAK5uy_nSeoXsklJPX98VYBvZamZWomqOa08t76U|rock
+OLAK5uy_nsILyfm5bZ84Riyc1tmeFWwTkv64OcWS4|country
+OLAK5uy_nsJFFU4nNsAa7tW_MQITPT2faSufTVuGA|1977
+OLAK5uy_nSNWQFoy7C0TGYo63EH1R-WBxOrECV5mc|hard rock
+OLAK5uy_nSpdcZIperF5XmDth22lwwSPLwmWAQmTY|blues rock
+OLAK5uy_n-Sr2OC76SAe6oqg0uERdzoWZKrD2YMPk|
+OLAK5uy_nsWIaB744ISzHjaG7UNPW1OeGK1PE1Fho|alt-country
+OLAK5uy_nswo1jp2sgcPk7n2cCRlEiEMfA6xLEqHE|grunge
+OLAK5uy_ns_zqCLjZ6CXF0cji36OJNwTjH1YRYO_4|70s
+OLAK5uy_nT1dTnSx0PDBZQ6b0OKwypJWAobugeRWg|alt-country
+OLAK5uy_nt1EGRLs8dljkOjozHvbrbSy_QEzn316s|rock
+OLAK5uy_nTaZkl4XWgXm23DMuAVRmxetjvXCfvexw|classic rock
+OLAK5uy_ntjcypSvASYdFYdIopp6UPCoYiqV5aTiQ|1980
+OLAK5uy_ntJWsZuCtiYpMf2hA0crP4XVLi17eyTz0|singer-songwriter
+OLAK5uy_ntOvc5i945mgCJQQ1d8G4hbuYQ-czjMbU|grunge
+OLAK5uy_ntPPj4_x9NnIkT2ySBbOojRMuI4giHcZw|grunge
+OLAK5uy_nttS--VV4PWwOfKiK_21pM09b3oZZWSZ8|progressive rock
+OLAK5uy_nTY8Z2Yrq5vDuwGyNMlksPuBU6vOONhhI|rock
+OLAK5uy_nu7yA3Wy92xEvE0KVAbvr2ri07qszrWsw|00s
+OLAK5uy_nUDJoOUv9yLrBb2Ok4qSSihCSqk8B3dig|psychedelic rock
+OLAK5uy_nUN0Se9MxUILr7oxbyaFLW9j6rOcU8JxQ|classic rock
+OLAK5uy_nUW5pD1rcj8z7eTZgxkGnTPziEjB5mGMQ|
+OLAK5uy_nv8vd3O8DoowQMWp2K-ifou6lh7fseLrY|southern rock
+OLAK5uy_nVH40zVf3xneWh9HG1bmLuycuZPZoIE6A|
+OLAK5uy_nVH40zVf3xneWh9HG1bmLuycuZPZoIE6A|country
+OLAK5uy_nvlpZLPE7acPh4D5k2lvtdFCe68yEIqV4|jazz
+OLAK5uy_nvurVFXWLnwA3idjYmPGJdWNppPvF3yVY|heavy metal
+OLAK5uy_nVVQMBH7FJdzQIq9FMoHf60417YQKoONk|
+OLAK5uy_nVVQMBH7FJdzQIq9FMoHf60417YQKoONk|soundtrack
+OLAK5uy_nw6S0ePRCWdoP0IsrmoEzE2UHJ07PuhTY|punk
+OLAK5uy_nWrLKZO2HcTJnp7hwzeXOw8vZXG2TR7BU|classic rock
+OLAK5uy_nwXsZEiYU8LCqIVC0VJbtTMHEbjKUX7S8|blues rock
+OLAK5uy_nx4hPsA_kiH0KOqqY_rKSWt2v3jSMUsuA|classic rock
+OLAK5uy_nx4LqjNrBbNQF86kPPO2VMw_mGgg9oF9c|classic rock
+OLAK5uy_nXbjv25SY3_TzOWsqslQ1O8EB3MQzZ1_o|country
+OLAK5uy_nXBkfUrDF3y0NS6xdCm_fpGQgPaThkQKE|hard rock
+OLAK5uy_nXEs0NQCbTtTUHDjx6UXh2lwxODpPpXno|new wave
+OLAK5uy_nXJFT_0W_9S3VS_7clarTcz_nu16nKFmU|classic rock
+OLAK5uy_nXoczg_oafa8pniIiJoUW-uHyoRO_doew|jazz
+OLAK5uy_nXRGEGojgg78dY5pSB0zeH7c1wmZSg2uY|classic rock
+OLAK5uy_nxt5zR5rKu4azQk5aLEI8duv7u3_RuKYw|2006
+OLAK5uy_nYQveK4qDNsFjlxevk9y2cXTBdkxudnVA|horror punk
+OLAK5uy_nyS3OTRnDYFx3w_CKW9QTxbEyoKR0bwxk|classic rock
+OLAK5uy_nYspP4ppMZqQQ38qfoLJ9AwliD5rphJ6w|
+OLAK5uy_nYspP4ppMZqQQ38qfoLJ9AwliD5rphJ6w|country
+OLAK5uy_nzckiJGcgA8JYvv8Aj76rpk6-VuHBM1_Q|1975
+OLAK5uy_nzg4v05aNnFD-abBvioU-7_c-s48bNhF8|alternative rock
+OLAK5uy_nZkawnoZKcc_BaaSwEKtNdg5Qi6q4rfVQ|progressive rock
+OLAK5uy_nzLnF9XNOY8eLPgONX0HCR8iiKl8uWpGk|post-hardcore
+OLAK5uy_nzUiI00ZZ2n8s9NO20-QczPqJekPDj4go|soul
+PLAu_Y6V7IbIcZ-aQrckrjC67t77ekI--P|
+PLLIRtkuwE0TseYzsI4N-AEwNokkIx9jFy|
+PLLIRtkuwE0TseYzsI4N-AEwNokkIx9jFy|rock
+PLLqHvCY0wW0s34Ksj3fTwdwVzZFKovWZ8|
+PLuRfAMqRDX-a4i_gYKLPPScfhyW7E4ROC|
+PLuRfAMqRDX-ZQjRZ-r1gv2W58NLVetThF|
+PLvpYo_2ILJrwu5ccBynJ-umjVwgqi-Oqa|
+RDCLAK5uy_li40oRtkZfR06nf8rRzgRMraDx764TEN0|
+RDCLAK5uy_li40oRtkZfR06nf8rRzgRMraDx764TEN0|baroque
+RDCLAK5uy_li40oRtkZfR06nf8rRzgRMraDx764TEN0|cello
+RDCLAK5uy_li40oRtkZfR06nf8rRzgRMraDx764TEN0|classical
+RDCLAK5uy_li40oRtkZfR06nf8rRzgRMraDx764TEN0|instrumental
+</file>
+
+<file path="data/plist.txt">
+
+</file>
+
+<file path="data/spotify-api.txt">
+5faa90302f254fc7b4766f2bac1e5185
+</file>
+
+<file path="lib/bkp/normalize-lib.sh.bkp">
+#!/usr/bin/env bash
+# DESC: Playlist normalization helpers for ytplm
+# TAGS: bash, sqlite, normalize, ytplm
+
+: <<'DOC'
+Normalization module for ytplm.
+
+Purpose:
+- identify playlists with inconsistent artist/album metadata
+- allow the user to choose or enter the correct values
+- sanitize custom values before showing the final confirmation
+- update all tracks in the chosen playlist to those values
+- save normalization rules for future rebuilds
+DOC
+
+list_inconsistent_playlists() {
+    local norm_log="${LOG_DIR:-$PROJECT_ROOT/logs}/inconsistent-playlists.log"
+
+    mkdir -p "$(dirname "$norm_log")" || return 1
+
+    sqlite3 -readonly "$DB" "
+        SELECT
+            playlist_id,
+            GROUP_CONCAT(DISTINCT COALESCE(NULLIF(TRIM(artist), ''), '[blank artist]')),
+            GROUP_CONCAT(DISTINCT COALESCE(NULLIF(TRIM(album), ''), '[blank album]')),
+            SUM(
+                CASE
+                    WHEN COALESCE(TRIM(artist), '') = ''
+                      OR COALESCE(TRIM(album), '') = ''
+                    THEN 1
+                    ELSE 0
+                END
+            ) AS blank_rows
+        FROM tracks
+        GROUP BY playlist_id
+        HAVING COUNT(
+                   DISTINCT COALESCE(NULLIF(TRIM(artist), ''), '[blank artist]')
+                         || ' - ' ||
+                         COALESCE(NULLIF(TRIM(album), ''), '[blank album]')
+               ) > 1
+            OR SUM(
+                   CASE
+                       WHEN COALESCE(TRIM(artist), '') = ''
+                         OR COALESCE(TRIM(album), '') = ''
+                       THEN 1
+                       ELSE 0
+                   END
+               ) > 0;
+    " | while IFS='|' read -r id artists albums blank_rows; do
+        local first_artist
+        local first_album
+        local suffix=""
+
+        first_artist=$(echo "$artists" | cut -d',' -f1)
+        first_album=$(echo "$albums" | cut -d',' -f1)
+
+        if [[ "${blank_rows:-0}" -gt 0 ]]; then
+            suffix=" [blank rows: $blank_rows]"
+        fi
+
+        echo "$id|$first_artist - $first_album$suffix"
+    done | tee "$norm_log"
+}
+
+normalize_playlist_id() {
+    local pid="$1"
+    local artist
+    local album
+    local combo
+    local selection
+    local confirm
+    local sel_artist=""
+    local sel_album=""
+    local raw_input_artist=""
+    local raw_input_album=""
+    local escaped_artist
+    local escaped_album
+    local raw_title=""
+    local display_artist
+    local display_album
+    local -a combos
+    local raw_db=""
+    local norm_rules_file="${DATA_DIR:-$PROJECT_ROOT/data}/normalization-rules.tsv"
+
+    if [[ -n "${RAW_DB:-}" ]]; then
+        raw_db="$RAW_DB"
+    elif [[ -n "${DATA_DIR:-}" ]]; then
+        raw_db="$DATA_DIR/raw-metadata.db"
+    else
+        raw_db="$PROJECT_ROOT/data/raw-metadata.db"
+    fi
+
+    if [[ -f "$raw_db" ]]; then
+        raw_title="$(sqlite3 -readonly "$raw_db" "
+            SELECT title
+            FROM raw_playlists
+            WHERE playlist_id = '$(sqlite_escape "$pid")'
+            LIMIT 1;
+        " 2>/dev/null)"
+    fi
+
+    echo -e "\nUnique artist/album combinations for playlist $pid:\n" >&2
+    [[ -n "${raw_title:-}" ]] && echo -e "Raw playlist title: ${CYAN}$raw_title${RESET}\n" >&2
+
+    mapfile -t combos < <(sqlite3 -readonly "$DB" "
+        SELECT DISTINCT
+            COALESCE(artist, '') || '|' || COALESCE(album, '')
+        FROM tracks
+        WHERE playlist_id = '$(sqlite_escape "$pid")';
+    ")
+
+    if [[ "${#combos[@]}" -eq 0 ]]; then
+        echo -e "${YELLOW}No track rows found for playlist ${pid}.${RESET}"
+        return 1
+    fi
+
+    for i in "${!combos[@]}"; do
+        artist="$(cut -d'|' -f1 <<< "${combos[$i]}")"
+        album="$(cut -d'|' -f2 <<< "${combos[$i]}")"
+
+        display_artist="$artist"
+        display_album="$album"
+
+        [[ -n "${display_artist//[[:space:]]/}" ]] || display_artist="[blank artist]"
+        [[ -n "${display_album//[[:space:]]/}" ]] || display_album="[blank album]"
+
+        printf "%2d) %s — %s\n" "$((i + 1))" "$display_artist" "$display_album"
+    done
+
+    echo " C) Enter custom artist and album"
+    echo " 0) Cancel"
+
+    while true; do
+        echo -ne "\nChoose correct combination (number, C for custom, or 0 to cancel): "
+        read -r selection
+
+        if [[ "$selection" == "0" ]]; then
+            echo -e "${YELLOW}Cancelled. Returning to playlist selection.${RESET}"
+            return 0
+
+        elif [[ "$selection" =~ ^[0-9]+$ ]] && (( selection >= 1 && selection <= ${#combos[@]} )); then
+            combo="${combos[$((selection - 1))]}"
+            sel_artist="$(cut -d'|' -f1 <<< "$combo")"
+            sel_album="$(cut -d'|' -f2 <<< "$combo")"
+
+            if [[ -z "${sel_artist//[[:space:]]/}" || -z "${sel_album//[[:space:]]/}" ]]; then
+                echo -e "${YELLOW}That selection contains a blank artist or album. Use C to enter custom values.${RESET}"
+                continue
+            fi
+
+            break
+
+        elif [[ "$selection" =~ ^[Cc]$ ]]; then
+            while true; do
+                echo -ne "Enter custom artist: "
+                read -r raw_input_artist
+                echo -ne "Enter custom album: "
+                read -r raw_input_album
+
+                sel_artist="$(sanitize_db_entry "$raw_input_artist")"
+                sel_album="$(sanitize_db_entry "$raw_input_album")"
+
+                if [[ -z "$sel_artist" || -z "$sel_album" ]]; then
+                    echo -e "${RED}Both artist and album must be non-empty after sanitizing.${RESET}"
+                    continue
+                fi
+
+                echo -e "\nYou entered:"
+                echo -e "  Artist: ${CYAN}$raw_input_artist${RESET}"
+                echo -e "  Album:  ${CYAN}$raw_input_album${RESET}"
+
+                echo -e "\nThis will be written to metadata.db:"
+                echo -e "  Artist: ${YELLOW}$sel_artist${RESET}"
+                echo -e "  Album:  ${YELLOW}$sel_album${RESET}"
+
+                echo -ne "\nIs this correct? (y/n): "
+                read -r confirm
+
+                if [[ "$confirm" =~ ^[Yy]$ ]]; then
+                    break 2
+                else
+                    echo -e "${YELLOW}Let's try again...${RESET}"
+                fi
+            done
+
+        else
+            echo -e "${RED}Invalid selection. Please enter a valid number, C for custom, or 0 to cancel.${RESET}"
+        fi
+    done
+
+    escaped_artist="$(sqlite_escape "$sel_artist")"
+    escaped_album="$(sqlite_escape "$sel_album")"
+
+    echo -e "\nUpdating tracks in playlist $pid to artist='${YELLOW}$sel_artist${RESET}', album='${YELLOW}$sel_album${RESET}'..."
+
+    sqlite3 "$DB" "
+        UPDATE tracks
+        SET artist = '$escaped_artist',
+            album  = '$escaped_album'
+        WHERE playlist_id = '$(sqlite_escape "$pid")';
+    " || {
+        echo -e "${RED}Failed to update playlist ${pid}.${RESET}"
+        return 1
+    }
+
+    mkdir -p "$(dirname "$norm_rules_file")" || {
+        echo -e "${RED}Failed to create rules directory.${RESET}"
+        return 1
+    }
+
+    if [[ ! -f "$norm_rules_file" ]]; then
+        printf 'playlist_id|artist|album\n' > "$norm_rules_file"
+    fi
+
+    printf '%s|%s|%s\n' "$pid" "$sel_artist" "$sel_album" >> "$norm_rules_file"
+
+    echo -e "${GREEN}Done.${RESET}"
+    echo -e "${CYAN}Saved rule:${RESET} $pid | $sel_artist | $sel_album"
+}
+
+normalize_main() {
+    local pick
+    local chosen_id
+    local id
+    local info
+    local -a entries
+
+    ensure_environment || return $?
+
+    echo -e "${CYAN}=== Normalize Playlist Artist/Album ===${RESET}"
+    echo
+
+    mapfile -t entries < <(list_inconsistent_playlists)
+
+    if [[ "${#entries[@]}" -eq 0 ]]; then
+        echo -e "${GREEN}All playlists appear to be normalized.${RESET}"
+        return 0
+    fi
+
+    echo "Playlists needing normalization:"
+    echo
+
+    for i in "${!entries[@]}"; do
+        id="${entries[$i]%%|*}"
+        info="${entries[$i]#*|}"
+        printf "%2d) %s • %s\n" "$((i + 1))" "$id" "$info"
+    done
+
+    while true; do
+        echo -ne "\nChoose playlist to normalize (number, or 0 to return): "
+        read -r pick
+
+        if [[ "$pick" == "0" ]]; then
+            return 0
+        elif [[ "$pick" =~ ^[0-9]+$ ]] && (( pick >= 1 && pick <= ${#entries[@]} )); then
+            chosen_id="${entries[$((pick - 1))]%%|*}"
+            normalize_playlist_id "$chosen_id"
+            return $?
+        else
+            echo -e "${RED}Invalid selection. Please enter a number between 1 and ${#entries[@]}, or 0 to return.${RESET}"
+        fi
+    done
+}
+</file>
+
+<file path="lib/bootstrap.sh">
+#!/usr/bin/env bash
+# DESC: Bootstrap ytplm runtime environment
+# TAGS: bash, sqlite3, setup, bootstrap, ytplm
+
+: <<'DOC'
+Ensures the ytplm runtime environment exists and is usable.
+
+What it does:
+- Loads config.sh if needed
+- Verifies required dependencies for bootstrap
+- Creates required directories/files
+- Initializes the SQLite database schema if missing
+
+Primary function:
+- ensure_environment
+
+Compatibility alias:
+- initialize_environment
+
+Intended use:
+source "lib/config.sh"
+source "lib/bootstrap.sh"
+ensure_environment
+DOC
+
+# Load config if this file is sourced standalone and the caller has not done so.
+if [[ -z "${YTPLM_CONFIG_LOADED:-}" ]]; then
+    _BOOTSTRAP_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+    source "${_BOOTSTRAP_DIR}/config.sh"
+fi
+
+bootstrap_info() {
+    echo -e "${CYAN}[INFO] $*${RESET}"
+}
+
+bootstrap_warn() {
+    echo -e "${YELLOW}[WARN] $*${RESET}"
+}
+
+bootstrap_error() {
+    echo -e "${RED}Error:${RESET} $*" >&2
+}
+
+require_command() {
+    local cmd="$1"
+
+    if ! command -v "$cmd" >/dev/null 2>&1; then
+        bootstrap_error "Required command not found: $cmd"
+        return 1
+    fi
+}
+
+ensure_directories() {
+    mkdir -p "$BASE_DIR" || {
+        bootstrap_error "Failed to create base directory: $BASE_DIR"
+        return 1
+    }
+}
+
+ensure_files() {
+    local playlist_file="${PLAYLIST_FILE:-$BASE_DIR/plist.txt}"
+
+    if [[ ! -f "$playlist_file" ]]; then
+        : > "$playlist_file" || {
+            bootstrap_error "Failed to create playlist file: $playlist_file"
+            return 1
+        }
+    fi
+
+    if [[ ! -f "$LOG_FILE" ]]; then
+        : > "$LOG_FILE" || {
+            bootstrap_error "Failed to create log file: $LOG_FILE"
+            return 1
+        }
+    fi
+}
+
+initialize_database() {
+    if ! sqlite3 "$DB_FULL_PATH" <<'EOF'
+PRAGMA foreign_keys = ON;
+
+CREATE TABLE IF NOT EXISTS tracks (
+    id TEXT PRIMARY KEY,
+    playlist_id TEXT NOT NULL,
+    downloaded INTEGER DEFAULT 0,
+    tagged INTEGER DEFAULT 0,
+    genre TEXT,
+    track_number INTEGER NOT NULL,
+    artist TEXT NOT NULL,
+    album TEXT NOT NULL,
+    title TEXT NOT NULL,
+    thumbnail_url TEXT
+);
+
+CREATE INDEX IF NOT EXISTS idx_playlist_id ON tracks(playlist_id);
+CREATE INDEX IF NOT EXISTS idx_track_number ON tracks(track_number);
+CREATE INDEX IF NOT EXISTS idx_downloaded ON tracks(downloaded);
+EOF
+    then
+        bootstrap_error "Failed to initialize database: $DB_FULL_PATH"
+        return "${EXIT_DB_ERROR:-4}"
+    fi
+}
+
+ensure_environment() {
+    require_command sqlite3 || return "${EXIT_DEPENDENCY_MISSING:-3}"
+
+    ensure_directories || return $?
+    ensure_files || return $?
+    initialize_database || return $?
+
+    return "${EXIT_SUCCESS:-0}"
+}
+
+# Compatibility alias for older scripts that may call this name.
+initialize_environment() {
+    ensure_environment
+}
+</file>
+
+<file path="lib/common.sh">
+#!/usr/bin/env bash
+# DESC: Common shared helpers for ytplm
+# TAGS: bash, logging, sqlite, helpers, ytplm
+
+: <<'DOC'
+Common shared helpers used across ytplm modules.
+
+Provides:
+- log_info
+- log_error
+- log_debug
+- sqlite_escape
+- sanitize_db_entry
+- sanitize_filename
+DOC
+
+log_info() {
+    local color="$1"
+    shift
+    echo -e "${color}[INFO] $*${RESET}"
+}
+
+log_error() {
+    echo "[ERROR] $*" >&2
+    echo "[ERROR] $*" >> "$LOG_FILE"
+}
+
+log_debug() {
+    echo "[DEBUG] $*" >> "$LOG_FILE"
+}
+
+sqlite_escape() {
+    local input="$1"
+    printf '%s\n' "$input" | sed "s/'/''/g" | tr -d '\0'
+}
+
+sanitize_db_entry() {
+    local input="$1"
+    printf '%s' "$input" |
+        tr -d '\000' |
+        sed 's/[[:space:]]\+/ /g; s/^ //; s/ $//'
+}
+
+sanitize_filename() {
+    local input="$1"
+
+    printf '%s' "$input" |
+        tr -d '\000' |
+        sed '
+            s#[/\\:*?"<>|]# #g
+            s/[[:cntrl:]]//g
+            s/[[:space:]]\+/ /g
+            s/^ *//
+            s/ *$//
+            s/[ .-]*$//
+            s/^[ .-]*//
+        '
+}
+</file>
+
+<file path="lib/config.sh">
+#!/usr/bin/env bash
+
+[[ -n "${YTPLM_CONFIG_LOADED:-}" ]] && return 0
+readonly YTPLM_CONFIG_LOADED=1
+
+# DESC: Shared configuration for ytplm
+# TAGS: bash, config, sqlite, ytplm
+
+_CONFIG_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+readonly CONFIG_DIR="$_CONFIG_DIR"
+readonly PROJECT_ROOT="$(cd -- "$CONFIG_DIR/.." && pwd)"
+
+# --- Path Configuration ---
+readonly BASE_DIR="$PROJECT_ROOT/data"
+readonly DB_FILE="metadata.db"
+readonly DB_FULL_PATH="$BASE_DIR/$DB_FILE"
+readonly DB="$DB_FULL_PATH"
+readonly RAW_DB_PATH="${BASE_DIR}/raw-metadata.db"
+
+readonly PLAYLIST_FILE="$BASE_DIR/plist.txt"
+readonly LOG_FILE="$BASE_DIR/logfile"
+readonly NORMALIZE_RULES="$BASE_DIR/normalization-rules.tsv"
+
+# Script and Asset Paths
+readonly SANITY_AWK="${CONFIG_DIR}/ytplm_sanitize.awk"
+readonly APPLY_NORM_SCRIPT="${PROJECT_ROOT}/tools/apply-normalization-rules.sh"
+
+# --- Environment & API ---
+readonly DOWNLOAD_DIR="$HOME/Music"
+readonly LASTFM_API_KEY="b4dae3460a85d9b4b646216a02562bd0"
+export SPOTIFY_CLIENT_ID='5faa90302f254fc7b4766f2bac1e5185'
+export SPOTIFY_CLIENT_SECRET='12039fb4b6be454f9dce84b637b3b0ed'
+
+# --- UI & Formatting ---
+readonly RED="\e[31m"
+readonly GREEN="\e[32m"
+readonly YELLOW="\e[33m"
+readonly BLUE="\e[34m"
+readonly CYAN="\e[36m"
+readonly RESET="\e[0m"
+
+readonly SCRIPT_NAME="$(basename "$0")"
+readonly TRACK_NUMBER_FORMAT="%02d"
+
+# --- Defaults & Exit Codes ---
+readonly DEFAULT_PLAYLIST_TITLE="Untitled Playlist"
+readonly DEFAULT_TRACK_TITLE="Untitled Track"
+readonly DEFAULT_ARTIST="Unknown Artist"
+readonly DEFAULT_ALBUM="Unknown Album"
+
+readonly EXIT_SUCCESS=0
+readonly EXIT_INVALID_ARGS=1
+readonly EXIT_FILE_NOT_FOUND=2
+readonly EXIT_DEPENDENCY_MISSING=3
+readonly EXIT_DB_ERROR=4
+</file>
+
+<file path="lib/download-db.sh">
+#!/usr/bin/env bash
+# DESC: Download database helpers for ytplm
+# TAGS: bash, sqlite, download, db, ytplm
+
+: <<'DOC'
+Download database helpers for ytplm.
+
+Responsibilities:
+- read playlist/track metadata needed by downloads
+- list playlists eligible for download
+- read/write cached genre values
+- update downloaded/tagged state in SQLite
+DOC
+
+get_playlist_info() {
+    local playlist_id="$1"
+
+    sqlite3 -separator '|' "$DB" "
+        SELECT artist, album
+        FROM tracks
+        WHERE playlist_id = '$(sqlite_escape "$playlist_id")'
+        LIMIT 1;
+    "
+}
+
+get_playlist_thumbnail() {
+    local playlist_id="$1"
+
+    sqlite3 "$DB" "
+        SELECT thumbnail_url
+        FROM tracks
+        WHERE playlist_id = '$(sqlite_escape "$playlist_id")'
+        LIMIT 1;
+    "
+}
+
+get_playlist_first_track() {
+    local playlist_id="$1"
+
+    sqlite3 "$DB" "
+        SELECT id
+        FROM tracks
+        WHERE playlist_id = '$(sqlite_escape "$playlist_id")'
+        ORDER BY track_number
+        LIMIT 1;
+    "
+}
+
+get_playlist_track_count() {
+    local playlist_id="$1"
+
+    sqlite3 "$DB" "
+        SELECT COUNT(*)
+        FROM tracks
+        WHERE playlist_id = '$(sqlite_escape "$playlist_id")';
+    "
+}
+
+get_playlist_genre() {
+    local playlist_id="$1"
+
+    sqlite3 "$DB" "
+        SELECT genre
+        FROM tracks
+        WHERE playlist_id = '$(sqlite_escape "$playlist_id")'
+          AND genre IS NOT NULL
+          AND TRIM(genre) != ''
+        LIMIT 1;
+    "
+}
+
+update_playlist_genre() {
+    local playlist_id="$1"
+    local genre="$2"
+
+    sqlite3 "$DB" "
+        UPDATE tracks
+        SET genre = '$(sqlite_escape "$genre")'
+        WHERE playlist_id = '$(sqlite_escape "$playlist_id")';
+    "
+}
+
+list_downloadable_playlists() {
+    sqlite3 -separator '|' "$DB" "
+        SELECT
+            playlist_id,
+            artist,
+            album,
+            COUNT(*) AS total_tracks,
+            SUM(CASE WHEN downloaded = 0 THEN 1 ELSE 0 END) AS remaining
+        FROM tracks
+        WHERE artist IS NOT NULL
+          AND TRIM(artist) != ''
+          AND album IS NOT NULL
+          AND TRIM(album) != ''
+        GROUP BY playlist_id
+        HAVING remaining > 0
+           AND COUNT(DISTINCT artist || '|' || album) = 1
+        ORDER BY artist COLLATE NOCASE, album COLLATE NOCASE;
+    "
+}
+
+get_playlist_track_rows() {
+    local playlist_id="$1"
+
+    sqlite3 -separator '|' "$DB" "
+        SELECT track_number, title, id
+        FROM tracks
+        WHERE playlist_id = '$(sqlite_escape "$playlist_id")'
+          AND downloaded = 0
+        ORDER BY track_number;
+    "
+}
+
+mark_track_downloaded() {
+    local track_id="$1"
+
+    sqlite3 "$DB" "
+        UPDATE tracks
+        SET downloaded = 1
+        WHERE id = '$(sqlite_escape "$track_id")';
+    "
+}
+
+mark_track_tagged() {
+    local track_id="$1"
+
+    sqlite3 "$DB" "
+        UPDATE tracks
+        SET tagged = 1
+        WHERE id = '$(sqlite_escape "$track_id")';
+    "
+}
+</file>
+
+<file path="lib/download-genre.sh">
+#!/usr/bin/env bash
+# DESC: Download genre helpers for ytplm
+# TAGS: bash, curl, jq, genre, lastfm, ytplm
+
+: <<'DOC'
+Genre helpers for ytplm downloads.
+
+Responsibilities:
+- fetch album genre from Last.fm
+- sanitize returned genre data
+- cache genre once per playlist in SQLite
+- reuse cached genre on later downloads
+DOC
+
+fetch_lastfm_genre() {
+    local artist="$1"
+    local album="$2"
+    local response
+    local genre
+
+    [[ -n "${LASTFM_API_KEY:-}" ]] || {
+        log_debug "LASTFM_API_KEY is empty; skipping genre lookup"
+        return 1
+    }
+
+    response="$(
+        curl -fsS --get 'https://ws.audioscrobbler.com/2.0/' \
+            --data-urlencode "method=album.getinfo" \
+            --data-urlencode "api_key=$LASTFM_API_KEY" \
+            --data-urlencode "artist=$artist" \
+            --data-urlencode "album=$album" \
+            --data-urlencode "format=json" \
+            2>>"$LOG_FILE"
+    )" || {
+        log_error "Last.fm genre lookup failed for: $artist - $album"
+        return 1
+    }
+
+    genre="$(
+        jq -r '
+            .album.tags.tag
+            | if type == "array" and length > 0 then .[0].name
+              elif type == "object" then .name
+              else empty end
+        ' <<< "$response" 2>>"$LOG_FILE"
+    )"
+
+    genre="$(sanitize_db_entry "${genre:-}")"
+
+    [[ -n "$genre" ]] || return 1
+
+    printf '%s\n' "$genre"
+    return 0
+}
+
+ensure_playlist_genre() {
+    local playlist_id="$1"
+    local artist="$2"
+    local album="$3"
+    local cached_genre
+    local fetched_genre
+
+    cached_genre="$(get_playlist_genre "$playlist_id")"
+    if [[ -n "$cached_genre" ]]; then
+        printf '%s\n' "$cached_genre"
+        return 0
+    fi
+
+    fetched_genre="$(fetch_lastfm_genre "$artist" "$album")" || {
+        log_debug "No genre fetched for playlist $playlist_id ($artist - $album)"
+        return 1
+    }
+
+    update_playlist_genre "$playlist_id" "$fetched_genre" || {
+        log_error "Failed to cache genre for playlist: $playlist_id"
+        return 1
+    }
+
+    printf '%s\n' "$fetched_genre"
+    return 0
+}
+</file>
+
+<file path="lib/download-lib.sh">
+#!/usr/bin/env bash
+# DESC: Download orchestration for ytplm
+# TAGS: bash, download, orchestration, ytplm
+
+: <<'DOC'
+Download orchestration module for ytplm.
+
+Responsibilities:
+- coordinate playlist download flow
+- rely on specialized helpers for DB, genre, tagging, and UI
+- expose download_main and download_playlist_by_id
+DOC
+
+download_playlist_by_id() {
+    local playlist_id="$1"
+    local artist
+    local album
+    local genre=""
+    local safe_artist
+    local safe_album
+    local cover_dir
+    local total_tracks
+
+    IFS='|' read -r artist album <<< "$(get_playlist_info "$playlist_id")"
+
+    if [[ -z "${artist:-}" || -z "${album:-}" ]]; then
+        log_error "Could not resolve artist/album for playlist: $playlist_id"
+        return 1
+    fi
+
+    safe_artist="$(sanitize_filename "$artist")"
+    safe_album="$(sanitize_filename "$album")"
+
+    ensure_download_dirs "$artist" "$album" "$safe_artist" "$safe_album" || return 1
+
+    cover_dir="$DOWNLOAD_DIR/$safe_artist/$safe_album"
+
+    log_info "$YELLOW" "
+Downloading:
+$artist
+$album"
+
+    if genre="$(ensure_playlist_genre "$playlist_id" "$artist" "$album")"; then
+        echo "✓ Genre: $genre"
+    else
+        echo "• Genre: unavailable"
+        genre=""
+    fi
+
+    ensure_album_art "$playlist_id" "$cover_dir"
+
+    total_tracks="$(get_playlist_track_count "$playlist_id")"
+
+    while IFS='|' read -r track_number title track_id; do
+        local safe_title
+        local filename
+
+        printf "${GREEN}[%02d/%s]${RESET} %s\n" "$track_number" "$total_tracks" "$title"
+
+        safe_title="$(sanitize_filename "$title")"
+        filename="$DOWNLOAD_DIR/$safe_artist/$safe_album/$(printf "%02d - %s.opus" "$track_number" "$safe_title")"
+
+        if reconcile_existing_file "$filename" "$track_id" "$title" "$artist" "$album" "$genre" "$playlist_id"; then
+            continue
+        fi
+
+        if ! download_track_file "$track_id" "$filename"; then
+            log_error "Download failed for track: $title ($track_id)"
+            echo "An error occurred. Check $LOG_FILE for details."
+            continue
+        fi
+
+        if [[ -s "$filename" ]]; then
+            mark_track_downloaded "$track_id"
+
+            if ! tag_opus_file "$filename" "$title" "$artist" "$album" "$genre" "$track_id" "$playlist_id"; then
+                log_error "Tagging failed for track: $title ($track_id)"
+            fi
+        else
+            [[ -f "$filename" ]] && rm -f "$filename"
+            log_error "Downloaded file missing or empty: $filename"
+        fi
+    done < <(get_playlist_track_rows "$playlist_id")
+
+    return 0
+}
+
+download_main() {
+    local download_all=false
+    local -a selected_ids=()
+
+    ensure_environment || return $?
+    validate_download_dependencies || return $?
+
+    case "${1:-}" in
+        --all|-a)
+            download_all=true
+            shift
+            ;;
+    esac
+
+    if [[ "$download_all" == true ]]; then
+        local playlists
+        local pid
+        local artist
+        local album
+        local total
+        local remaining
+
+        playlists="$(list_downloadable_playlists)"
+
+        if [[ -z "$playlists" ]]; then
+            echo -e "${RED}No playlists available for download.${RESET}"
+            return 0
+        fi
+
+        while IFS='|' read -r pid artist album total remaining; do
+            selected_ids+=("$pid")
+        done <<< "$playlists"
+
+        echo
+        echo "Auto mode: downloading ALL available playlists"
+    else
+        prompt_for_playlist_selection selected_ids || return 0
+    fi
+
+    for playlist_id in "${selected_ids[@]}"; do
+        download_playlist_by_id "$playlist_id"
+    done
+
+    return "${EXIT_SUCCESS:-0}"
+}
+</file>
+
+<file path="lib/download-tagging.sh">
+#!/usr/bin/env bash
+# DESC: Download file and tagging helpers for ytplm
+# TAGS: bash, ffmpeg, yt-dlp, download, tagging, ytplm
+
+: <<'DOC'
+Download file/tagging helpers for ytplm.
+
+Responsibilities:
+- ensure target download directories exist
+- tag downloaded or existing opus files
+- download album art
+- reconcile DB state with existing canonical files
+- download track audio files
+DOC
+
+ensure_download_dirs() {
+    local artist="$1"
+    local album="$2"
+    local safe_artist="$3"
+    local safe_album="$4"
+
+    mkdir -p "$DOWNLOAD_DIR" || {
+        log_error "Failed to create download root: $DOWNLOAD_DIR"
+        return 1
+    }
+
+    mkdir -p "$DOWNLOAD_DIR/$safe_artist/$safe_album" || {
+        log_error "Failed to create album directory for: $artist - $album"
+        return 1
+    }
+
+    return 0
+}
+
+tag_opus_file() {
+    local infile="$1"
+    local title="$2"
+    local artist="$3"
+    local album="$4"
+    local genre="$5"
+    local track_id="$6"
+    local playlist_id="$7"
+    local tmpfile
+    local basename_only
+    local track_number
+    local -a ffmpeg_cmd
+
+    tmpfile="$(mktemp --suffix=".opus")"
+    basename_only="$(basename "$infile" .opus)"
+    track_number="${basename_only%% -*}"
+
+    ffmpeg_cmd=(
+        ffmpeg -nostdin -loglevel error -y
+        -i "$infile"
+        -c copy
+        -metadata "artist=$artist"
+        -metadata "album=$album"
+        -metadata "title=$title"
+        -metadata "track=$track_number"
+        -metadata "track_id=$track_id"
+        -metadata "playlist_id=$playlist_id"
+    )
+
+    if [[ -n "$genre" ]]; then
+        ffmpeg_cmd+=(-metadata "genre=$genre")
+    fi
+
+    ffmpeg_cmd+=("$tmpfile")
+
+    if "${ffmpeg_cmd[@]}"; then
+        if [[ -s "$tmpfile" ]]; then
+            mv "$tmpfile" "$infile"
+            mark_track_tagged "$track_id"
+            return 0
+        fi
+    fi
+
+    rm -f "$tmpfile"
+    return 1
+}
+
+ensure_album_art() {
+    local playlist_id="$1"
+    local cover_dir="$2"
+    local thumb_url
+    local track_id
+
+    if [[ -f "$cover_dir/folder.jpg" ]]; then
+        echo "✓ Album art already exists"
+        return 0
+    fi
+
+    thumb_url="$(get_playlist_thumbnail "$playlist_id")"
+    if [[ -z "$thumb_url" ]]; then
+        echo "  ✗ No thumbnail URL available"
+        return 0
+    fi
+
+    track_id="$(get_playlist_first_track "$playlist_id")"
+    if [[ -z "$track_id" ]]; then
+        echo "  ✗ No track ID found for album art download"
+        return 0
+    fi
+
+    echo "⬇ Downloading album art..."
+
+    if yt-dlp --cookies-from-browser chrome --write-thumbnail --skip-download --convert-thumbnails jpg \
+        --output "$cover_dir/cover" \
+        "https://www.youtube.com/watch?v=$track_id" >>"$LOG_FILE" 2>&1; then
+        if [[ -f "$cover_dir/cover.jpg" ]]; then
+            mv "$cover_dir/cover.jpg" "$cover_dir/folder.jpg"
+            echo "  ✓ Downloaded album art"
+            return 0
+        fi
+    fi
+
+    echo "  ✗ Failed to download album art"
+    rm -f "$cover_dir/cover.jpg"
+    return 0
+}
+
+reconcile_existing_file() {
+    local filename="$1"
+    local track_id="$2"
+    local title="$3"
+    local artist="$4"
+    local album="$5"
+    local genre="$6"
+    local playlist_id="$7"
+
+    if [[ ! -f "$filename" ]]; then
+        return 1
+    fi
+
+    mark_track_downloaded "$track_id"
+
+    if ! tag_opus_file "$filename" "$title" "$artist" "$album" "$genre" "$track_id" "$playlist_id"; then
+        log_error "Failed to retag existing file: $filename"
+        return 1
+    fi
+
+    return 0
+}
+
+download_track_file() {
+    local track_id="$1"
+    local filename="$2"
+
+    if yt-dlp --cookies-from-browser chrome -f bestaudio --extract-audio --audio-format opus \
+        --output "$filename" \
+        --force-overwrites \
+        "https://music.youtube.com/watch?v=$track_id" \
+        --no-warnings >>"$LOG_FILE" 2>&1; then
+        return 0
+    fi
+
+    return 1
+}
+</file>
+
+<file path="lib/download-ui.sh">
+#!/usr/bin/env bash
+# DESC: Download UI and selection helpers for ytplm
+# TAGS: bash, ui, prompts, download, ytplm
+
+: <<'DOC'
+Download UI helpers for ytplm.
+
+Responsibilities:
+- validate download-time dependencies
+- prompt for playlist selection
+- present available playlists to the user
+DOC
+
+validate_download_dependencies() {
+    local missing=0
+
+    if ! command -v sqlite3 >/dev/null 2>&1; then
+        log_error "Required command not found: sqlite3"
+        missing=1
+    fi
+
+    if ! command -v yt-dlp >/dev/null 2>&1; then
+        log_error "Required command not found: yt-dlp"
+        missing=1
+    fi
+
+    if ! command -v ffmpeg >/dev/null 2>&1; then
+        log_error "Required command not found: ffmpeg"
+        missing=1
+    fi
+
+    if ! command -v jq >/dev/null 2>&1; then
+        log_error "Required command not found: jq"
+        missing=1
+    fi
+
+    if ! command -v curl >/dev/null 2>&1; then
+        log_error "Required command not found: curl"
+        missing=1
+    fi
+
+    if [[ "$missing" -ne 0 ]]; then
+        return "${EXIT_DEPENDENCY_MISSING:-3}"
+    fi
+
+    return 0
+}
+
+prompt_for_playlist_selection() {
+    local -n _selected_ids_ref=$1
+    local playlists
+    local i=1
+    local -A idx_to_id=()
+    local -a playlist_ids=()
+    local pid
+    local artist
+    local album
+    local total
+    local remaining
+    local idx
+
+    playlists="$(list_downloadable_playlists)"
+
+    if [[ -z "$playlists" ]]; then
+        echo -e "${RED}No playlists available for download.${RESET}"
+        return 1
+    fi
+
+    echo -e "Available playlists:\n"
+    while IFS='|' read -r pid artist album total remaining; do
+        echo "$i) $artist - $album"
+        idx_to_id[$i]="$pid"
+        playlist_ids+=("$pid")
+        ((i++))
+    done <<< "$playlists"
+
+    echo "0) Download ALL playlists"
+
+    while true; do
+        echo -ne "\nChoose playlist to download (number or press Enter to cancel): "
+        read -r idx
+
+        if [[ -z "$idx" ]]; then
+            return 1
+        elif [[ "$idx" == "0" ]]; then
+            _selected_ids_ref=("${playlist_ids[@]}")
+            return 0
+        elif [[ -n "${idx_to_id[$idx]:-}" ]]; then
+            _selected_ids_ref=("${idx_to_id[$idx]}")
+            return 0
+        else
+            echo "Invalid choice."
+        fi
+    done
+}
+</file>
+
+<file path="lib/functions.sh">
+#!/usr/bin/env bash
+# DESC: Compatibility shim for shared ytplm helpers
+# TAGS: bash, helpers, compatibility, ytplm
+
+: <<'DOC'
+Compatibility wrapper for older code that still sources functions.sh.
+
+Source of truth:
+- shared helpers now live in lib/common.sh
+
+This file should stay minimal and should not grow new logic.
+DOC
+
+_FUNCTIONS_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+source "${_FUNCTIONS_DIR}/common.sh"
+</file>
+
+<file path="lib/metadata-old.sh">
+#!/usr/bin/env bash
+# DESC: Metadata fetching and database update logic for ytplm
+# TAGS: bash, yt-dlp, jq, sqlite, metadata, ytplm
+
+: <<'DOC'
+Metadata feature module for ytplm.
+
+Responsibilities:
+- parse URL/file inputs
+- detect playlist vs single-track URLs
+- fetch metadata with yt-dlp
+- parse metadata with jq
+- insert/update track rows in SQLite
+
+Expected callers:
+- source config.sh
+- source bootstrap.sh
+- source common.sh
+- source metadata.sh
+- call get_metadata_main "$@"
+DOC
+
+is_playlist_url() {
+    local url="$1"
+
+    if [[ "$url" == *"list="* ]]; then
+        return 0
+    fi
+
+    if [[ "$url" =~ ^[A-Za-z0-9_-]{20,}$ ]]; then
+        return 0
+    fi
+
+    return 1
+}
+
+normalize_playlist_url() {
+    local input="$1"
+    local playlist_id
+
+    if [[ "$input" == *"music.youtube.com"* ]] && [[ "$input" == *"list="* ]]; then
+        echo "$input"
+        return 0
+    fi
+
+    if [[ "$input" =~ ^[A-Za-z0-9_-]{20,}$ ]]; then
+        echo "https://music.youtube.com/playlist?list=$input"
+        return 0
+    fi
+
+    if [[ "$input" == *"youtube.com"* ]] && [[ "$input" == *"list="* ]]; then
+        playlist_id=$(echo "$input" | grep -oP 'list=\K[^&]+')
+        if [[ -n "$playlist_id" ]]; then
+            echo "https://music.youtube.com/playlist?list=$playlist_id"
+            return 0
+        fi
+    fi
+
+    log_error "Invalid playlist URL or ID format: $input"
+    return 1
+}
+
+extract_playlist_id() {
+    local input="$1"
+    local playlist_id
+
+    if [[ "$input" =~ ^[A-Za-z0-9_-]{20,}$ ]]; then
+        echo "$input"
+        return 0
+    fi
+
+    if [[ "$input" == *"list="* ]]; then
+        playlist_id=$(echo "$input" | grep -oP 'list=\K[^&]+') || {
+            log_error "Invalid playlist URL format: $input"
+            return 1
+        }
+
+        [[ -n "$playlist_id" ]] || {
+            log_error "Could not extract playlist ID from: $input"
+            return 1
+        }
+
+        echo "$playlist_id"
+        return 0
+    fi
+
+    log_error "Invalid playlist URL or ID format: $input"
+    return 1
+}
+
+validate_metadata_dependencies() {
+    local missing=0
+
+    if ! command -v yt-dlp >/dev/null 2>&1; then
+        log_error "Required command not found: yt-dlp"
+        missing=1
+    fi
+
+    if ! command -v jq >/dev/null 2>&1; then
+        log_error "Required command not found: jq"
+        missing=1
+    fi
+
+    if [[ "$missing" -ne 0 ]]; then
+        return "${EXIT_DEPENDENCY_MISSING:-3}"
+    fi
+
+    return 0
+}
+
+fetch_playlist_metadata() {
+    local url="$1"
+    local metadata
+
+    log_debug "Fetching playlist metadata for: $url"
+
+    metadata=$(yt-dlp --flat-playlist --dump-single-json "$url" 2>>"$LOG_FILE") || {
+        log_error "Failed to fetch playlist metadata for: $url"
+        return 1
+    }
+
+    echo "$metadata"
+}
+
+fetch_track_metadata() {
+    local track_id="$1"
+    local metadata
+
+    log_debug "Fetching track metadata for: $track_id"
+
+    metadata=$(yt-dlp --dump-json "https://www.youtube.com/watch?v=${track_id}" 2>>"$LOG_FILE") || {
+        log_error "Failed to fetch track metadata for: $track_id"
+        return 1
+    }
+
+    if ! echo "$metadata" | jq empty 2>/dev/null; then
+        log_error "Invalid JSON response for track: $track_id"
+        return 1
+    fi
+
+    echo "$metadata"
+}
+
+extract_json_field() {
+    local json="$1"
+    local field="$2"
+    local default="$3"
+    local value
+
+    value=$(jq -r ".$field // \"$default\"" <<< "$json" 2>>"$LOG_FILE") || {
+        log_error "Failed to parse JSON field: $field"
+        echo "$default"
+        return 1
+    }
+
+    echo "$value"
+}
+
+track_exists() {
+    local track_id="$1"
+    local count
+
+    count=$(sqlite3 "$DB" "SELECT COUNT(*) FROM tracks WHERE id = '$(sqlite_escape "$track_id")';")
+    [[ "$count" -gt 0 ]]
+}
+
+insert_track() {
+    local track_id="$1"
+    local playlist_id="$2"
+    local track_number="$3"
+    local title="$4"
+    local artist="$5"
+    local album="$6"
+    local thumbnail_url="$7"
+
+    if ! sqlite3 "$DB" <<EOF
+INSERT OR REPLACE INTO tracks (
+    id,
+    playlist_id,
+    track_number,
+    title,
+    artist,
+    album,
+    thumbnail_url
+) VALUES (
+    '$(sqlite_escape "$track_id")',
+    '$(sqlite_escape "$playlist_id")',
+    $track_number,
+    '$(sqlite_escape "$title")',
+    '$(sqlite_escape "$artist")',
+    '$(sqlite_escape "$album")',
+    '$(sqlite_escape "$thumbnail_url")'
+);
+EOF
+    then
+        log_error "Failed to insert track: $track_id"
+        return 1
+    fi
+}
+
+get_playlist_track_count() {
+    local playlist_id="$1"
+    sqlite3 "$DB" "SELECT COUNT(*) FROM tracks WHERE playlist_id = '$(sqlite_escape "$playlist_id")';"
+}
+
+process_track() {
+    local track_id="$1"
+    local playlist_id="$2"
+    local track_number="$3"
+    local index_display="$4"
+    local total_tracks="$5"
+
+    if track_exists "$track_id"; then
+        local existing_title
+        existing_title=$(sqlite3 "$DB" "SELECT title FROM tracks WHERE id = '$(sqlite_escape "$track_id")';")
+        echo -e "${RED}[$index_display/$total_tracks] Exists:${RESET} $existing_title"
+        return 0
+    fi
+
+    local metadata title artist album thumbnail_url
+    metadata=$(fetch_track_metadata "$track_id") || return 1
+    title=$(sanitize_db_entry "$(extract_json_field "$metadata" "title" "$DEFAULT_TRACK_TITLE")")
+    artist=$(sanitize_db_entry "$(extract_json_field "$metadata" "artist" "$DEFAULT_ARTIST")")
+    album=$(sanitize_db_entry "$(extract_json_field "$metadata" "album" "$DEFAULT_ALBUM")")
+    thumbnail_url=$(extract_json_field "$metadata" "thumbnail" "")
+
+    echo -e "${GREEN}[$index_display/$total_tracks] ${RESET}$title"
+
+    insert_track "$track_id" "$playlist_id" "$track_number" "$title" "$artist" "$album" "$thumbnail_url" || {
+        log_error "Failed to insert track: $track_id"
+        return 1
+    }
+
+    return 0
+}
+
+process_playlist() {
+    local input="$1"
+    local url playlist_id playlist_metadata playlist_title
+    local -a track_ids
+    local total_tracks new_count
+
+    playlist_id=$(extract_playlist_id "$input") || return 1
+    url="https://music.youtube.com/playlist?list=$playlist_id"
+
+    playlist_metadata=$(fetch_playlist_metadata "$url") || return 1
+    playlist_title=$(extract_json_field "$playlist_metadata" "title" "$DEFAULT_PLAYLIST_TITLE")
+
+    log_info "$YELLOW" "$playlist_title"
+
+    mapfile -t track_ids < <(jq -r '.entries[].id' <<< "$playlist_metadata" 2>>"$LOG_FILE")
+    total_tracks=${#track_ids[@]}
+
+    if [[ $total_tracks -eq 0 ]]; then
+        log_error "No tracks found in playlist: $playlist_title"
+        return 1
+    fi
+
+    log_info "$YELLOW" "Processing $total_tracks tracks"
+    echo ""
+
+    for i in "${!track_ids[@]}"; do
+        local track_number=$((i + 1))
+        local index_display
+        local track_id="${track_ids[i]}"
+
+        printf -v index_display "$TRACK_NUMBER_FORMAT" "$track_number"
+
+        process_track "$track_id" "$playlist_id" "$track_number" "$index_display" "$total_tracks" || {
+            log_error "Failed to process track $track_number: $track_id"
+            continue
+        }
+    done
+
+    new_count=$(get_playlist_track_count "$playlist_id")
+    log_debug "Playlist $playlist_id now has $new_count tracks in database"
+
+    return 0
+}
+
+process_url() {
+    local url="$1"
+
+    if is_playlist_url "$url"; then
+        process_playlist "$url"
+    else
+        local track_id
+        track_id=$(echo "$url" | grep -oP '(?<=v=)[^&]+') || {
+            log_error "Invalid track URL: $url"
+            return 1
+        }
+
+        if [[ -z "$track_id" ]]; then
+            log_error "Could not extract track ID from URL: $url"
+            return 1
+        fi
+
+        echo ""
+
+        local dummy_playlist_id="single_track_$track_id"
+        process_track "$track_id" "$dummy_playlist_id" 1 1 1
+    fi
+}
+
+process_url_file() {
+    local url_file="$1"
+
+    [[ -f "$url_file" ]] || {
+        log_error "Playlist file not found: $url_file"
+        return "$EXIT_FILE_NOT_FOUND"
+    }
+
+    local total=0
+    local processed=0
+    local failed=0
+    local line
+    local tmp_file
+
+    tmp_file="$(mktemp)" || {
+        log_error "Failed to create temporary file"
+        return 1
+    }
+
+    while IFS= read -r line || [[ -n "$line" ]]; do
+        [[ -n "${line//[[:space:]]/}" ]] || continue
+        [[ "$line" =~ ^[[:space:]]*# ]] && continue
+        total=$((total + 1))
+    done < "$url_file"
+
+    if [[ "$total" -eq 0 ]]; then
+        rm -f "$tmp_file"
+        log_error "No playlist URLs found in $url_file"
+        return 1
+    fi
+
+    while IFS= read -r line || [[ -n "$line" ]]; do
+        local url
+        url="$(echo "$line" | sed 's/^[[:space:]]*//; s/[[:space:]]*$//')"
+
+        # Preserve blank lines and comments as-is
+        if [[ -z "$url" || "$url" =~ ^# ]]; then
+            printf '%s\n' "$line" >> "$tmp_file"
+            continue
+        fi
+
+        processed=$((processed + 1))
+        echo -e "${CYAN}=== [$processed/$total] Processing source ===${RESET}"
+
+        if process_url "$url"; then
+            echo -e "${GREEN}Processed and removed from plist.txt:${RESET} $url"
+        else
+            failed=$((failed + 1))
+            log_error "Failed to process: $url"
+            printf '%s\n' "$line" >> "$tmp_file"
+        fi
+
+        echo ""
+    done < "$url_file"
+
+    if ! mv "$tmp_file" "$url_file"; then
+        rm -f "$tmp_file"
+        log_error "Failed to update playlist file: $url_file"
+        return 1
+    fi
+
+    if [[ "$failed" -gt 0 ]]; then
+        log_error "$failed source(s) failed during metadata fetch"
+        return 1
+    fi
+
+    return 0
+}
+
+get_metadata_main() {
+    local url=""
+    local url_file="$PLAYLIST_FILE"
+
+    ensure_environment || return $?
+    validate_metadata_dependencies || return $?
+
+    while [[ $# -gt 0 ]]; do
+        case "$1" in
+            -f|--file)
+                [[ $# -ge 2 ]] || {
+                    log_error "Missing argument for $1"
+                    return "$EXIT_INVALID_ARGS"
+                }
+                url_file="$2"
+                shift 2
+                ;;
+            -u|--url)
+                [[ $# -ge 2 ]] || {
+                    log_error "Missing argument for $1"
+                    return "$EXIT_INVALID_ARGS"
+                }
+                url="$2"
+                shift 2
+                ;;
+            -h|--help)
+                cat <<EOF
+Usage: get-metadata.sh [options]
+
+Options:
+  -f, --file FILE   Read playlist/track URLs from FILE
+  -u, --url URL     Process a single playlist or track URL
+  -h, --help        Show this help
+EOF
+                return 0
+                ;;
+            *)
+                log_error "Unknown option: $1"
+                return "$EXIT_INVALID_ARGS"
+                ;;
+        esac
+    done
+
+    if [[ -n "$url" ]]; then
+        process_url "$url"
+    else
+        process_url_file "$url_file"
+    fi
+
+    return "$EXIT_SUCCESS"
+}
+</file>
+
+<file path="lib/metadata.sh">
+#!/usr/bin/env bash
+# DESC: Metadata fetching and database update logic for ytplm
+# TAGS: bash, yt-dlp, jq, sqlite, metadata, ytplm
+
+: <<'DOC'
+Metadata feature module for ytplm.
+
+Responsibilities:
+- parse URL/file inputs
+- detect playlist vs single-track URLs
+- fetch metadata with yt-dlp
+- cache raw playlist/track JSON in a separate SQLite DB
+- parse metadata with jq
+- insert/update track rows in SQLite
+
+Expected callers:
+- source config.sh
+- source bootstrap.sh
+- source common.sh
+- source metadata.sh
+- call get_metadata_main "$@"
+DOC
+
+RAW_DB_DEFAULT_SUFFIX="raw-metadata.db"
+FORCE_REFRESH=0
+
+get_raw_db_path() {
+    if [[ -n "${RAW_DB:-}" ]]; then
+        printf '%s\n' "$RAW_DB"
+        return 0
+    fi
+
+    if [[ -n "${DATA_DIR:-}" ]]; then
+        printf '%s\n' "$DATA_DIR/$RAW_DB_DEFAULT_SUFFIX"
+        return 0
+    fi
+
+    if [[ -n "${PROJECT_ROOT:-}" ]]; then
+        printf '%s\n' "$PROJECT_ROOT/data/$RAW_DB_DEFAULT_SUFFIX"
+        return 0
+    fi
+
+    printf '%s\n' "$HOME/.local/share/ytplm/$RAW_DB_DEFAULT_SUFFIX"
+}
+
+init_raw_metadata_db() {
+    local raw_db
+    raw_db="$(get_raw_db_path)"
+
+    mkdir -p "$(dirname "$raw_db")" || {
+        log_error "Failed to create raw metadata DB directory: $(dirname "$raw_db")"
+        return 1
+    }
+
+    if ! sqlite3 "$raw_db" <<'SQL'
+PRAGMA journal_mode=WAL;
+PRAGMA synchronous=NORMAL;
+
+CREATE TABLE IF NOT EXISTS raw_playlists (
+    playlist_id TEXT PRIMARY KEY,
+    fetched_at TEXT NOT NULL,
+    source_url TEXT NOT NULL,
+    title TEXT,
+    track_count INTEGER,
+    yt_dlp_version TEXT,
+    json TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS raw_tracks (
+    track_id TEXT PRIMARY KEY,
+    fetched_at TEXT NOT NULL,
+    source_url TEXT NOT NULL,
+    playlist_id TEXT,
+    track_number INTEGER,
+    title TEXT,
+    artist TEXT,
+    album TEXT,
+    release_date TEXT,
+    duration INTEGER,
+    thumbnail TEXT,
+    yt_dlp_version TEXT,
+    json TEXT NOT NULL
+);
+
+CREATE INDEX IF NOT EXISTS idx_raw_tracks_playlist_id ON raw_tracks(playlist_id);
+CREATE INDEX IF NOT EXISTS idx_raw_tracks_artist ON raw_tracks(artist);
+CREATE INDEX IF NOT EXISTS idx_raw_tracks_album ON raw_tracks(album);
+CREATE INDEX IF NOT EXISTS idx_raw_tracks_release_date ON raw_tracks(release_date);
+SQL
+    then
+        log_error "Failed to initialize raw metadata DB: $raw_db"
+        return 1
+    fi
+
+    RAW_DB="$raw_db"
+}
+
+get_cached_playlist_json() {
+    local playlist_id="$1"
+    local raw_db
+    raw_db="$(get_raw_db_path)"
+
+    [[ -f "$raw_db" ]] || return 1
+
+    sqlite3 "$raw_db" "
+        SELECT json
+        FROM raw_playlists
+        WHERE playlist_id = '$(sqlite_escape "$playlist_id")';
+    "
+}
+
+get_cached_track_json() {
+    local track_id="$1"
+    local raw_db
+    raw_db="$(get_raw_db_path)"
+
+    [[ -f "$raw_db" ]] || return 1
+
+    sqlite3 "$raw_db" "
+        SELECT json
+        FROM raw_tracks
+        WHERE track_id = '$(sqlite_escape "$track_id")';
+    "
+}
+
+save_playlist_json() {
+    local playlist_id="$1"
+    local source_url="$2"
+    local json="$3"
+    local fetched_at title track_count yt_dlp_version
+    local raw_db
+
+    raw_db="$(get_raw_db_path)"
+    fetched_at="$(date -u +'%Y-%m-%dT%H:%M:%SZ')"
+    title="$(extract_json_field "$json" "title" "")"
+    track_count="$(jq -r '(.entries | length) // 0' <<< "$json" 2>>"$LOG_FILE")"
+    yt_dlp_version="$(jq -r '._version.version // ""' <<< "$json" 2>>"$LOG_FILE")"
+
+    if ! sqlite3 "$raw_db" <<EOF_SQL
+INSERT OR REPLACE INTO raw_playlists (
+    playlist_id,
+    fetched_at,
+    source_url,
+    title,
+    track_count,
+    yt_dlp_version,
+    json
+) VALUES (
+    '$(sqlite_escape "$playlist_id")',
+    '$(sqlite_escape "$fetched_at")',
+    '$(sqlite_escape "$source_url")',
+    '$(sqlite_escape "$title")',
+    ${track_count:-0},
+    '$(sqlite_escape "$yt_dlp_version")',
+    '$(sqlite_escape "$json")'
+);
+EOF_SQL
+    then
+        log_error "Failed to save raw playlist JSON: $playlist_id"
+        return 1
+    fi
+}
+
+save_track_json() {
+    local track_id="$1"
+    local source_url="$2"
+    local playlist_id="$3"
+    local track_number="$4"
+    local json="$5"
+    local fetched_at title artist album release_date duration thumbnail yt_dlp_version
+    local raw_db
+
+    raw_db="$(get_raw_db_path)"
+    fetched_at="$(date -u +'%Y-%m-%dT%H:%M:%SZ')"
+    title="$(extract_json_field "$json" "title" "")"
+    artist="$(extract_json_field "$json" "artist" "")"
+    album="$(extract_json_field "$json" "album" "")"
+    release_date="$(extract_json_field "$json" "release_date" "")"
+    duration="$(jq -r '.duration // 0' <<< "$json" 2>>"$LOG_FILE")"
+    thumbnail="$(extract_json_field "$json" "thumbnail" "")"
+    yt_dlp_version="$(jq -r '._version.version // ""' <<< "$json" 2>>"$LOG_FILE")"
+
+    if ! sqlite3 "$raw_db" <<EOF_SQL
+INSERT OR REPLACE INTO raw_tracks (
+    track_id,
+    fetched_at,
+    source_url,
+    playlist_id,
+    track_number,
+    title,
+    artist,
+    album,
+    release_date,
+    duration,
+    thumbnail,
+    yt_dlp_version,
+    json
+) VALUES (
+    '$(sqlite_escape "$track_id")',
+    '$(sqlite_escape "$fetched_at")',
+    '$(sqlite_escape "$source_url")',
+    '$(sqlite_escape "$playlist_id")',
+    ${track_number:-0},
+    '$(sqlite_escape "$title")',
+    '$(sqlite_escape "$artist")',
+    '$(sqlite_escape "$album")',
+    '$(sqlite_escape "$release_date")',
+    ${duration:-0},
+    '$(sqlite_escape "$thumbnail")',
+    '$(sqlite_escape "$yt_dlp_version")',
+    '$(sqlite_escape "$json")'
+);
+EOF_SQL
+    then
+        log_error "Failed to save raw track JSON: $track_id"
+        return 1
+    fi
+}
+
+is_playlist_url() {
+    local url="$1"
+
+    if [[ "$url" == *"list="* ]]; then
+        return 0
+    fi
+
+    if [[ "$url" =~ ^[A-Za-z0-9_-]{20,}$ ]]; then
+        return 0
+    fi
+
+    return 1
+}
+
+normalize_playlist_url() {
+    local input="$1"
+    local playlist_id
+
+    if [[ "$input" == *"music.youtube.com"* ]] && [[ "$input" == *"list="* ]]; then
+        echo "$input"
+        return 0
+    fi
+
+    if [[ "$input" =~ ^[A-Za-z0-9_-]{20,}$ ]]; then
+        echo "https://music.youtube.com/playlist?list=$input"
+        return 0
+    fi
+
+    if [[ "$input" == *"youtube.com"* ]] && [[ "$input" == *"list="* ]]; then
+        playlist_id=$(echo "$input" | grep -oP 'list=\K[^&]+')
+        if [[ -n "$playlist_id" ]]; then
+            echo "https://music.youtube.com/playlist?list=$playlist_id"
+            return 0
+        fi
+    fi
+
+    log_error "Invalid playlist URL or ID format: $input"
+    return 1
+}
+
+extract_playlist_id() {
+    local input="$1"
+    local playlist_id
+
+    if [[ "$input" =~ ^[A-Za-z0-9_-]{20,}$ ]]; then
+        echo "$input"
+        return 0
+    fi
+
+    if [[ "$input" == *"list="* ]]; then
+        playlist_id=$(echo "$input" | grep -oP 'list=\K[^&]+') || {
+            log_error "Invalid playlist URL format: $input"
+            return 1
+        }
+
+        [[ -n "$playlist_id" ]] || {
+            log_error "Could not extract playlist ID from: $input"
+            return 1
+        }
+
+        echo "$playlist_id"
+        return 0
+    fi
+
+    log_error "Invalid playlist URL or ID format: $input"
+    return 1
+}
+
+validate_metadata_dependencies() {
+    local missing=0
+
+    if ! command -v yt-dlp >/dev/null 2>&1; then
+        log_error "Required command not found: yt-dlp"
+        missing=1
+    fi
+
+    if ! command -v jq >/dev/null 2>&1; then
+        log_error "Required command not found: jq"
+        missing=1
+    fi
+
+    if [[ "$missing" -ne 0 ]]; then
+        return "${EXIT_DEPENDENCY_MISSING:-3}"
+    fi
+
+    return 0
+}
+
+fetch_playlist_metadata() {
+    local url="$1"
+    local playlist_id="$2"
+    local metadata
+
+    if [[ "${FORCE_REFRESH:-0}" -eq 0 ]]; then
+        metadata="$(get_cached_playlist_json "$playlist_id")"
+        if [[ -n "$metadata" ]]; then
+            log_debug "Using cached playlist metadata for: $playlist_id"
+            echo "$metadata"
+            return 0
+        fi
+    fi
+
+    log_debug "Fetching playlist metadata for: $url"
+
+    metadata=$(yt-dlp --cookies-from-browser chrome --flat-playlist --dump-single-json "$url" 2>>"$LOG_FILE") || {
+        log_error "Failed to fetch playlist metadata for: $url"
+        return 1
+    }
+
+    save_playlist_json "$playlist_id" "$url" "$metadata" || return 1
+    echo "$metadata"
+}
+
+fetch_track_metadata() {
+    local track_id="$1"
+    local playlist_id="$2"
+    local track_number="$3"
+    local metadata
+    local source_url="https://www.youtube.com/watch?v=${track_id}"
+
+    if [[ "${FORCE_REFRESH:-0}" -eq 0 ]]; then
+        metadata="$(get_cached_track_json "$track_id")"
+        if [[ -n "$metadata" ]]; then
+            log_debug "Using cached track metadata for: $track_id"
+            echo "$metadata"
+            return 0
+        fi
+    fi
+
+    log_debug "Fetching track metadata for: $track_id"
+
+    metadata=$(yt-dlp --cookies-from-browser chrome --dump-json "$source_url" 2>>"$LOG_FILE") || {
+        log_error "Failed to fetch track metadata for: $track_id"
+        return 1
+    }
+
+    if ! echo "$metadata" | jq empty 2>/dev/null; then
+        log_error "Invalid JSON response for track: $track_id"
+        return 1
+    fi
+
+    save_track_json "$track_id" "$source_url" "$playlist_id" "$track_number" "$metadata" || return 1
+    echo "$metadata"
+}
+
+extract_json_field() {
+    local json="$1"
+    local field="$2"
+    local default="$3"
+    local value
+
+    value=$(jq -r ".$field // \"$default\"" <<< "$json" 2>>"$LOG_FILE") || {
+        log_error "Failed to parse JSON field: $field"
+        echo "$default"
+        return 1
+    }
+
+    echo "$value"
+}
+
+track_exists() {
+    local track_id="$1"
+    local count
+
+    count=$(sqlite3 "$DB" "SELECT COUNT(*) FROM tracks WHERE id = '$(sqlite_escape "$track_id")';")
+    [[ "$count" -gt 0 ]]
+}
+
+insert_track() {
+    local track_id="$1"
+    local playlist_id="$2"
+    local track_number="$3"
+    local title="$4"
+    local artist="$5"
+    local album="$6"
+    local thumbnail_url="$7"
+
+    if ! sqlite3 "$DB" <<EOF_SQL
+INSERT OR REPLACE INTO tracks (
+    id,
+    playlist_id,
+    track_number,
+    title,
+    artist,
+    album,
+    thumbnail_url
+) VALUES (
+    '$(sqlite_escape "$track_id")',
+    '$(sqlite_escape "$playlist_id")',
+    $track_number,
+    '$(sqlite_escape "$title")',
+    '$(sqlite_escape "$artist")',
+    '$(sqlite_escape "$album")',
+    '$(sqlite_escape "$thumbnail_url")'
+);
+EOF_SQL
+    then
+        log_error "Failed to insert track: $track_id"
+        return 1
+    fi
+}
+
+get_playlist_track_count() {
+    local playlist_id="$1"
+    sqlite3 "$DB" "SELECT COUNT(*) FROM tracks WHERE playlist_id = '$(sqlite_escape "$playlist_id")';"
+}
+
+process_track() {
+    local track_id="$1"
+    local playlist_id="$2"
+    local track_number="$3"
+    local index_display="$4"
+    local total_tracks="$5"
+
+    if track_exists "$track_id"; then
+        local existing_title
+        existing_title=$(sqlite3 "$DB" "SELECT title FROM tracks WHERE id = '$(sqlite_escape "$track_id")';")
+#        echo -e "${RED}[$index_display/$total_tracks] Exists:${RESET} $existing_title"
+#        return 0
+    fi
+
+    local metadata title artist album thumbnail_url
+    metadata=$(fetch_track_metadata "$track_id" "$playlist_id" "$track_number") || return 1
+    title=$(sanitize_db_entry "$(extract_json_field "$metadata" "title" "$DEFAULT_TRACK_TITLE")")
+    artist=$(sanitize_db_entry "$(extract_json_field "$metadata" "artist" "$DEFAULT_ARTIST")")
+    album=$(sanitize_db_entry "$(extract_json_field "$metadata" "album" "$DEFAULT_ALBUM")")
+    thumbnail_url=$(extract_json_field "$metadata" "thumbnail" "")
+
+    echo -e "${GREEN}[$index_display/$total_tracks] ${RESET}$title"
+
+    insert_track "$track_id" "$playlist_id" "$track_number" "$title" "$artist" "$album" "$thumbnail_url" || {
+        log_error "Failed to insert track: $track_id"
+        return 1
+    }
+
+    return 0
+}
+
+process_playlist() {
+    local input="$1"
+    local url playlist_id playlist_metadata playlist_title
+    local -a track_ids
+    local total_tracks new_count
+
+    playlist_id=$(extract_playlist_id "$input") || return 1
+    url="https://music.youtube.com/playlist?list=$playlist_id"
+
+    playlist_metadata=$(fetch_playlist_metadata "$url" "$playlist_id") || return 1
+    playlist_title=$(extract_json_field "$playlist_metadata" "title" "$DEFAULT_PLAYLIST_TITLE")
+
+    log_info "$YELLOW" "$playlist_title"
+
+    mapfile -t track_ids < <(jq -r '.entries[].id' <<< "$playlist_metadata" 2>>"$LOG_FILE")
+    total_tracks=${#track_ids[@]}
+
+    if [[ $total_tracks -eq 0 ]]; then
+        log_error "No tracks found in playlist: $playlist_title"
+        return 1
+    fi
+
+    log_info "$YELLOW" "Processing $total_tracks tracks"
+    echo ""
+
+    for i in "${!track_ids[@]}"; do
+        local track_number=$((i + 1))
+        local index_display
+        local track_id="${track_ids[i]}"
+
+        printf -v index_display "$TRACK_NUMBER_FORMAT" "$track_number"
+
+        process_track "$track_id" "$playlist_id" "$track_number" "$index_display" "$total_tracks" || {
+            log_error "Failed to process track $track_number: $track_id"
+            continue
+        }
+    done
+
+    new_count=$(get_playlist_track_count "$playlist_id")
+    log_debug "Playlist $playlist_id now has $new_count tracks in database"
+
+    return 0
+}
+
+process_url() {
+    local url="$1"
+
+    if is_playlist_url "$url"; then
+        process_playlist "$url"
+    else
+        local track_id
+        track_id=$(echo "$url" | grep -oP '(?<=v=)[^&]+') || {
+            log_error "Invalid track URL: $url"
+            return 1
+        }
+
+        if [[ -z "$track_id" ]]; then
+            log_error "Could not extract track ID from URL: $url"
+            return 1
+        fi
+
+        echo ""
+
+        local dummy_playlist_id="single_track_$track_id"
+        process_track "$track_id" "$dummy_playlist_id" 1 1 1
+    fi
+}
+
+process_url_file() {
+    local url_file="$1"
+
+    [[ -f "$url_file" ]] || {
+        log_error "Playlist file not found: $url_file"
+        return "$EXIT_FILE_NOT_FOUND"
+    }
+
+    local total=0
+    local processed=0
+    local failed=0
+    local line
+    local tmp_file
+
+    tmp_file="$(mktemp)" || {
+        log_error "Failed to create temporary file"
+        return 1
+    }
+
+    while IFS= read -r line || [[ -n "$line" ]]; do
+        [[ -n "${line//[[:space:]]/}" ]] || continue
+        [[ "$line" =~ ^[[:space:]]*# ]] && continue
+        total=$((total + 1))
+    done < "$url_file"
+
+    if [[ "$total" -eq 0 ]]; then
+        rm -f "$tmp_file"
+        log_error "No playlist URLs found in $url_file"
+        return 1
+    fi
+
+    while IFS= read -r line || [[ -n "$line" ]]; do
+        local url
+        url="$(echo "$line" | sed 's/^[[:space:]]*//; s/[[:space:]]*$//')"
+
+        if [[ -z "$url" || "$url" =~ ^# ]]; then
+            printf '%s\n' "$line" >> "$tmp_file"
+            continue
+        fi
+
+        processed=$((processed + 1))
+        echo -e "${CYAN}=== [$processed/$total] Processing source ===${RESET}"
+
+        if process_url "$url"; then
+            echo -e "${GREEN}Processed and removed from plist.txt:${RESET} $url"
+        else
+            failed=$((failed + 1))
+            log_error "Failed to process: $url"
+            printf '%s\n' "$line" >> "$tmp_file"
+        fi
+
+        echo ""
+    done < "$url_file"
+
+    if ! mv "$tmp_file" "$url_file"; then
+        rm -f "$tmp_file"
+        log_error "Failed to update playlist file: $url_file"
+        return 1
+    fi
+
+    if [[ "$failed" -gt 0 ]]; then
+        log_error "$failed source(s) failed during metadata fetch"
+        return 1
+    fi
+
+    return 0
+}
+
+get_metadata_main() {
+    local url=""
+    local url_file="$PLAYLIST_FILE"
+
+    ensure_environment || return $?
+    validate_metadata_dependencies || return $?
+    init_raw_metadata_db || return $?
+
+    while [[ $# -gt 0 ]]; do
+        case "$1" in
+            -f|--file)
+                [[ $# -ge 2 ]] || {
+                    log_error "Missing argument for $1"
+                    return "$EXIT_INVALID_ARGS"
+                }
+                url_file="$2"
+                shift 2
+                ;;
+            -u|--url)
+                [[ $# -ge 2 ]] || {
+                    log_error "Missing argument for $1"
+                    return "$EXIT_INVALID_ARGS"
+                }
+                url="$2"
+                shift 2
+                ;;
+            -F|--force)
+                FORCE_REFRESH=1
+                shift
+                ;;
+            -h|--help)
+                cat <<EOF_HELP
+Usage: get-metadata.sh [options]
+
+Options:
+  -f, --file FILE   Read playlist/track URLs from FILE
+  -u, --url URL     Process a single playlist or track URL
+  -F, --force       Re-download playlist/track JSON and overwrite raw cache
+  -h, --help        Show this help
+EOF_HELP
+                return 0
+                ;;
+            *)
+                log_error "Unknown option: $1"
+                return "$EXIT_INVALID_ARGS"
+                ;;
+        esac
+    done
+
+    if [[ -n "$url" ]]; then
+        process_url "$url"
+    else
+        process_url_file "$url_file"
+    fi
+
+    return "$EXIT_SUCCESS"
+}
+</file>
+
+<file path="lib/normalize-lib.sh">
+#!/usr/bin/env bash
+# DESC: Playlist normalization helpers for ytplm
+# TAGS: bash, sqlite, normalize, ytplm
+
+: <<'DOC'
+Normalization module for ytplm.
+
+Purpose:
+- Identify playlists with inconsistent artist/album metadata.
+- Allow the user to choose or enter correct values.
+- Update all tracks in the chosen playlist in metadata.db.
+- Save unique normalization rules for future rebuilds.
+DOC
+
+source "$HOME/.bin/ytplm/lib/functions.sh"
+## # Get the absolute path of the directory where this script lives
+## # Since this is in lib/, the project root is one level up
+## _LIB_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+## _PROJ_ROOT="$(dirname "$_LIB_DIR")"
+## 
+## # Define paths relative to that root
+## # These will now work regardless of where you install the project
+## _DB_PATH="${_PROJ_ROOT}/data/metadata.db"
+## _RAW_DB_PATH="${_PROJ_ROOT}/data/raw-metadata.db"
+## _RULES_FILE="${_PROJ_ROOT}/data/normalization-rules.tsv"
+## _LOG_DIR="${_PROJ_ROOT}/logs"
+
+list_inconsistent_playlists() {
+    sqlite3 -readonly "$DB_FULL_PATH" "
+        SELECT
+            playlist_id,
+            GROUP_CONCAT(DISTINCT artist),
+            GROUP_CONCAT(DISTINCT album),
+            MAX(CASE WHEN artist = '[unknown]' OR album = '[unknown]' THEN 1 ELSE 0 END) as has_unknown
+        FROM tracks
+        GROUP BY playlist_id
+        HAVING COUNT(DISTINCT (artist || '|' || album)) > 1 
+           OR has_unknown = 1;
+    " | while IFS='|' read -r id artists albums has_unknown; do
+        local display_artist=$(echo "$artists" | tr ',' '\n' | grep -v '\[unknown\]' | head -n 1)
+        local display_album=$(echo "$albums" | tr ',' '\n' | grep -v '\[unknown\]' | head -n 1)
+
+        [[ -z "$display_artist" ]] && display_artist="[unknown]"
+        [[ -z "$display_album" ]] && display_album="[unknown]"
+
+        local label="$display_artist - $display_album"
+        [[ "$has_unknown" -eq 1 ]] && label="$label (!)"
+
+        echo "$id|$label"
+    done 
+    # REMOVED: | tee "$NORMALIZE_RULES"
+}
+
+normalize_playlist_id() {
+    local pid="$1"
+    local artist album combo selection confirm
+    local sel_artist="" sel_album=""
+    local raw_input_artist="" raw_input_album=""
+    local escaped_artist escaped_album
+    local raw_title="" display_artist display_album
+    local -a combos
+    local raw_db=""
+    local norm_rules_file="${DATA_DIR:-$PROJECT_ROOT/data}/normalization-rules.tsv"
+
+    # Identify Raw DB for context
+    raw_db="${RAW_DB:-${DATA_DIR:-$PROJECT_ROOT/data}/raw-metadata.db}"
+
+    if [[ -f "$raw_db" ]]; then
+        raw_title="$(sqlite3 -readonly "$raw_db" "
+            SELECT title FROM raw_playlists WHERE playlist_id = '$(sqlite_escape "$pid")' LIMIT 1;
+        " 2>/dev/null)"
+    fi
+
+    echo -e "\nUnique artist/album combinations for playlist $pid:\n" >&2
+    [[ -n "${raw_title:-}" ]] && echo -e "Raw playlist title: ${CYAN}$raw_title${RESET}\n" >&2
+
+    mapfile -t combos < <(sqlite3 -readonly "$DB" "
+        SELECT DISTINCT COALESCE(artist, '') || '|' || COALESCE(album, '')
+        FROM tracks WHERE playlist_id = '$(sqlite_escape "$pid")';
+    ")
+
+    if [[ "${#combos[@]}" -eq 0 ]]; then
+        echo -e "${YELLOW}No track rows found for playlist ${pid}.${RESET}"
+        return 1
+    fi
+
+    for i in "${!combos[@]}"; do
+        artist="$(cut -d'|' -f1 <<< "${combos[$i]}")"
+        album="$(cut -d'|' -f2 <<< "${combos[$i]}")"
+        display_artist="${artist:-[blank artist]}"
+        display_album="${album:-[blank album]}"
+        printf "%2d) %s — %s\n" "$((i + 1))" "$display_artist" "$display_album"
+    done
+
+    echo " C) Enter custom artist and album"
+    echo " 0) Cancel"
+
+    while true; do
+        echo -ne "\nChoose correct combination (number, C for custom, or 0 to cancel): "
+        read -r selection
+
+        if [[ "$selection" == "0" ]]; then
+            echo -e "${YELLOW}Cancelled.${RESET}"
+            return 0
+        elif [[ "$selection" =~ ^[0-9]+$ ]] && (( selection >= 1 && selection <= ${#combos[@]} )); then
+            combo="${combos[$((selection - 1))]}"
+            sel_artist="$(cut -d'|' -f1 <<< "$combo")"
+            sel_album="$(cut -d'|' -f2 <<< "$combo")"
+            [[ -z "${sel_artist//[[:space:]]/}" || -z "${sel_album//[[:space:]]/}" ]] && { echo "Blanks detected. Use C."; continue; }
+            break
+	elif [[ "$selection" =~ ^[Cc]$ ]]; then
+            echo -ne "Enter custom artist: "; read -r raw_input_artist
+            echo -ne "Enter custom album: "; read -r raw_input_album
+            
+            # Check if function exists, otherwise fallback to raw input
+            if declare -f sanitize_db_entry > /dev/null; then
+                sel_artist="$(sanitize_db_entry "$raw_input_artist")"
+                sel_album="$(sanitize_db_entry "$raw_input_album")"
+            else
+                echo -e "${RED}Warning: sanitize_db_entry not found. Using raw input.${RESET}"
+                sel_artist="$raw_input_artist"
+                sel_album="$raw_input_album"
+            fi
+            
+            echo -e "\n${CYAN}Sanitized version for review:${RESET}"
+            echo -e "  Artist: ${YELLOW}$sel_artist${RESET}"
+            echo -e "  Album:  ${YELLOW}$sel_album${RESET}"
+            
+            echo -ne "\nIs this correct? (y/n): "
+            read -r confirm
+            [[ "$confirm" =~ ^[Yy]$ ]] && break || echo "Retrying..."
+
+        else
+            echo -e "${RED}Invalid selection.${RESET}"
+        fi
+    done
+
+    # 1. Update active database immediately
+    escaped_artist="$(sqlite_escape "$sel_artist")"
+    escaped_album="$(sqlite_escape "$sel_album")"
+    sqlite3 "$DB" "UPDATE tracks SET artist='$escaped_artist', album='$escaped_album' WHERE playlist_id='$(sqlite_escape "$pid")';"
+
+    # 2. Update persistent rules file (Deduplicate)
+    local tmp_rules=$(mktemp)
+    if [[ -f "$norm_rules_file" ]]; then
+        grep -v "^${pid}|" "$norm_rules_file" > "$tmp_rules"
+    else
+        echo "playlist_id|artist|album" > "$tmp_rules"
+    fi
+    printf '%s|%s|%s\n' "$pid" "$sel_artist" "$sel_album" >> "$tmp_rules"
+    mv "$tmp_rules" "$norm_rules_file"
+
+    echo -e "${GREEN}Done. Rule saved and applied.${RESET}"
+}
+
+normalize_main() {
+    local pick chosen_id entries
+    ensure_environment || return $?
+    echo -e "${CYAN}=== Normalize Playlist Artist/Album ===${RESET}\n"
+
+    mapfile -t entries < <(list_inconsistent_playlists)
+    [[ "${#entries[@]}" -eq 0 ]] && { echo -e "${GREEN}All playlists normalized.${RESET}"; return 0; }
+
+    for i in "${!entries[@]}"; do
+        printf "%2d) %s • %s\n" "$((i + 1))" "${entries[$i]%%|*}" "${entries[$i]#*|}"
+    done
+
+    while true; do
+        echo -ne "\nChoose playlist (0 to return): "; read -r pick
+        if [[ "$pick" == "0" ]]; then return 0
+        elif [[ "$pick" =~ ^[0-9]+$ ]] && (( pick >= 1 && pick <= ${#entries[@]} )); then
+            chosen_id="${entries[$((pick - 1))]%%|*}"
+            normalize_playlist_id "$chosen_id"
+            return $?
+        fi
+    done
+}
+</file>
+
+<file path="lib/ytplm_sanitize.awk">
+function clean(s) {
+    s = tolower(s)
+    
+    # Transliteration
+    gsub(/á|à|â|ä|ã|å/, "a", s); gsub(/é|è|ê|ë/, "e", s); gsub(/í|ì|î|ï/, "i", s)
+    gsub(/ó|ò|ô|ö|õ|ø/, "o", s); gsub(/ú|ù|û|ü/, "u", s); gsub(/ñ/, "n", s); gsub(/ç/, "c", s)
+
+    gsub(/&/, "and", s)
+    gsub(/\.\.\./, "", s)                         
+    gsub(/#[^[:space:]]+/, "", s)                 
+    gsub(/[\000\047,!]/, "", s)                   
+    gsub(/[^[:alpha:][:digit:][:punct:][:space:]]/, "", s) 
+    gsub(/\//, "-", s)                            # Replace forward slash with hyphen
+    gsub(/[\\\\:*?"<>|]/, " ", s)                 # Replace remaining bad chars with space
+#    gsub(/[\/\\\\:*?"<>|]/, " ", s)               
+    gsub(/[[:cntrl:]]/, "", s)                    
+    
+    # Spacing cleanup
+    gsub(/[[:space:]]+/, " ", s)
+    gsub(/\( /, "(", s); gsub(/ \)/, ")", s)
+    sub(/^ /, "", s); sub(/ $/, "", s)
+    
+    return s ? s : "[unknown]"
+}
+
+function esc(s) { 
+    gsub(/\047/, "''", s); return "\047" s "\047" 
+}
+
+{
+    printf "INSERT OR REPLACE INTO tracks VALUES (%s, %s, %d, %s, %s, %s, %s, 0, 0, NULL);\n",
+        esc($1), esc($2), $3, esc(clean($4)), esc(clean($5)), esc(clean($6)), esc($7)
+}
+</file>
+
+<file path="tools/bkp/apply-normalization-rules.sh.bkp">
+#!/bin/bash
+set -euo pipefail
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+PROJECT_ROOT="$(cd -- "$SCRIPT_DIR/.." && pwd)"
+
+DB="${DB:-$PROJECT_ROOT/metadata.db}"
+RULES_FILE="${DATA_DIR:-$PROJECT_ROOT}/normalization-rules.tsv"
+
+sqlite_escape() {
+    printf '%s' "$1" | sed "s/'/''/g"
+}
+
+[[ -f "$RULES_FILE" ]] || exit 0
+
+tail -n +2 "$RULES_FILE" | while IFS='|' read -r playlist_id artist album; do
+    [[ -n "${playlist_id:-}" ]] || continue
+
+    sqlite3 "$DB" "
+        UPDATE tracks
+        SET artist = '$(sqlite_escape "$artist")',
+            album  = '$(sqlite_escape "$album")'
+        WHERE playlist_id = '$(sqlite_escape "$playlist_id")';
+    "
+done
+</file>
+
+<file path="tools/bkp/rebuild-metadata.db.sh.bkp">
+#!/bin/bash
+# DESC: Rebuild metadata.db from raw-metadata.db
+# TAGS: bash, sqlite, ytplm, metadata, rebuild
+
+set -euo pipefail
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+RAW_DB="${RAW_DB:-raw-metadata.db}"
+OUT_DB="${DB:-metadata.db}"
+
+sanitize_db_entry() {
+    local input="$1"
+
+    LC_ALL=C printf '%s' "$input" |
+        tr '[:upper:]' '[:lower:]' |
+        sed '
+            s/[^a-z0-9]/ /g
+            s/[[:space:]]\+/ /g
+            s/^ *//
+            s/ *$//
+        '
+}
+
+sqlite_escape() {
+    printf '%s' "$1" | sed "s/'/''/g"
+}
+
+[[ -f "$RAW_DB" ]] || {
+    echo "Missing raw metadata database: $RAW_DB" >&2
+    exit 1
+}
+
+tmp_sql="$(mktemp)"
+trap 'rm -f "$tmp_sql"' EXIT
+
+cat > "$tmp_sql" <<'SQL'
+PRAGMA journal_mode=WAL;
+PRAGMA synchronous=NORMAL;
+BEGIN;
+
+DROP TABLE IF EXISTS tracks;
+
+CREATE TABLE tracks (
+    id TEXT PRIMARY KEY,
+    playlist_id TEXT NOT NULL,
+    track_number INTEGER NOT NULL,
+    title TEXT NOT NULL,
+    artist TEXT NOT NULL,
+    album TEXT NOT NULL,
+    thumbnail_url TEXT,
+    downloaded INTEGER DEFAULT 0,
+    tagged INTEGER DEFAULT 0,
+    genre TEXT
+);
+
+CREATE INDEX idx_playlist_id ON tracks(playlist_id);
+CREATE INDEX idx_track_number ON tracks(track_number);
+CREATE INDEX idx_downloaded ON tracks(downloaded);
+SQL
+
+sqlite3 -readonly -separator $'\x1f' "$RAW_DB" "
+    SELECT
+        COALESCE(track_id, ''),
+        COALESCE(playlist_id, ''),
+        COALESCE(track_number, 0),
+        REPLACE(REPLACE(COALESCE(title, ''), char(10), ' '), char(13), ' '),
+        REPLACE(REPLACE(COALESCE(artist, ''), char(10), ' '), char(13), ' '),
+        REPLACE(REPLACE(COALESCE(album, ''), char(10), ' '), char(13), ' '),
+        REPLACE(REPLACE(COALESCE(thumbnail, ''), char(10), ' '), char(13), ' ')
+    FROM raw_tracks
+    WHERE TRIM(COALESCE(track_id, '')) != '';
+" | while IFS=$'\x1f' read -r id playlist_id track_number title artist album thumbnail_url; do
+    title="$(sanitize_db_entry "$title")"
+    artist="$(sanitize_db_entry "$artist")"
+    album="$(sanitize_db_entry "$album")"
+
+    [[ -n "$title" ]] || title="unknown title"
+    [[ -n "$artist" ]] || artist="unknown artist"
+    [[ -n "$album" ]] || album="unknown album"
+    [[ -n "$track_number" ]] || track_number=0
+
+    printf "INSERT INTO tracks (id, playlist_id, track_number, title, artist, album, thumbnail_url) VALUES ('%s','%s',%s,'%s','%s','%s',%s);\n" \
+        "$(sqlite_escape "$id")" \
+        "$(sqlite_escape "$playlist_id")" \
+        "$track_number" \
+        "$(sqlite_escape "$title")" \
+        "$(sqlite_escape "$artist")" \
+        "$(sqlite_escape "$album")" \
+        "$(if [[ -n "$thumbnail_url" ]]; then printf "'%s'" "$(sqlite_escape "$thumbnail_url")"; else printf "NULL"; fi)" \
+        >> "$tmp_sql"
+done
+
+echo "COMMIT;" >> "$tmp_sql"
+
+sqlite3 "$OUT_DB" < "$tmp_sql"
+
+if [[ -x "$SCRIPT_DIR/apply-normalization-rules.sh" ]]; then
+    "$SCRIPT_DIR/apply-normalization-rules.sh"
+fi
+</file>
+
+<file path="tools/apply-normalization-rules.sh">
+#!/bin/bash
+# DESC: Applies TSV rules to metadata.db via SQL Join
+source "$HOME/.bin/ytplm/lib/config.sh"
+
+# Use the existing variable from config, but store it locally to avoid readonly conflicts
+_RULES_FILE="$NORMALIZE_RULES"
+_TARGET_DB="$DB_FULL_PATH"
+
+[[ -f "$_RULES_FILE" ]] || exit 0
+
+sqlite3 "$_TARGET_DB" <<SQL
+-- Temporary table for rules
+CREATE TEMP TABLE norm_rules (pid TEXT, n_artist TEXT, n_album TEXT);
+
+-- Import using the pipe separator
+.mode csv
+.separator "|"
+.import "$_RULES_FILE" norm_rules
+
+-- Remove header row if it exists
+DELETE FROM norm_rules WHERE pid = 'playlist_id';
+
+-- Perform the update
+UPDATE tracks
+SET 
+    artist = norm_rules.n_artist,
+    album  = norm_rules.n_album
+FROM norm_rules
+WHERE tracks.playlist_id = norm_rules.pid;
+SQL
+</file>
+
+<file path="tools/backfill-genres.sh">
+#!/usr/bin/env bash
+# DESC: Backfill missing genres in ytplm from Last.fm
+# TAGS: bash, sqlite, ytplm, lastfm, genre
+
+: <<'DOC'
+Backfill missing album genres in the ytplm metadata database using Last.fm.
+
+Behavior:
+- Finds distinct artist/album pairs where genre is empty
+- Calls Last.fm album.getinfo for each pair
+- Extracts the first tag name, if present
+- Updates all matching rows in tracks
+- Sleeps briefly between requests to avoid rate limiting
+
+Usage:
+  backfill-genres.sh
+
+Dependencies:
+- sqlite3
+- curl
+- jq
+DOC
+
+set -euo pipefail
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+PROJECT_ROOT="$(cd -- "$SCRIPT_DIR/.." && pwd)"
+DB="$PROJECT_ROOT/data/metadata.db"
+
+source "$PROJECT_ROOT/lib/config.sh"
+source "$PROJECT_ROOT/lib/common.sh"
+
+die() {
+    echo "[ERROR] $*" >&2
+    exit 1
+}
+
+info() {
+    echo "[INFO] $*"
+}
+
+require_command() {
+    command -v "$1" >/dev/null 2>&1 || die "Required command not found: $1"
+}
+
+fetch_lastfm_genre() {
+    local artist="$1"
+    local album="$2"
+    local response
+    local genre
+
+    response="$(
+        curl -fsS --get 'https://ws.audioscrobbler.com/2.0/' \
+            --data-urlencode "method=album.getinfo" \
+            --data-urlencode "api_key=$LASTFM_API_KEY" \
+            --data-urlencode "artist=$artist" \
+            --data-urlencode "album=$album" \
+            --data-urlencode "format=json"
+    )" || return 1
+
+    genre="$(
+        jq -r '
+            if (.album? | type) != "object" then
+                empty
+            elif (.album.tags? | type) != "object" then
+                empty
+            elif (.album.tags.tag? | type) == "array" then
+                .album.tags.tag[0].name // empty
+            elif (.album.tags.tag? | type) == "object" then
+                .album.tags.tag.name // empty
+            else
+                empty
+            end
+        ' <<< "$response" 2>/dev/null
+    )"
+
+    genre="$(sanitize_db_entry "${genre:-}")"
+    [[ -n "$genre" ]] || return 1
+
+    printf '%s\n' "$genre"
+}
+
+main() {
+    require_command sqlite3
+    require_command curl
+    require_command jq
+
+    [[ -f "$DB" ]] || die "Database not found: $DB"
+    [[ -n "${LASTFM_API_KEY:-}" ]] || die "LASTFM_API_KEY is empty"
+
+    local total
+    total="$(
+        sqlite3 "$DB" "
+            SELECT COUNT(*)
+            FROM (
+                SELECT DISTINCT artist, album
+                FROM tracks
+                WHERE (genre IS NULL OR TRIM(genre) = '')
+                  AND artist IS NOT NULL AND TRIM(artist) != ''
+                  AND album  IS NOT NULL AND TRIM(album)  != ''
+            );
+        "
+    )"
+
+    info "Artist/album pairs needing genre lookup: $total"
+    [[ "$total" -gt 0 ]] || exit 0
+
+    local n=0
+    local found=0
+    local not_found=0
+    local artist
+    local album
+    local genre
+
+    while IFS='|' read -r artist album; do
+        n=$((n + 1))
+        printf '[%d/%d] %s - %s\n' "$n" "$total" "$artist" "$album"
+
+        if genre="$(fetch_lastfm_genre "$artist" "$album")"; then
+            sqlite3 "$DB" "
+                UPDATE tracks
+                SET genre = '$(sqlite_escape "$genre")'
+                WHERE artist = '$(sqlite_escape "$artist")'
+                  AND album  = '$(sqlite_escape "$album")'
+                  AND (genre IS NULL OR TRIM(genre) = '');
+            "
+            echo "  -> $genre"
+            found=$((found + 1))
+        else
+            echo "  -> no usable genre returned"
+            not_found=$((not_found + 1))
+        fi
+
+        sleep 0.25
+    done < <(
+        sqlite3 -separator '|' "$DB" "
+            SELECT DISTINCT artist, album
+            FROM tracks
+            WHERE (genre IS NULL OR TRIM(genre) = '')
+              AND artist IS NOT NULL AND TRIM(artist) != ''
+              AND album  IS NOT NULL AND TRIM(album)  != ''
+            ORDER BY artist COLLATE NOCASE, album COLLATE NOCASE;
+        "
+    )
+
+    info "Done"
+    info "Found genres: $found"
+    info "No usable genre returned: $not_found"
+
+    sqlite3 "$DB" "
+        SELECT COUNT(*)
+        FROM tracks
+        WHERE genre IS NOT NULL AND TRIM(genre) != '';
+    " | xargs -I{} echo "[INFO] Tracks with genre populated: {}"
+}
+
+main "$@"
+</file>
+
+<file path="tools/build-tracksOnDisk-db.sh">
+#!/bin/bash
+# DESC: Build a SQLite DB of opus files found on disk
+# TAGS: bash, sqlite, opustags, opus, ytplm
+
+: << 'DOC'
+Scans ~/Music for .opus files, reads id/playlist_id tags with opustags,
+and stores them in a SQLite database.
+
+Schema:
+  tracks_on_disk(
+    id TEXT,
+    playlist_id TEXT,
+    file_path TEXT UNIQUE
+  )
+
+Usage:
+  build-tracksOnDisk-db.sh
+  build-tracksOnDisk-db.sh ~/Music ~/tmp/tracksOnDisk.db
+DOC
+
+set -euo pipefail
+
+ROOT="${1:-$HOME/Music}"
+DB_PATH="${2:-tracksOnDisk.db}"
+
+tmpfile="$(mktemp)"
+trap 'rm -f "$tmpfile"' EXIT
+
+find "$ROOT" -type f -name '*.opus' -print0 |
+while IFS= read -r -d '' f; do
+    rel="${f#"$ROOT"/}"
+    opustags "$f" 2>/dev/null |
+    awk -F= -v path="$rel" '
+        BEGIN { IGNORECASE=1; id=""; pid="" }
+        $1=="track_id"    { id=$2 }
+        $1=="id"          { if (id=="") id=$2 }
+        $1=="playlist_id" { pid=$2 }
+        END {
+            if (id != "" || pid != "")
+                printf "%s|%s|%s\n", id, pid, path
+        }
+    '
+done > "$tmpfile"
+
+sqlite3 "$DB_PATH" <<SQL
+PRAGMA journal_mode=WAL;
+PRAGMA synchronous=NORMAL;
+
+DROP TABLE IF EXISTS tracks_on_disk;
+
+CREATE TABLE tracks_on_disk (
+    id TEXT,
+    playlist_id TEXT,
+    file_path TEXT UNIQUE
+);
+
+.mode list
+.separator |
+
+.import $tmpfile tracks_on_disk
+
+CREATE INDEX IF NOT EXISTS idx_tracks_on_disk_id
+    ON tracks_on_disk(id);
+
+CREATE INDEX IF NOT EXISTS idx_tracks_on_disk_playlist_id
+    ON tracks_on_disk(playlist_id);
+SQL
+
+echo "Built: $DB_PATH"
+echo "Rows:  $(sqlite3 "$DB_PATH" 'SELECT COUNT(*) FROM tracks_on_disk;')"
+</file>
+
+<file path="tools/check-album-paths.sh">
+#!/usr/bin/env bash
+# DESC: Check expected album paths from the ytplm database against disk
+# TAGS: bash, sqlite, filesystem, audit, ytplm
+
+set -euo pipefail
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+PROJECT_ROOT="$(cd -- "$SCRIPT_DIR/.." && pwd)"
+
+source "$PROJECT_ROOT/lib/config.sh"
+source "$PROJECT_ROOT/lib/bootstrap.sh"
+source "$PROJECT_ROOT/lib/common.sh"
+
+usage() {
+    cat <<EOF
+Usage: check-album-paths.sh [options]
+
+Options:
+  -m, --missing-only   Show only missing album paths
+  -h, --help           Show this help
+EOF
+}
+
+main() {
+    local missing_only=0
+    local artist
+    local album
+    local safe_artist
+    local safe_album
+    local album_path
+    local total=0
+    local found=0
+    local missing=0
+
+    while [[ $# -gt 0 ]]; do
+        case "$1" in
+            -m|--missing-only)
+                missing_only=1
+                shift
+                ;;
+            -h|--help)
+                usage
+                return 0
+                ;;
+            *)
+                echo "Unknown option: $1" >&2
+                usage >&2
+                return 1
+                ;;
+        esac
+    done
+
+    ensure_environment || return $?
+
+    while IFS='|' read -r artist album; do
+        [[ -n "${artist:-}" && -n "${album:-}" ]] || continue
+
+        safe_artist="$(sanitize_filename "$artist")"
+        safe_album="$(sanitize_filename "$album")"
+        album_path="$DOWNLOAD_DIR/$safe_artist/$safe_album"
+
+        total=$((total + 1))
+
+        if [[ -d "$album_path" ]]; then
+            found=$((found + 1))
+            #### [[ "$missing_only" -eq 0 ]] && printf '[FOUND] %s\n' "$album_path"
+        else
+            missing=$((missing + 1))
+            printf '[MISSING] %s\n' "$album_path"
+        fi
+    done < <(
+        sqlite3 -separator '|' "$DB" "
+            SELECT artist, album
+            FROM tracks
+            WHERE artist IS NOT NULL
+              AND TRIM(artist) != ''
+              AND album IS NOT NULL
+              AND TRIM(album) != ''
+            GROUP BY playlist_id
+            ORDER BY artist COLLATE NOCASE, album COLLATE NOCASE;
+        "
+    )
+
+    echo
+    echo "Checked: $total album path(s)"
+    echo "Found:   $found"
+    echo "Missing: $missing"
+}
+
+main "$@"
+</file>
+
+<file path="tools/check-artist-paths-v2.sh">
+#!/usr/bin/env bash
+# DESC: Check expected artist directories from the ytplm database against disk
+# TAGS: bash, sqlite, filesystem, audit, ytplm
+
+set -euo pipefail
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+PROJECT_ROOT="$(cd -- "$SCRIPT_DIR/.." && pwd)"
+
+source "$PROJECT_ROOT/lib/config.sh"
+source "$PROJECT_ROOT/lib/bootstrap.sh"
+source "$PROJECT_ROOT/lib/common.sh"
+
+# Top-level directories under $DOWNLOAD_DIR to ignore during artist audit.
+# Add names exactly as they appear on disk.
+IGNORED_ARTIST_DIRS=(
+    ".thumbnails"
+    "Seagate"
+)
+
+# Logs written when using filtered modes.
+MISSING_LOG="$PROJECT_ROOT/logs/missing-artist-paths.log"
+UNEXPECTED_LOG="$PROJECT_ROOT/logs/unexpected-artist-paths.log"
+
+usage() {
+    cat <<EOF
+Usage: check-artist-paths.sh [options]
+
+Options:
+  -m, --missing-only      Show only missing artist directories and write log
+  -u, --unexpected-only   Show only unexpected artist directories and write log
+  -q, --quiet-ok          Suppress [OK] lines
+  -h, --help              Show this help
+EOF
+}
+
+is_ignored_artist_dir() {
+    local name="${1:-}"
+    local ignored
+
+    for ignored in "${IGNORED_ARTIST_DIRS[@]}"; do
+        [[ "$name" == "$ignored" ]] && return 0
+    done
+
+    return 1
+}
+
+setup_mode_log() {
+    local log_path="${1:-}"
+
+    [[ -n "$log_path" ]] || return 0
+
+    mkdir -p "$(dirname "$log_path")"
+    : > "$log_path"
+    exec > >(tee "$log_path")
+}
+
+main() {
+    local missing_only=0
+    local unexpected_only=0
+    local quiet_ok=0
+    local active_log=""
+
+    while [[ $# -gt 0 ]]; do
+        case "$1" in
+            -m|--missing-only)
+                missing_only=1
+                shift
+                ;;
+            -u|--unexpected-only)
+                unexpected_only=1
+                shift
+                ;;
+            -q|--quiet-ok)
+                quiet_ok=1
+                shift
+                ;;
+            -h|--help)
+                usage
+                return 0
+                ;;
+            *)
+                echo "Unknown option: $1" >&2
+                usage >&2
+                return 1
+                ;;
+        esac
+    done
+
+    if [[ "$missing_only" -eq 1 && "$unexpected_only" -eq 1 ]]; then
+        echo "Use either -m or -u, not both." >&2
+        return 1
+    fi
+
+    ensure_environment || return $?
+
+    declare -A expected_artists=()
+    declare -A actual_artists=()
+    declare -a ok_list=()
+    declare -a missing_list=()
+    declare -a unexpected_list=()
+
+    local artist
+    local safe_artist
+    local artist_path
+
+    while IFS= read -r artist; do
+        [[ -n "${artist:-}" ]] || continue
+        safe_artist="$(sanitize_filename "$artist")"
+        [[ -n "${safe_artist:-}" ]] || continue
+        expected_artists["$safe_artist"]=1
+    done < <(
+        sqlite3 -noheader "$DB" "
+            SELECT DISTINCT artist
+            FROM tracks
+            WHERE artist IS NOT NULL
+              AND TRIM(artist) != ''
+            ORDER BY artist COLLATE NOCASE;
+        "
+    )
+
+    while IFS= read -r -d '' artist_path; do
+        artist="${artist_path##*/}"
+        [[ -n "${artist:-}" ]] || continue
+        is_ignored_artist_dir "$artist" && continue
+        actual_artists["$artist"]=1
+    done < <(
+        find "$DOWNLOAD_DIR" -mindepth 1 -maxdepth 1 -type d -print0 | sort -z
+    )
+
+    while IFS= read -r safe_artist; do
+        [[ -n "${safe_artist:-}" ]] || continue
+        if [[ -n "${actual_artists[$safe_artist]+x}" ]]; then
+            ok_list+=("$safe_artist")
+        else
+            missing_list+=("$safe_artist")
+        fi
+    done < <(printf '%s\n' "${!expected_artists[@]}" | sort -f)
+
+    while IFS= read -r artist; do
+        [[ -n "${artist:-}" ]] || continue
+        if [[ -z "${expected_artists[$artist]+x}" ]]; then
+            unexpected_list+=("$artist")
+        fi
+    done < <(printf '%s\n' "${!actual_artists[@]}" | sort -f)
+
+    if [[ "$missing_only" -eq 1 ]]; then
+        active_log="$MISSING_LOG"
+    elif [[ "$unexpected_only" -eq 1 ]]; then
+        active_log="$UNEXPECTED_LOG"
+    fi
+
+    setup_mode_log "$active_log"
+
+    if [[ "$unexpected_only" -eq 0 ]]; then
+        if [[ "$missing_only" -eq 0 && "$quiet_ok" -eq 0 ]]; then
+            for artist in "${ok_list[@]}"; do
+                printf '[OK] %s/%s\n' "$DOWNLOAD_DIR" "$artist"
+            done
+        fi
+
+        for artist in "${missing_list[@]}"; do
+            printf '[MISSING] %s/%s\n' "$DOWNLOAD_DIR" "$artist"
+        done
+    fi
+
+    if [[ "$missing_only" -eq 0 ]]; then
+        for artist in "${unexpected_list[@]}"; do
+            printf '[UNEXPECTED] %s/%s\n' "$DOWNLOAD_DIR" "$artist"
+        done
+    fi
+
+    echo
+    echo "Expected artist dirs: ${#expected_artists[@]}"
+    echo "Actual artist dirs:   ${#actual_artists[@]}"
+    echo "OK:                  ${#ok_list[@]}"
+    echo "Missing:             ${#missing_list[@]}"
+    echo "Unexpected:          ${#unexpected_list[@]}"
+
+    if [[ -n "$active_log" ]]; then
+        echo
+        echo "Log written to: $active_log"
+    fi
+}
+
+main "$@"
+</file>
+
+<file path="tools/check-artist-paths.sh">
+#!/usr/bin/env bash
+# DESC: Check expected artist directories from the ytplm database against disk
+# TAGS: bash, sqlite, filesystem, audit, ytplm
+
+set -euo pipefail
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+PROJECT_ROOT="$(cd -- "$SCRIPT_DIR/.." && pwd)"
+
+source "$PROJECT_ROOT/lib/config.sh"
+source "$PROJECT_ROOT/lib/bootstrap.sh"
+source "$PROJECT_ROOT/lib/common.sh"
+
+# Top-level directories under $DOWNLOAD_DIR to ignore during artist audit.
+# Add names exactly as they appear on disk.
+IGNORED_ARTIST_DIRS=(
+    ".thumbnails"
+    "Seagate"
+)
+
+usage() {
+    cat <<EOF
+Usage: check-artist-paths.sh [options]
+
+Options:
+  -m, --missing-only      Show only missing artist directories
+  -u, --unexpected-only   Show only unexpected artist directories
+  -q, --quiet-ok          Suppress [OK] lines
+  -h, --help              Show this help
+EOF
+}
+
+is_ignored_artist_dir() {
+    local name="${1:-}"
+    local ignored
+
+    for ignored in "${IGNORED_ARTIST_DIRS[@]}"; do
+        [[ "$name" == "$ignored" ]] && return 0
+    done
+
+    return 1
+}
+
+main() {
+    local missing_only=0
+    local unexpected_only=0
+    local quiet_ok=0
+
+    while [[ $# -gt 0 ]]; do
+        case "$1" in
+            -m|--missing-only)
+                missing_only=1
+                shift
+                ;;
+            -u|--unexpected-only)
+                unexpected_only=1
+                shift
+                ;;
+            -q|--quiet-ok)
+                quiet_ok=1
+                shift
+                ;;
+            -h|--help)
+                usage
+                return 0
+                ;;
+            *)
+                echo "Unknown option: $1" >&2
+                usage >&2
+                return 1
+                ;;
+        esac
+    done
+
+    ensure_environment || return $?
+
+    declare -A expected_artists=()
+    declare -A actual_artists=()
+    declare -a ok_list=()
+    declare -a missing_list=()
+    declare -a unexpected_list=()
+
+    local artist
+    local safe_artist
+    local artist_path
+
+    while IFS= read -r artist; do
+        [[ -n "${artist:-}" ]] || continue
+        safe_artist="$(sanitize_filename "$artist")"
+        [[ -n "${safe_artist:-}" ]] || continue
+        expected_artists["$safe_artist"]=1
+    done < <(
+        sqlite3 -noheader "$DB" "
+            SELECT DISTINCT artist
+            FROM tracks
+            WHERE artist IS NOT NULL
+              AND TRIM(artist) != ''
+            ORDER BY artist COLLATE NOCASE;
+        "
+    )
+
+    while IFS= read -r -d '' artist_path; do
+        artist="${artist_path##*/}"
+        [[ -n "${artist:-}" ]] || continue
+        is_ignored_artist_dir "$artist" && continue
+        actual_artists["$artist"]=1
+    done < <(
+        find "$DOWNLOAD_DIR" -mindepth 1 -maxdepth 1 -type d -print0 | sort -z
+    )
+
+    while IFS= read -r safe_artist; do
+        [[ -n "${safe_artist:-}" ]] || continue
+        if [[ -n "${actual_artists[$safe_artist]+x}" ]]; then
+            ok_list+=("$safe_artist")
+        else
+            missing_list+=("$safe_artist")
+        fi
+    done < <(printf '%s\n' "${!expected_artists[@]}" | sort -f)
+
+    while IFS= read -r artist; do
+        [[ -n "${artist:-}" ]] || continue
+        if [[ -z "${expected_artists[$artist]+x}" ]]; then
+            unexpected_list+=("$artist")
+        fi
+    done < <(printf '%s\n' "${!actual_artists[@]}" | sort -f)
+
+    if [[ "$unexpected_only" -eq 0 ]]; then
+        if [[ "$missing_only" -eq 0 && "$quiet_ok" -eq 0 ]]; then
+            for artist in "${ok_list[@]}"; do
+                printf '[OK] %s/%s\n' "$DOWNLOAD_DIR" "$artist"
+            done
+        fi
+
+        for artist in "${missing_list[@]}"; do
+            printf '[MISSING] %s/%s\n' "$DOWNLOAD_DIR" "$artist"
+        done
+    fi
+
+    if [[ "$missing_only" -eq 0 ]]; then
+        for artist in "${unexpected_list[@]}"; do
+            printf '[UNEXPECTED] %s/%s\n' "$DOWNLOAD_DIR" "$artist"
+        done
+    fi
+
+    echo
+    echo "Expected artist dirs: ${#expected_artists[@]}"
+    echo "Actual artist dirs:   ${#actual_artists[@]}"
+    echo "OK:                  ${#ok_list[@]}"
+    echo "Missing:             ${#missing_list[@]}"
+    echo "Unexpected:          ${#unexpected_list[@]}"
+}
+
+main "$@"
+</file>
+
+<file path="tools/check-track-paths.sh">
+#!/usr/bin/env bash
+# DESC: Check expected track paths from the ytplm database against disk
+# TAGS: bash, sqlite, filesystem, audit, ytplm
+
+set -euo pipefail
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+PROJECT_ROOT="$(cd -- "$SCRIPT_DIR/.." && pwd)"
+
+source "$PROJECT_ROOT/lib/config.sh"
+source "$PROJECT_ROOT/lib/bootstrap.sh"
+source "$PROJECT_ROOT/lib/common.sh"
+
+usage() {
+    cat <<EOF
+Usage: check-track-paths.sh [options]
+
+Options:
+  -m, --missing-only   Show only missing track paths
+  -h, --help           Show this help
+EOF
+}
+
+main() {
+    local missing_only=0
+    local track_number
+    local artist
+    local album
+    local title
+    local safe_artist
+    local safe_album
+    local safe_title
+    local track_path
+    local total=0
+    local found=0
+    local missing=0
+
+    while [[ $# -gt 0 ]]; do
+        case "$1" in
+            -m|--missing-only)
+                missing_only=1
+                shift
+                ;;
+            -h|--help)
+                usage
+                return 0
+                ;;
+            *)
+                echo "Unknown option: $1" >&2
+                usage >&2
+                return 1
+                ;;
+        esac
+    done
+
+    ensure_environment || return $?
+
+    while IFS='|' read -r track_number artist album title; do
+        [[ -n "${track_number:-}" && -n "${artist:-}" && -n "${album:-}" && -n "${title:-}" ]] || continue
+
+        safe_artist="$(sanitize_filename "$artist")"
+        safe_album="$(sanitize_filename "$album")"
+        safe_title="$(sanitize_filename "$title")"
+
+        track_path="$DOWNLOAD_DIR/$safe_artist/$safe_album/$(printf "%02d - %s.opus" "$track_number" "$safe_title")"
+
+        ((total+=1))
+
+        if [[ -f "$track_path" ]]; then
+            ((found+=1))
+            if [[ "$missing_only" -eq 0 ]]; then
+                printf '[FOUND] %s\n' "$track_path"
+            fi
+        else
+            ((missing+=1))
+            printf '[MISSING] %s\n' "$track_path"
+        fi
+    done < <(
+        sqlite3 -separator '|' "$DB" "
+            SELECT track_number, artist, album, title
+            FROM tracks
+            WHERE artist IS NOT NULL
+              AND TRIM(artist) != ''
+              AND album IS NOT NULL
+              AND TRIM(album) != ''
+              AND title IS NOT NULL
+              AND TRIM(title) != ''
+            ORDER BY artist COLLATE NOCASE, album COLLATE NOCASE, track_number;
+        "
+    )
+
+    echo
+    echo "Checked: $total track path(s)"
+    echo "Found:   $found"
+    echo "Missing: $missing"
+}
+
+main "$@"
+</file>
+
+<file path="tools/harvest-unexpected-playlist-urls.sh">
+#!/usr/bin/env bash
+# DESC: Harvest YouTube Music playlist URLs from unexpected artist directories
+# TAGS: bash, ytplm, ffprobe, jq, sqlite, recovery
+
+set -euo pipefail
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+PROJECT_ROOT="$(cd -- "$SCRIPT_DIR/.." && pwd)"
+
+source "$PROJECT_ROOT/lib/config.sh"
+source "$PROJECT_ROOT/lib/bootstrap.sh"
+source "$PROJECT_ROOT/lib/common.sh"
+
+INPUT_LOG="$PROJECT_ROOT/logs/unexpected-artist-paths.log"
+OUTPUT_LOG="$PROJECT_ROOT/logs/unexpected-playlist-urls.log"
+VERBOSE=0
+
+usage() {
+    cat <<EOF
+Usage: harvest-unexpected-playlist-urls.sh [options]
+
+Reads logs/unexpected-artist-paths.log, scans .opus files in each unexpected
+artist directory, extracts playlist_id tags, and writes unique YouTube Music
+playlist URLs to logs/unexpected-playlist-urls.log.
+
+Options:
+  -v, --verbose   Print discovered playlist IDs and paths while scanning
+  -h, --help      Show this help
+EOF
+}
+
+require_cmd() {
+    command -v "$1" >/dev/null 2>&1 || {
+        echo "Missing required command: $1" >&2
+        exit 1
+    }
+}
+
+extract_playlist_id() {
+    local file="$1"
+
+    ffprobe -v quiet -print_format json -show_streams "$file" 2>/dev/null |
+    jq -r '
+        first(.streams[] | select(.codec_type=="audio") | .tags // {}) as $t
+        | ($t.playlist_id // "")
+    ' 2>/dev/null
+}
+
+main() {
+    local dir
+    local file
+    local playlist_id
+    local dir_count=0
+    local file_count=0
+    local found_count=0
+
+    while [[ $# -gt 0 ]]; do
+        case "$1" in
+            -v|--verbose)
+                VERBOSE=1
+                shift
+                ;;
+            -h|--help)
+                usage
+                exit 0
+                ;;
+            *)
+                echo "Unknown option: $1" >&2
+                usage >&2
+                exit 1
+                ;;
+        esac
+    done
+
+    ensure_environment || exit $?
+
+    require_cmd ffprobe
+    require_cmd jq
+    require_cmd sort
+    require_cmd awk
+    require_cmd find
+    require_cmd mktemp
+
+    [[ -f "$INPUT_LOG" ]] || {
+        echo "Input log not found: $INPUT_LOG" >&2
+        exit 1
+    }
+
+    mkdir -p "$(dirname "$OUTPUT_LOG")"
+
+    local tmp_ids
+    tmp_ids="$(mktemp)"
+    trap 'rm -f "$tmp_ids"' EXIT
+
+    while IFS= read -r dir; do
+        [[ -n "${dir:-}" ]] || continue
+        [[ -d "$dir" ]] || continue
+
+        ((dir_count+=1))
+
+        [[ "$VERBOSE" -eq 1 ]] && printf '[SCAN] %s\n' "$dir"
+
+        while IFS= read -r -d '' file; do
+            ((file_count+=1))
+
+            playlist_id="$(extract_playlist_id "$file" || true)"
+            playlist_id="${playlist_id:-}"
+
+            if [[ -n "$playlist_id" && "$playlist_id" != "null" ]]; then
+                printf '%s\n' "$playlist_id" >> "$tmp_ids"
+                ((found_count+=1))
+                [[ "$VERBOSE" -eq 1 ]] && printf '  [FOUND] %s -> %s\n' "$playlist_id" "$file"
+            else
+                [[ "$VERBOSE" -eq 1 ]] && printf '  [NO_PLAYLIST_ID] %s\n' "$file"
+            fi
+        done < <(find "$dir" -type f -name '*.opus' -print0)
+    done < <(
+        awk '
+            /^\[UNEXPECTED\][[:space:]]+/ {
+                sub(/^\[UNEXPECTED\][[:space:]]+/, "")
+                print
+            }
+        ' "$INPUT_LOG"
+    )
+
+    sort -u "$tmp_ids" | awk 'NF { print "https://music.youtube.com/playlist?list=" $0 }' > "$OUTPUT_LOG"
+
+    echo "Wrote: $OUTPUT_LOG"
+    echo
+    echo "Unexpected directories scanned: $dir_count"
+    echo "Opus files scanned:            $file_count"
+    echo "Playlist IDs found:            $found_count"
+    echo "Unique playlist URLs written:  $(wc -l < "$OUTPUT_LOG")"
+}
+
+main "$@"
+</file>
+
+<file path="tools/missing-tracks.txt">
+[MISSING] /home/mrthingfish/Music/Bonnie Raitt/Road Tested/20 - Rock Steady (Live At Paramount Theatre, Oakland 1995).opus
+[MISSING] /home/mrthingfish/Music/Bonnie Raitt/Takin' My Time/09 - Write Me a Few of Your Lines Kokomo Blues (2008 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Bryan Adams/Anthology/22 - Rock Steady (Live At Paramount Theatre, Oakland 1995).opus
+[MISSING] /home/mrthingfish/Music/Bryan Adams/Anthology/34 - 18 Til I Die (Live At Pavilhoa Atlantico, Lisboa 2005).opus
+[MISSING] /home/mrthingfish/Music/Bryan Adams/Classic Pt. II/05 - Have You Ever Really Loved A Woman (Classic Version).opus
+[MISSING] /home/mrthingfish/Music/Counting Crows/Films About Ghosts The Best Of/17 - Accidentally In Love (From Shrek 2 Soundtrack).opus
+[MISSING] /home/mrthingfish/Music/David Lee Roth/Eat 'Em and Smile/04 - Ladies' Nite in Buffalo (Noche de Ronda en la Ciudad).opus
+[MISSING] /home/mrthingfish/Music/Dead Kennedys/Bedtime For Democracy/20 - D.M.S.O.opus
+[MISSING] /home/mrthingfish/Music/Edie Brickell/Shooting Rubberbands At The Stars/02 - Little Miss S.opus
+[MISSING] /home/mrthingfish/Music/Elvis Costello/Imperial Bedroom/07 - And In Every Home.opus
+[MISSING] /home/mrthingfish/Music/Elvis Costello/Spike/01 - This Town.opus
+[MISSING] /home/mrthingfish/Music/Elvis Costello/When I Was Cruel/08 - Dust 2.opus
+[MISSING] /home/mrthingfish/Music/Elvis Costello/When I Was Cruel/11 - Dust.opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/Cruising With Ruben & The Jets/11 - No. No. No.opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/Fillmore East - June 1971/01 - Little House I Used To Live In (Live At Fillmore East 1971).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/Fillmore East - June 1971/03 - What Kind Of Girl Do You Think We Are (Live At Fillmore East 1971).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/Fillmore East - June 1971/04 - Bwana Dik (Live At Fillmore East 1971).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/Fillmore East - June 1971/05 - Latex Solar Beef (Live At Fillmore East 1971).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/Fillmore East - June 1971/06 - Willie The Pimp, Pt. 1 (Live At Fillmore East 1971).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/Fillmore East - June 1971/07 - Willie The Pimp, Pt. 2 (Live At Fillmore East 1971).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/Fillmore East - June 1971/08 - Do You Like My New Car (Live At Fillmore East 1971).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/Guitar/24 - Swans What Swans.opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/Thing-Fish/05 - The Torchum Never Stops.opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/Uncle Meat/01 - Uncle Meat Main Title Theme.opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/Uncle Meat/07 - Louie Louie (Live At The Royal Albert Hall, London 1967).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/Uncle Meat/14 - God Bless America (Live At The Whisky A Go Go 1968).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/Uncle Meat/16 - Ian Underwood Whips It Out (Live At The Falkoner Theater, Copenhagen 1967).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/Uncle Meat/31 - King Kong (Live On A Flat Bed Diesel In The Middle Of A Race Track At A Miami Pop Festival.opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/Waka Jawaka/04 - Waka Jawaka.opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/We're Only In It For The Money/17 - What's The Ugliest Part Of Your Body (Reprise).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 1/08 - Let's Make The Water Turn Black Harry, You're A Beast The Orange County Lumber Truck (Live).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 1/14 - Don't Eat the Yellow Snow Nanook Rubs It St. Alphonzo's Pancake Breakfast Father.opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/01 - Tush Tush Tush (A Token Of My Extreme) (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/02 - Stinkfoot (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/03 - Inca Roads (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/04 - RDNZL (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/05 - Village Of The Sun (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/06 - Echidna's Arf (Of You) (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/07 - Don't You Ever Wash That Thing (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/08 - Pygmy Twylyte (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/09 - Room Service (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/10 - The Idiot Bastard Son (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/11 - Cheepnis (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/12 - Approximate (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/13 - Dupree's Paradise (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/14 - Satumaa (Finnish Tango) (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/15 - T'Mershi Duween (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/16 - The Dog Breath Variations (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/17 - Uncle Meat (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/18 - Building A Girl (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/20 - Big Swifty (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 3/02 - Bamboozled By Love Owner Of A Lonely Heart (Live).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 3/07 - Honey, Don't You Want A Man Like Me (Live).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 3/14 - Why Does It Hurt When I Pee (Live).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 4/28 - Are You Upset (Original Version).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 5/04 - Piano Drum Duet.opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 5/08 - Run Home Slow Main Title Theme.opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 5/20 - FZ JCB Drum Duet.opus
+[MISSING] /home/mrthingfish/Music/Genesis/Abacab/05 - Dodo Lurker (2007 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Genesis/Abacab/06 - Who Dunnit (2007 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grand Funk Railroad/Mark, Don & Mel (1969-1971)/08 - Are You Ready (Live At Jacksonville Coliseum, FL, 1970 Remastered 2002).opus
+[MISSING] /home/mrthingfish/Music/Grand Funk Railroad/Mark, Don & Mel (1969-1971)/09 - Mean Mistreater (Live At Jacksonville Coliseum, FL, 1970 Remastered 2002).opus
+[MISSING] /home/mrthingfish/Music/Grand Funk Railroad/Mark, Don & Mel (1969-1971)/10 - T.N.U.C. (Live At Jacksonville Coliseum, FL, 1970 Remastered 2002).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Anthem of the Sun/01 - That's It for the Other One Cryptical Envelopment Quadlibet for Tender Feet The Faster We.opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Blues For Allah The Angel's Share/01 - Distorto (Instrumental) [2 28 75 Rehearsal].opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Blues For Allah The Angel's Share/02 - Proto 18 Proper (Instrumental) [2 28 75 Rehearsal].opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Blues For Allah The Angel's Share/03 - Stronger Than Dirt (Instrumental) [2 28 75 Rehearsal].opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Blues For Allah The Angel's Share/04 - The Music Never Stopped (Instrumental) [2 28 75 Rehearsal].opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Blues For Allah The Angel's Share/05 - Sand Castles and Glass Camels (Instrumental) [3 5 75 Rehearsal].opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Blues For Allah The Angel's Share/06 - Jam Blues for Allah (Instrumental) [3 5 75 Rehearsal].opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Blues For Allah The Angel's Share/07 - Surf Jam (Instrumental) [3 26 75 Rehearsal].opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Blues For Allah The Angel's Share/08 - Crazy Fingers (Instrumental) [4 2 75 Rehearsal].opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Blues For Allah The Angel's Share/09 - Help on the Way Slipknot! (Instrumental) [4 2 75 Rehearsal].opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Blues For Allah The Angel's Share/10 - Franklin's Tower (Instrumental) [6 5 75 Rehearsal].opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Blues For Allah The Angel's Share/11 - Help on the Way Slipknot! (Instrumental) [6 5 75 Rehearsal] [Version 1].opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Blues For Allah The Angel's Share/12 - Help on the Way Slipknot! (Instrumental) [6 5 75 Rehearsal] [Version 2].opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Blues For Allah The Angel's Share/13 - King Solomon's Marbles (Instrumental) [7 7 75 Rehearsal].opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Blues For Allah The Angel's Share/14 - They Love Each Other (Instrumental) [7 7 75 Rehearsal].opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Blues For Allah The Angel's Share/15 - Lazy Lightning Supplication (Instrumental) [7 7 75 Rehearsal].opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Live Albums Collection/18 - Not Fade Away Goin' down the Road Feeling Bad (Live at Manhattan Center, New York, NY, April.opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Live Albums Collection/28 - Ramble on Rose (Live at the Strand Lyceum, London, England, 5 26 72) (2001 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Live Albums Collection/31 - Tennessee Jed (Live at L'Olympia, Paris, 5 3 72) (2001 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Live Albums Collection/38 - I've Been All Around This World (Live at Fillmore East, New York City, NY February 14, 1970).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Live Albums Collection/39 - Wake up Little Susie (Live at the Fillmore East in New York City, NY February 13, 1970) (2001.opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Live Albums Collection/41 - Smokestack Lightnin' (Live at the Fillmore East in New York City, NY February 13, 1970) (2001.opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Live Albums Collection/81 - China Cat Sunflower I Know You Rider (Live October 1989 - April 1990).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Live Albums Collection/85 - Help on the Way Slipknot! Franklin's Tower (Live October 1989 - April 1990).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Spring 1990 The Other One Sampler/01 - Never Trust a Woman (Live at Capital Centre, Landover, MD 3 14 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Spring 1990 The Other One Sampler/02 - Playing in the Band (Live at Capital Centre, Landover, MD 3 14 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Spring 1990 The Other One Sampler/03 - The Music Never Stopped (Live at Hartford Civic Center, Hartford, CT 3 18 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Spring 1990 The Other One Sampler/04 - U.S. Blues (Live at Hartford Civic Center, Hartford, CT 3 18 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Spring 1990 The Other One Sampler/05 - Cumberland Blues (Live at Copps Coliseum, Hamilton, Ontario 3 21 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Spring 1990 The Other One Sampler/06 - He's Gone (Live at Copps Coliseum, Hamilton, Ontario 3 21 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Spring 1990 The Other One Sampler/07 - Eyes of the World (Live at Knickerbocker Arena, Albany, NY 3 25 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Spring 1990 The Other One Sampler/08 - Black Peter (Live at Knickerbocker Arena, Albany, NY 3 25 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Spring 1990 The Other One Sampler/09 - High Time (Live at Nassau Coliseum, Uniondale, New York 3 28 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Spring 1990 The Other One Sampler/10 - Easy to Love You (Live at Nassau Coliseum, Uniondale, New York 3 28 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Spring 1990 The Other One Sampler/11 - Throwing Stones (Live at Nassau Coliseum, Uniondale, New York 3 29 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Spring 1990 The Other One Sampler/12 - Ramble on Rose (Live at Nassau Coliseum, Uniondale, New York 3 29 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Spring 1990 The Other One Sampler/13 - Stella Blue (Live at the Omni, Atlanta , GA 4 1 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Spring 1990 The Other One Sampler/14 - Picasso Moon (Live at the Omni, Atlanta, GA 4 3 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Spring 1990 The Other One Sampler/15 - Row Jimmy (Live at the Omni, Atlanta, GA 4 3 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Spring 1990 The Other One Sampler/16 - Crazy Fingers (Live at the Omni, Atlanta, GA 4 3 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/01 - St. Stephen (Live at the Fillmore West, San Francisco, CA 2 27 69) (2018 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/02 - Bertha (Live at the Fillmore East, New York, NY 4 27 71) (2018 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/03 - Wharf Rat (Live at the Fillmore East, New York, NY 4 26 71) (2018 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/04 - Sugar Magnolia (Live at the Olympia Theatre, Paris France 5 4 72) (2018 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/05 - Jack Straw (Live at the Olympia Theatre, Paris France 5 3 72) (2018 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/06 - Truckin' (Live at Lyceum Theatre, London, England 5 26 72) (2018 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/07 - Morning Dew (Live at Lyceum Theatre, London, England 5 26 72) (2018 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/08 - Brown-Eyed Women (Live at the Tivoli Concert Hall, Copenhagen, Denmark 4 14 72) (2018 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/09 - The Music Never Stopped (Live at the Great American Music Hall, San Francisco, CA 8 13 75).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/10 - Estimated Prophet (Live at Barton Hall, Cornell University, Ithaca, NY 5 8 77) (2018 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/11 - Friend of the Devil (Live at Radio City Music Hall, New York, NY 10 27 80) (2018 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/12 - Feel like a Stranger (Live at the Warfield Theatre, San Francisco, CA 10 4 80) (2018 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/13 - Fire on the Mountain (Live at Radio City Music Hall, New York, NY 10 31 80) (2018 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/15 - Ripple (Live at the Warfield Theatre, San Francisco, CA 10 4 80) (2018 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/16 - Eyes of the World (Live at Nassau Coliseum, Uniondale, NY 3 29 90) (2018 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/17 - Touch of Grey (Live at Rich Stadium, Orchard Park, NY 7 4 89) (2018 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/18 - Blow Away (Live at John F. Kennedy Stadium, Philadelphia, PA 7 7 89) (2018 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/19 - So Many Roads (Live at Soldier Field, Chicago, IL 7 9 95) (2018 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood/07 - Weather Report Suite Prelude Pt. I Pt. II (Let It Grow) (2013 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/01 - Mississippi Half-Step Uptown Toodeloo (Take 9) (Not Slated) (8 6 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/02 - Mississippi Half-Step Uptown Toodeloo (Take 10) (Slated) (8 6 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/03 - Mississippi Half-Step Uptown Toodeloo (Take 11) (Slated) (8 6 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/04 - Mississippi Half-Step Uptown Toodeloo (Take 16) (Slated) (8 6 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/05 - Stella Blue (Take 1) (Not Slated) (8 7 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/06 - Stella Blue (Take 2) (Not Slated) (8 7 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/07 - Stella Blue (Take 4) (Slated) (8 7 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/08 - Stella Blue (Take 5) (Not Slated) (8 7 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/09 - I Am the Rain (Weather Report Suite) (Take 2) (Slated) (8 7 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/10 - I Am the Rain (Weather Report Suite) (Take 23) (Slated) (8 7 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/11 - I Am the Rain (Weather Report Suite) (Take 4) (Slated) (8 7 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/12 - Pistol Shot (China Doll) (Take 1) (Slated) (8 8 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/13 - Pistol Shot (China Doll) (Take 2) (Slated) (8 8 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/14 - Pistol Shot (China Doll) (Take 3) (Slated) (8 8 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/15 - Pistol Shot (China Doll) (Take 4) (Slated) (8 8 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/16 - Row Jimmy (Take 1) (Not Slated) (8 10 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/17 - Eyes of the World (Run-Through) (Not Slated) (8 10 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/18 - Eyes of the World (Take 1) (Slated) (8 10 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/19 - Eyes of the World (Take 6) (Not Slated) (8 10 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/20 - Eyes of the World (Take 15) (Not Slated) (8 10 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/21 - Eyes of the World (Take 16) (Not Slated) (8 10 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/22 - Let Me Sing Your Blues Away (Take 1) (Not Slated) (8 15 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/23 - Let Me Sing Your Blues Away (Take 2) (Slated) (8 15 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/24 - Let Me Sing Your Blues Away (Take 3) (Slated) (8 15 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/25 - Let Me Sing Your Blues Away (Take 4) (Slated) (8 15 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/26 - Let Me Sing Your Blues Away (Take 13) (Not Slated) (8 15 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/27 - Phil's Song (Unbroken Chain) (Take 1) (Not Slated) (8 16 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/28 - Phil's Song (Unbroken Chain) (Take 2) (Not Slated) (8 16 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/29 - Phil's Song (Unbroken Chain) (Take 3) (Slated) (8 16 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/30 - Phil's Song (Unbroken Chain) (Take 4) (Not Slated) (8 16 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/31 - Phil's Song (Unbroken Chain) (Take 5) (Not Slated) (8 16 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/32 - Phil's Song (Unbroken Chain) (Take 6) (Not Slated) (8 16 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/33 - Phil's Song (Unbroken Chain) (Take 7) (Slated) (8 16 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/34 - Phil's Song (Unbroken Chain) (Take 8) (Slated) (8 16 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/35 - Weather Report Suite (Take 10) (Not Slated) (8 16 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/36 - Weather Report Suite (Take 11) (Not Slated) (8 16 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/37 - Weather Report Suite (Take 16) (Not Slated) (8 16 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/38 - Weather Report Suite (Take 8) (Slated) (8 17 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990/01 - Jack Straw (Live at Nassau Coliseum, Uniondale, New York 3 29 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990/02 - Bertha (Live at Nassau Coliseum, Uniondale, New York 3 29 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990/03 - We Can Run (Nassau Coliseum, Uniondale, New York 3 29 90) (Live).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990/04 - Ramble on Rose (Live at Nassau Coliseum, Uniondale, New York 3 29 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990/05 - When I Paint My Masterpiece (Live at Nassau Coliseum, Uniondale, New York 3 29 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990/06 - Bird Song (Live at Nassau Coliseum, Uniondale, New York 3 29 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990/07 - Promised Land (Live at Nassau Coliseum, Uniondale, New York 3 29 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990/08 - Eyes of the World (Live at Nassau Coliseum, Uniondale, New York 3 29 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990/09 - Estimated Prophet (Live at Nassau Coliseum, Uniondale, New York 3 29 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990/10 - Dark Star (Live at Nassau Coliseum, Uniondale, New York 3 29 90) (Live).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990/11 - Drums (Live at Nassau Coliseum, Uniondale, New York 3 29 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990/12 - Space (Live at Nassau Coliseum, Uniondale, New York 3 29 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990/13 - Dark Star (Live at Nassau Coliseum, Uniondale, New York 3 29 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990/14 - The Wheel (Live at Nassau Coliseum, Uniondale, New York 3 29 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990/15 - Throwing Stones (Live at Nassau Coliseum, Uniondale, New York 3 29 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990/16 - Turn on Your Lovelight (Live at Nassau Coliseum, Uniondale, New York 3 29 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990/17 - Knockin' on Heaven's Door (Live at Nassau Coliseum, Uniondale, New York 3 29 90).opus
+[MISSING] /home/mrthingfish/Music/Hitsville USA/The Motown Singles Collection Vol. 1/14 - Fingertips (Pt. 2 Live At The Regal Theater, 1963).opus
+[MISSING] /home/mrthingfish/Music/Jane's Addiction/Ritual De Lo Habitual/07 - Then She Did.opus
+[MISSING] /home/mrthingfish/Music/Jeff Buckley/Sketches for My Sweetheart The Drunk (Expanded Edition)/16 - Back In N.Y.C.opus
+[MISSING] /home/mrthingfish/Music/John Coltrane/A Love Supreme/02 - A Love Supreme, Pt. II - Resolution.opus
+[MISSING] /home/mrthingfish/Music/Kansas/Leftoverture/08 - Magnum Opus Father Padilla Meets the Perfect Gnat Howling at the Moon Man Overboard.opus
+[MISSING] /home/mrthingfish/Music/Lou Reed/Rock 'n' Roll Animal (Live)/01 - Intro Sweet Jane (Live [1973 Version]).opus
+[MISSING] /home/mrthingfish/Music/Lou Reed/Rock 'n' Roll Animal (Live)/03 - White Light White Heat (Live).opus
+[MISSING] /home/mrthingfish/Music/Megadeth/Peace Sells... But Who's Buying/05 - Good Mourning Black Friday (Remastered).opus
+[MISSING] /home/mrthingfish/Music/Megadeth/Peace Sells... But Who's Buying/12 - Good Mourning Black Friday (Randy Burns Mix).opus
+[MISSING] /home/mrthingfish/Music/Megadeth/So Far, So Good... So What!/09 - Into The Lungs Of Hell (Paul Lani Mix Remastered).opus
+[MISSING] /home/mrthingfish/Music/Megadeth/So Far, So Good... So What!/10 - Set The World Afire (Paul Lani Mix Remastered).opus
+[MISSING] /home/mrthingfish/Music/Megadeth/So Far, So Good... So What!/11 - Mary Jane (Paul Lani Mix Remastered).opus
+[MISSING] /home/mrthingfish/Music/Megadeth/So Far, So Good... So What!/12 - In My Darkest Hour (Paul Lani Mix Remastered).opus
+[MISSING] /home/mrthingfish/Music/Merle Haggard/20th Century Masters/10 - Misery And Gin (From The Clint Eastwood's Bronco Billy Soundtrack).opus
+[MISSING] /home/mrthingfish/Music/Merle Haggard/Down Every Road 1962-1994/90 - Rainbow Stew (Live At Anaheim Stadium 1981).opus
+[MISSING] /home/mrthingfish/Music/Merle Haggard/Rainbow Stew/05 - Medley The Running Kind I'm A Lonesome Fugitive (Live).opus
+[MISSING] /home/mrthingfish/Music/Metallica/And Justice for All (Remastered)/02 - And Justice for All (Remastered).opus
+[MISSING] /home/mrthingfish/Music/Misfits/Collection/16 - Earth A.D.opus
+[MISSING] /home/mrthingfish/Music/Misfits/Collection 2/03 - Cough Cool.opus
+[MISSING] /home/mrthingfish/Music/Misfits/Earth A.D. Die, Die My Darling/01 - Earth A.D.opus
+[MISSING] /home/mrthingfish/Music/Motley Crue/Girls, Girls, Girls/07 - All In The Name Of.opus
+[MISSING] /home/mrthingfish/Music/Motorhead/Ace of Spades/27 - Bite the Bullet The Chase Is Better Than the Catch (BBC Radio 1 David Jensen Session).opus
+[MISSING] /home/mrthingfish/Music/Motorhead/Motorhead/04 - Iron Horse Born to Lose.opus
+[MISSING] /home/mrthingfish/Music/Neil Young/Harvest/05 - Are You Ready for the Country (2009 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Ozzy Osbourne/Diary Of A Madman/07 - S.A.T.O.opus
+[MISSING] /home/mrthingfish/Music/Ozzy Osbourne/No More Tears (30th Anniversary Expanded Edition)/10 - A.V.H.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/A Momentary Lapse of Reason/08 - A New Machine Part 1.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/A Momentary Lapse of Reason/10 - A New Machine Part 2.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/Animals/01 - Pigs On The Wing (Part One).opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/Animals/05 - Pigs On The Wing (Part Two).opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/Obscured by Clouds/01 - Obscured By Clouds.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/Obscured by Clouds/04 - 04 The Gold It's In The.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/Obscured by Clouds/05 - Wots... Uh The Deal.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Dark Side of the Moon/01 - Speak To Me.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Dark Side of the Moon/02 - Breathe (In The Air).opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Dark Side of the Moon/03 - On The Run.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Dark Side of the Moon/05 - The Great Gig In The Sky.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Dark Side of the Moon/07 - Us And Them.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/01 - Side 1, Pt. 1 Things Left Unsaid.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/02 - Side 1, Pt. 2 It's What We Do.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/03 - Side 1, Pt. 3 Ebb And Flow.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/04 - Side 2, Pt. 1 Sum.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/05 - Side 2, Pt. 2 Skins.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/06 - Side 2, Pt. 3 Unsung.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/07 - Side 2, Pt. 4 Anisina.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/08 - Side 3, Pt. 1 The Lost Art Of Conversation.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/09 - Side 3, Pt. 2 On Noodle Street.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/10 - Side 3, Pt. 3 Night Light.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/11 - Side 3, Pt. 4 Allons-y (1).opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/12 - Side 3, Pt. 5 Autumn '68.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/13 - Side 3, Pt. 6 Allons-y (2).opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/14 - Side 3, Pt. 7 Talkin' Hawkin'.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/15 - Side 4, Pt. 1 Calling.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/16 - Side 4, Pt. 2 Eyes To Pearls.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/17 - Side 4, Pt. 3 Surfacing.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/18 - Side 4, Pt. 4 Louder Than Words.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Piper at the Gates of Dawn/05 - Pow R. Toc. H.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Wall/01 - In The Flesh.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Wall/03 - Another Brick In The Wall (Part 1).opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Wall/04 - The Happiest Days Of Our Lives.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Wall/05 - Another Brick In The Wall (Part 2).opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Wall/10 - One Of My Turns.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Wall/12 - Another Brick In The Wall (Part 3).opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Wall/18 - Bring The Boys Back Home.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Wall/21 - In The Flesh.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Wall/23 - Waiting For The Worms.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Wall/26 - Outside The Wall.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/Ummagumma/10 - Several Species Of Small Furry Animals Gathered Together In A Cave And Grooving With A Pict.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/Wish You Were Here/01 - Shine On You Crazy Diamond (Parts I-V).opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/Wish You Were Here/02 - Welcome To The Machine.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/Wish You Were Here/03 - Have A Cigar.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/Wish You Were Here/05 - Shine On You Crazy Diamond (Parts Vi-Ix).opus
+[MISSING] /home/mrthingfish/Music/Pixies/Surfer Rosa/01 - Bone Machine (2007 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Pixies/Surfer Rosa/03 - Something Against You (2007 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Pixies/Surfer Rosa/06 - River Euphrates (2007 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Pixies/Surfer Rosa/07 - Where Is My Mind (2007 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Pixies/Surfer Rosa/08 - Cactus (2007 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Pixies/Surfer Rosa/11 - Vamos (2007 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Pixies/Surfer Rosa/13 - Brick Is Red (2007 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Prince/The Hits 2/14 - Sexy M.F.opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/44 - I Don't Wanna Be Learned I Don't Wanna Be Tamed (Demo) (2016 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/47 - Loudmouth (Live at the Roxy, Hollywood, CA 8 12 76) (Set 1) (2016 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/48 - Beat on the Brat (Live at the Roxy, Hollywood, CA, 8 12 76) (Set 1) (2016 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/49 - Blitzkrieg Bop (Live at the Roxy, Hollywood, CA, 8 12 76) (Set 1) (2016 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/50 - I Remember You (Live at the Roxy, Hollywood, CA 8 12 76) (Set 1) (2016 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/51 - Glad to See You Go (Live at the Roxy, Hollywood, CA, 8 12 76) (Set 1) (2016 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/52 - Chain Saw (Live at the Roxy, Hollywood, CA, 8 12 76) (Set 1) (2016 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/53 - 53rd & 3rd (Live at the Roxy, Hollywood, CA, 8 12 76) (Set 1) (2016 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/54 - I Wanna Be Your Boyfriend (Live at the Roxy, Hollywood, CA 8 12 76) (Set 1) (2016 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/55 - Havana Affair (Live at the Roxy, Hollywood, CA 8 12 76) (Set 1) (2016 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/56 - Listen to My Heart (Live at the Roxy, Hollywood, CA, 8 12 76) (Set 1) (2016 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/57 - California Sun (Live at the Roxy, Hollywood, CA, 8 12 76) (Set 1) (2016 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/58 - Judy Is a Punk (Live at the Roxy, Hollywood, CA 8 12 76) (Set 1) (2016 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/59 - I Don't Wanna Walk Around with You (Live at the Roxy, Hollywood, CA, 8 12 76) (Set 1) (2016.opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/60 - Today Your Love, Tomorrow the World (Live at the Roxy, Hollywood, CA 8 12 76) (Set 1) (2016.opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/61 - Now I Wanna Sniff Some Glue (Live at the Roxy, Hollywood, CA 8 12 76) (Set 1) (2016 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/62 - Let's Dance (Live at the Roxy, Hollywood, CA 8 11 76) (2016 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/63 - Loudmouth (Live at the Roxy, Hollywood, CA 8 12 76) (Set 2).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/64 - Beat on the Brat (Live at the Roxy, Hollywood, CA, 8 12 76) (Set 2).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/65 - Blitzkrieg Bop (Live at the Roxy, Hollywood, CA, 8 12 76) (Set 2).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/66 - I Remember You (Live at the Roxy, Hollywood, CA 8 12 76) (Set 2).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/67 - Glad to See You Go (Live at the Roxy, Hollywood, CA, 8 12 76) (Set 2).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/68 - Chain Saw (Live at the Roxy, Hollywood, CA, 8 12 76) (Set 2).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/69 - 53rd & 3rd (Live at the Roxy, Hollywood, CA, 8 12 76) (Set 2).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/70 - I Wanna Be Your Boyfriend (Live at the Roxy, Hollywood, CA 8 12 76) (Set 2).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/71 - Havana Affair (Live at the Roxy, Hollywood, CA 8 12 76) (Set 2).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/72 - Listen to My Heart (Live at the Roxy, Hollywood, CA, 8 12 76) (Set 2).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/73 - California Sun (Live at the Roxy, Hollywood, CA 8 12 76) (Set 2).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/74 - Judy Is a Punk (Live at the Roxy, Hollywood, CA, 8 12 76) (Set 2).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/75 - I Don't Wanna Walk Around with You (Live at the Roxy, Hollywood, CA, 8 12 76) (Set 2).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/76 - Today Your Love, Tomorrow the World (Live at the Roxy, Hollywood, CA, 8 12 76) (Set 2).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/77 - Now I Wanna Sniff Some Glue (Live at the Roxy, Hollywood, CA 8 12 76) (Set 2).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/78 - Let's Dance (Live at the Roxy, Hollywood, CA 8 12 76) (Set 2).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Rocket to Russia/09 - Do You Wanna Dance (2001 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Robert Palmer/The Very Best Of The Island Years/08 - You're Gonna Get What's Coming (7 Mix).opus
+[MISSING] /home/mrthingfish/Music/Robert Palmer/The Very Best Of The Island Years/18 - Hyperactive (7 Mix).opus
+[MISSING] /home/mrthingfish/Music/Robert Palmer/The Very Best Of The Island Years/20 - Discipline Of Love (7 Mix).opus
+[MISSING] /home/mrthingfish/Music/Robert Palmer/The Very Best Of The Island Years/22 - Sweet Lies (From Sweet Lies Soundtrack).opus
+[MISSING] /home/mrthingfish/Music/Rory Gallagher/Irish Tour ‘74/08 - Who's That Coming (Live).opus
+[MISSING] /home/mrthingfish/Music/Rush/2112/01 - 2112 Overture The Temples Of Syrinx Discovery.opus
+[MISSING] /home/mrthingfish/Music/Rush/A Farewell To Kings/06 - Cygnus X-1 Book I The Voyage.opus
+[MISSING] /home/mrthingfish/Music/Rush/Hemispheres/01 - Cygnus X-1 Book II Hemispheres.opus
+[MISSING] /home/mrthingfish/Music/Rush/Moving Pictures/12 - Cygnus X-1 Book II Hemispheres - Prelude (Live In YYZ 1981).opus
+[MISSING] /home/mrthingfish/Music/Rush/Moving Pictures/25 - Working Man Cygnus X-1 Book II Hemispheres - Armageddon The Battle Of Heart And Mind.opus
+[MISSING] /home/mrthingfish/Music/Sex Pistols/Never Mind The Bollocks, Here's The Sex Pistols/08 - Anarchy in the U.K.opus
+[MISSING] /home/mrthingfish/Music/Suicidal Tendencies/Suicidal Tendencies/09 - I Saw Your Mommy.opus
+[MISSING] /home/mrthingfish/Music/Talking Heads/Talking Heads '77/09 - First Week Last Week... Carefree.opus
+[MISSING] /home/mrthingfish/Music/Talking Heads/Talking Heads 77 (Super Deluxe Edition)/05 - Who is It (2024 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Talking Heads/Talking Heads 77 (Super Deluxe Edition)/09 - First Week Last Week... Carefree (2024 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Talking Heads/Talking Heads 77 (Super Deluxe Edition)/21 - First Week Last Week... Carefree (Acoustic Version) (2024 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Talking Heads/Talking Heads 77 (Super Deluxe Edition)/24 - Love Goes to a Building on Fire (Live at CBGB, New York, NY, 10 10 1977) (2024 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Talking Heads/Talking Heads 77 (Super Deluxe Edition)/25 - Uh-Oh, Love Come to Town (Live at CBGB, New York, NY, 10 10 1977) (2024 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Talking Heads/Talking Heads 77 (Super Deluxe Edition)/26 - Don't Worry About the Government (Live at CBGB, New York, NY, 10 10 1977) (2024 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Talking Heads/Talking Heads 77 (Super Deluxe Edition)/27 - Take Me to the River (Live at CBGB, New York, NY, 10 10 1977) (2024 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Talking Heads/Talking Heads 77 (Super Deluxe Edition)/28 - The Book I Read (Live at CBGB, New York, NY, 10 10 1977) (2024 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Talking Heads/Talking Heads 77 (Super Deluxe Edition)/29 - New Feeling (Live at CBGB, New York, NY, 10 10 1977) (2024 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Talking Heads/Talking Heads 77 (Super Deluxe Edition)/30 - A Clean Break (Let's Work) (Live at CBGB, New York, NY, 10 10 1977) (2024 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Talking Heads/Talking Heads 77 (Super Deluxe Edition)/31 - No Compassion (Live at CBGB, New York, NY, 10 10 1977) (2024 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Talking Heads/Talking Heads 77 (Super Deluxe Edition)/32 - Thank You for Sending Me an Angel (Live at CBGB, New York, NY, 10 10 1977) (2024 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Talking Heads/Talking Heads 77 (Super Deluxe Edition)/33 - Who Is It (Live at CBGB, New York, NY, 10 10 1977) (2024 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Talking Heads/Talking Heads 77 (Super Deluxe Edition)/34 - Pulled Up (Live at CBGB, New York, NY, 10 10 1977) (2024 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Talking Heads/Talking Heads 77 (Super Deluxe Edition)/35 - Psycho Killer (Live at CBGB, New York, NY, 10 10 1977) (2024 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Talking Heads/Talking Heads 77 (Super Deluxe Edition)/36 - Stay Hungry (Live at CBGB, New York, NY, 10 10 1977) (2024 Remaster).opus
+[MISSING] /home/mrthingfish/Music/The Band/The Band/17 - Rockin’ Chair (A Cappella Stripped Down).opus
+[MISSING] /home/mrthingfish/Music/The Band/The Band/19 - Chest Fever (Live At Woodstock, 8 17 69).opus
+[MISSING] /home/mrthingfish/Music/The Band/The Band/20 - Tears Of Rage (Live At Woodstock, 8 17 69).opus
+[MISSING] /home/mrthingfish/Music/The Band/The Band/21 - We Can Talk About It Now (Live At Woodstock, 8 17 69).opus
+[MISSING] /home/mrthingfish/Music/The Band/The Band/22 - Don't Ya Tell Henry (Live At Woodstock, 8 17 69).opus
+[MISSING] /home/mrthingfish/Music/The Band/The Band/23 - Baby Don't You Do It (Live At Woodstock, 8 17 69).opus
+[MISSING] /home/mrthingfish/Music/The Band/The Band/24 - Ain't No More Cane on the Brazos (Live At Woodstock, 8 17 69).opus
+[MISSING] /home/mrthingfish/Music/The Band/The Band/25 - Long Black Veil (Live At Woodstock, 8 17 69).opus
+[MISSING] /home/mrthingfish/Music/The Band/The Band/26 - This Wheel's On Fire (Live At Woodstock, 8 17 69).opus
+[MISSING] /home/mrthingfish/Music/The Band/The Band/27 - I Shall Be Released (Live At Woodstock, 8 17 69).opus
+[MISSING] /home/mrthingfish/Music/The Band/The Band/28 - The Weight (Live At Woodstock, 8 17 69).opus
+[MISSING] /home/mrthingfish/Music/The Band/The Band/29 - Loving You Is Sweeter Than Ever (Live At Woodstock, 8 17 69).opus
+[MISSING] /home/mrthingfish/Music/The Band/The Band/30 - Get Up Jake (Outtake Stereo Remix).opus
+[MISSING] /home/mrthingfish/Music/The Beatles/Abbey Road/38 - The Long One (Comprising of ‘You Never Give Me Your Money’, ’Sun King’ ’Mean Mr.opus
+[MISSING] /home/mrthingfish/Music/The Beatles/Let It Be/41 - Medley I’m Ready (aka Rocker) Save The Last Dance For Me Don’t Let Me Down (1969 Glyn.opus
+[MISSING] /home/mrthingfish/Music/The Cure/Bloodflowers/06 - There Is No If.opus
+[MISSING] /home/mrthingfish/Music/The Cure/Pornography/15 - Airlock The Soundtrack (3 82).opus
+[MISSING] /home/mrthingfish/Music/The Cure/Pornography/16 - Cold (Live in the Hammersmith Odean 5 82).opus
+[MISSING] /home/mrthingfish/Music/The Cure/Pornography/17 - A Strange Day (Live in the Hammersmith Odean 5 82).opus
+[MISSING] /home/mrthingfish/Music/The Cure/Pornography/18 - Pornography (Live in the Hammersmith Odean 5 82).opus
+[MISSING] /home/mrthingfish/Music/The Cure/Pornography/19 - All Mine (Live in the Hammersmith Odean 5 82).opus
+[MISSING] /home/mrthingfish/Music/The Cure/Pornography/20 - A Short Term Effect (Live in Brussels 6 82).opus
+[MISSING] /home/mrthingfish/Music/The Cure/Pornography/21 - Siamese Twins (Live in Brussels 6 82).opus
+[MISSING] /home/mrthingfish/Music/The Cure/Pornography/22 - Temptation Two (aka LGTB) (Rhino Studio Demo 7 82).opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/80 - Hotel California (Live at Santa Monica Civic Auditorium, Santa Monica, CA, 7 29 1980) (2018.opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/81 - Heartache Tonight (Live at Santa Monica Civic Auditorium, Santa Monica, CA, 7 27 1980) (2018.opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/82 - I Can't Tell You Why (Live at Santa Monica Civic Auditorium, Santa Monica, CA, 7 28 1980) (2018.opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/85 - Life's Been Good (Live at Santa Monica Civic Auditorium, Santa Monica, CA, 7 29 1980) (2018.opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/86 - Seven Bridges Road (Live at Santa Monica Civic Auditorium, Santa Monica, CA, 7 28 1980) (2018.opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/93 - Life in the Fast Lane (Live at Santa Monica Civic Auditorium, Santa Monica, CA, 7 27 1980).opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/95 - Hotel California (Live at the Millennium Concert, Staples Center, Los Angeles, CA, 12 31 1999).opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/96 - Victim of Love (Live at the Millennium Concert, Staples Center, Los Angeles, CA, 12 31 1999).opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/97 - Peaceful Easy Feeling (Live at the Millennium Concert, Staples Center, Los Angeles, CA,.opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/98 - Please Come Home for Christmas (Live at the Millennium Concert, Staples Center, Los Angeles,.opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/99 - Ol' 55 (Live at the Millennium Concert, Staples Center, Los Angeles, CA, 12 31 1999) (2018.opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/100 - Take It to the Limit (Live at the Millennium Concert, Staples Center, Los Angeles, CA,.opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/101 - Those Shoes (Live at the Millennium Concert, Staples Center, Los Angeles, CA, 12 31 1999) (2018.opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/102 - Funky New Year (Live at the Millennium Concert, Staples Center, Los Angeles, CA, 12 31 1999).opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/103 - Dirty Laundry (Live at the Millennium Concert, Staples Center, Los Angeles, CA, 12 31 1999).opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/104 - Funk #49 (Live at the Millennium Concert, Staples Center, Los Angeles, CA, 12 31 1999) (2018.opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/105 - All She Wants to Do Is Dance (Live at the Millennium Concert, Staples Center, Los Angeles, CA,.opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/106 - The Best of My Love (Live at the Millennium Concert, Staples Center, Los Angeles, CA,.opus
+[MISSING] /home/mrthingfish/Music/The Pretenders/Pretenders/24 - Precious (Live at the Paradise Theater, Boston, MA, 23 3 1980).opus
+[MISSING] /home/mrthingfish/Music/The Rolling Stones/12 X 5/04 - Time Is On My Side (Mono Version Organ Intro).opus
+[MISSING] /home/mrthingfish/Music/The Rolling Stones/Ballads/05 - Anybody Seen My Baby (Remastered 2009).opus
+[MISSING] /home/mrthingfish/Music/The Rolling Stones/Bridges To Babylon/02 - Anybody Seen My Baby (Remastered 2009).opus
+[MISSING] /home/mrthingfish/Music/The Rolling Stones/Flowers/02 - Have You Seen Your Mother, Baby, Standing In The Shadow (Mono Version).opus
+[MISSING] /home/mrthingfish/Music/The Rolling Stones/Forty Licks/01 - Street Fighting Man (50th Anniversary Edition Remastered 2018).opus
+[MISSING] /home/mrthingfish/Music/The Rolling Stones/Forty Licks/10 - Have You Seen Your Mother, Baby, Standing In The Shadow (Mono).opus
+[MISSING] /home/mrthingfish/Music/The Rolling Stones/Forty Licks/11 - Sympathy For The Devil (50th Anniversary Edition Remastered 2018).opus
+[MISSING] /home/mrthingfish/Music/The Rolling Stones/Forty Licks/34 - Anybody Seen My Baby (Remastered 2023).opus
+[MISSING] /home/mrthingfish/Music/The Rolling Stones/Hot Rocks 1964-1971/02 - Heart Of Stone (Stereo Version Remastered 2002).opus
+[MISSING] /home/mrthingfish/Music/The Rolling Stones/Hot Rocks 1964-1971/18 - Midnight Rambler (Live From Madison Square Garden, New York 1969).opus
+[MISSING] /home/mrthingfish/Music/The Rolling Stones/Sucking In The Seventies/06 - Mannish Boy (Live from El Mocambo Tavern, Toronto, Canada 1977 Remastered 2005).opus
+[MISSING] /home/mrthingfish/Music/The Rolling Stones/Sucking In The Seventies/07 - When The Whip Comes Down (Live from the Masonic Hall, Detroit, USA 1978 Remastered 2005).opus
+[MISSING] /home/mrthingfish/Music/The Rolling Stones/The Rolling Stones, Now!/04 - Heart Of Stone (Stereo Version Remastered 2002).opus
+[MISSING] /home/mrthingfish/Music/The Rolling Stones/Their Satanic Majesties Request/06 - She's A Rainbow (Full Version With Intro).opus
+[MISSING] /home/mrthingfish/Music/The Rolling Stones/Through The Past, Darkly (Big Hits Vol. 2)/03 - She's A Rainbow (Full Version With Intro).opus
+[MISSING] /home/mrthingfish/Music/The Rolling Stones/Through The Past, Darkly (Big Hits Vol. 2)/10 - Have You Seen Your Mother, Baby, Standing In The Shadow (Mono Version).opus
+[MISSING] /home/mrthingfish/Music/The Soft Machine/The Soft Machine/13 - Box 25 4 Lid.opus
+[MISSING] /home/mrthingfish/Music/The Soft Machine/Volume Two/17 - 10 30 Returns To The Bedroom.opus
+[MISSING] /home/mrthingfish/Music/The Verve/Urban Hymns/13 - Come On Deep Freeze (Hidden Track).opus
+[MISSING] /home/mrthingfish/Music/Tom Petty/Pack Up The Plantation Live!/01 - So You Want To Be A Rock & Roll Star (Live At The Wiltern 1985).opus
+[MISSING] /home/mrthingfish/Music/Tom Petty/Pack Up The Plantation Live!/02 - Needles And Pins (Live At The The Forum 1981).opus
+[MISSING] /home/mrthingfish/Music/Tom Petty/Pack Up The Plantation Live!/03 - The Waiting (Live At The Wiltern 1985).opus
+[MISSING] /home/mrthingfish/Music/Tom Petty/Pack Up The Plantation Live!/04 - Breakdown (Live At The Wiltern 1985).opus
+[MISSING] /home/mrthingfish/Music/Tom Petty/Pack Up The Plantation Live!/05 - American Girl (Live At The Wiltern 1985).opus
+[MISSING] /home/mrthingfish/Music/Tom Petty/Pack Up The Plantation Live!/06 - It Ain't Nothin' To Me (Live At The Wiltern 1985).opus
+[MISSING] /home/mrthingfish/Music/Tom Petty/Pack Up The Plantation Live!/07 - Insider (Live At The Forum 1981).opus
+[MISSING] /home/mrthingfish/Music/Tom Petty/Pack Up The Plantation Live!/08 - Rockin' Around (With You) (Live At The Irvine Meadows Amphitheater 1983).opus
+[MISSING] /home/mrthingfish/Music/Tom Petty/Pack Up The Plantation Live!/09 - Refugee (Live At The Wiltern 1985).opus
+[MISSING] /home/mrthingfish/Music/Tom Petty/Pack Up The Plantation Live!/10 - I Need To Know (Live At The Wiltern 1985).opus
+[MISSING] /home/mrthingfish/Music/Tom Petty/Pack Up The Plantation Live!/11 - Southern Accents (Live At The Wiltern 1985).opus
+[MISSING] /home/mrthingfish/Music/Tom Petty/Pack Up The Plantation Live!/12 - Rebels (Live At The Wiltern 1985).opus
+[MISSING] /home/mrthingfish/Music/Tom Petty/Pack Up The Plantation Live!/13 - Don't Bring Me Down (Live At The Paradise Theater 1978).opus
+[MISSING] /home/mrthingfish/Music/Tom Petty/Pack Up The Plantation Live!/14 - You Got Lucky (Live At The Wiltern 1985).opus
+[MISSING] /home/mrthingfish/Music/Tom Petty/Pack Up The Plantation Live!/15 - Shout (Live At The Richfield Coliseum 1983).opus
+[MISSING] /home/mrthingfish/Music/Tom Petty/Pack Up The Plantation Live!/16 - The Stories We Could Tell (Live At The Hammersmith Odeon, London 1985).opus
+[MISSING] /home/mrthingfish/Music/Tom Petty/The Live Anthology/40 - My Life Your World (Live).opus
+[MISSING] /home/mrthingfish/Music/Tom Waits/Blue Valentine/01 - Somewhere (From West Side Story ).opus
+[MISSING] /home/mrthingfish/Music/Tom Waits/Foreign Affairs/04 - Medley Jack & Neal California, Here I Come.opus
+[MISSING] /home/mrthingfish/Music/Tom Waits/Orphans Brawlers, Bawlers & Bastards/03 - 2 19.opus
+[MISSING] /home/mrthingfish/Music/Tom Waits/Small Change/03 - Jitterbug Boy (Sharing A Curbstone With Chuck E. Weiss, Robert Marchese, Paul Body and The Mug.opus
+[MISSING] /home/mrthingfish/Music/Tom Waits/The Black Rider/07 - Flash Pan Hunter Intro.opus
+[MISSING] /home/mrthingfish/Music/Tom Waits/The Black Rider/11 - Gospel Train Orchestra.opus
+[MISSING] /home/mrthingfish/Music/Tom Waits/Tom Waits Live in Boston at Paradise Theater, 1977/03 - Invitation To The Blues Eggs and Sausage (Live).opus
+[MISSING] /home/mrthingfish/Music/TOOL/Ænima/03 - H.opus
+[MISSING] /home/mrthingfish/Music/Uncle Tupelo/March 16-20, 1992/20 - Moonshiner (Live 1 24 1993).opus
+[MISSING] /home/mrthingfish/Music/Van Halen/Fair Warning/07 - So This Is Love (2015 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Van Halen/For Unlawful Carnal Knowledge/15 - Poundcake (Live at the West End Marketplace, Dallas, TX, 12 4 1991).opus
+[MISSING] /home/mrthingfish/Music/Van Halen/For Unlawful Carnal Knowledge/16 - Judgement Day (Live at the West End Marketplace, Dallas, TX, 12 4 1991).opus
+[MISSING] /home/mrthingfish/Music/Van Halen/For Unlawful Carnal Knowledge/17 - There's Only One Way to Rock (Live at the West End Marketplace, Dallas, TX, 12 4 1991).opus
+[MISSING] /home/mrthingfish/Music/Van Halen/For Unlawful Carnal Knowledge/18 - Runaround (Live at the West End Marketplace, Dallas, TX, 12 4 1991).opus
+[MISSING] /home/mrthingfish/Music/Van Halen/For Unlawful Carnal Knowledge/19 - Why Can't This Be Love (Live at the West End Marketplace, Dallas, TX, 12 4 1991).opus
+[MISSING] /home/mrthingfish/Music/Van Halen/For Unlawful Carnal Knowledge/20 - Panama (Live at the West End Marketplace, Dallas, TX, 12 4 1991).opus
+[MISSING] /home/mrthingfish/Music/Van Halen/For Unlawful Carnal Knowledge/21 - A Apolitical Blues (Live at the West End Marketplace, Dallas, TX, 12 4 1991).opus
+[MISSING] /home/mrthingfish/Music/Van Halen/For Unlawful Carnal Knowledge/22 - Finish What Ya Started (Live at the West End Marketplace, Dallas, TX, 12 4 1991).opus
+[MISSING] /home/mrthingfish/Music/Van Halen/For Unlawful Carnal Knowledge/23 - I Can't Drive 55 (Live at the West End Marketplace, Dallas, TX, 12 4 1991).opus
+[MISSING] /home/mrthingfish/Music/Van Halen/For Unlawful Carnal Knowledge/24 - Best of Both Worlds (Live at the West End Marketplace, Dallas, TX, 12 4 1991).opus
+[MISSING] /home/mrthingfish/Music/Van Halen/For Unlawful Carnal Knowledge/25 - Top of the World (Live at the West End Marketplace, Dallas, TX, 12 4 1991).opus
+[MISSING] /home/mrthingfish/Music/Van Halen/Women and Children First/08 - Could This Be Magic (2015 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Violent Femmes/Violent Femmes/09 - Gone Daddy Gone I Just Want To Make Love To You.opus
+[MISSING] /home/mrthingfish/Music/Violent Femmes/Violent Femmes/22 - Special (Live At Beneath-It-All Cafè 1981).opus
+[MISSING] /home/mrthingfish/Music/Violent Femmes/Violent Femmes/23 - Country Death Song (Live At Beneath-It-All Cafè 1981).opus
+[MISSING] /home/mrthingfish/Music/Violent Femmes/Violent Femmes/24 - To The Kill (Live At Beneath-It-All Cafè 1981).opus
+[MISSING] /home/mrthingfish/Music/Violent Femmes/Violent Femmes/25 - Never Tell (Live At Beneath-It-All Cafè 1981).opus
+[MISSING] /home/mrthingfish/Music/Violent Femmes/Violent Femmes/26 - Break Song (Live At The Jazz Gallery 1981).opus
+[MISSING] /home/mrthingfish/Music/Violent Femmes/Violent Femmes/27 - Her Television (Live At The Jazz Gallery 1981).opus
+[MISSING] /home/mrthingfish/Music/Violent Femmes/Violent Femmes/28 - How Do You Say Goodbye (Live At The Jazz Gallery 1981).opus
+[MISSING] /home/mrthingfish/Music/Violent Femmes/Violent Femmes/29 - Theme And Variations (Live At The Jazz Gallery 1981).opus
+[MISSING] /home/mrthingfish/Music/Violent Femmes/Violent Femmes/30 - Prove My Love (Live At Folk City 1983).opus
+[MISSING] /home/mrthingfish/Music/Violent Femmes/Violent Femmes/31 - Gone Daddy Gone I Just Want To Make Love To You (Live At Folk City 1983).opus
+[MISSING] /home/mrthingfish/Music/Violent Femmes/Violent Femmes/32 - Promise (Live At Folk City 1983).opus
+[MISSING] /home/mrthingfish/Music/Violent Femmes/Violent Femmes/33 - In Style (Live At Folk City 1983).opus
+[MISSING] /home/mrthingfish/Music/Violent Femmes/Violent Femmes/34 - Add It Up (Live At Folk City 1983).opus
+[MISSING] /home/mrthingfish/Music/Wilco/Yankee Hotel Foxtrot/05 - Jesus, Etc.opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Naked Willie/01 - Bring Me Sunshine ( Naked Version).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Naked Willie/02 - Following Me Around ( Naked Version).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Naked Willie/03 - The Ghost ( Naked Version).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Naked Willie/04 - Happiness Lives Next Door ( Naked Version).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Naked Willie/05 - I Just Dropped By ( Naked Version).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Naked Willie/06 - Jimmy's Road ( Naked Version).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Naked Willie/07 - I Let My Mind Wander ( Naked Version).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Naked Willie/08 - If You Could See What's Going Through My Mind ( Naked Version).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Naked Willie/09 - Johnny One Time ( Naked Version).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Naked Willie/10 - The Local Memory ( Naked Version).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Naked Willie/11 - The Party's Over ( Naked Version).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Naked Willie/12 - Where Do You Stand ( Naked Version).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Naked Willie/13 - When We Live Again ( Naked Version).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Naked Willie/14 - What Can You Do To Me Now ( Naked Version).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Naked Willie/15 - I'm A Memory ( Naked Version).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Naked Willie/16 - Sunday Mornin' Comin' Down ( Naked Version).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Naked Willie/17 - Laying My Burdens Down ( Naked Version).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Phases And Stages/01 - Phases and Stages (Theme) Washing the Dishes.opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Phases And Stages/02 - Phases and Stages (Theme) Walkin'.opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Phases And Stages/04 - Sister's Coming Home Down at the Corner Beer Joint.opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Phases And Stages/07 - Phases and Stages (Theme) No Love Around.opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Phases And Stages/11 - Phases and Stages Pick Up the Tempo Phases and Stages (Theme).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Red Headed Stranger/04 - Medley Blue Rock Montana Red Headed Stranger.opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/The Sound In Your Mind/09 - Medley Funny How Time Slips Away Crazy Night Life.opus
+[MISSING] /home/mrthingfish/Music/Wings/All The Best/13 - Uncle Albert Admiral Halsey.opus
+[MISSING] /home/mrthingfish/Music/Wings/Back To The Egg/10 - After The Ball Million Miles (Remastered 1993).opus
+[MISSING] /home/mrthingfish/Music/Wings/Back To The Egg/11 - Winter Rose Love Awake (Remastered 1993).opus
+[MISSING] /home/mrthingfish/Music/Wings/Wingspan/15 - Uncle Albert Admiral Halsey.opus
+[MISSING] /home/mrthingfish/Music/Wings/Wingspan/30 - Venus And Mars Rockshow (Single Edit).opus
+[MISSING] /home/mrthingfish/Music/Wings/Wingspan/39 - Bip Bop Hey Diddle.opus
+[MISSING] /home/mrthingfish/Music/ZZ Top/Fandango!/03 - Backdoor Medley Backdoor Love Affair Mellow Down Easy Backdoor Love Affair No. 2 Long.opus
+[MISSING] /home/mrthingfish/Music/ZZ Top/Tres Hombres/10 - Have You Heard (2005 Remaster).opus
+
+Checked: 8744 track path(s)
+Found:   8276
+Missing: 468
+</file>
+
+<file path="tools/rebuild-metadata.db.sh">
+#!/bin/bash
+# DESC: Robust rebuild using SQL stream for maximum compatibility
+set -euo pipefail
+
+# 1. Load Configuration
+# Since this script likely lives in ~/.bin/ytplm/bin/ or lib/
+# we source the config from the known location on your Zenbook
+source "$HOME/.bin/ytplm/lib/config.sh"
+
+# 2. Validate Input
+[[ -f "$RAW_DB_PATH" ]] || { 
+    echo -e "${RED}Error: Raw database not found at $RAW_DB_PATH${RESET}" >&2 
+    exit "$EXIT_FILE_NOT_FOUND" 
+}
+
+{
+    # 3. Output Schema Header
+    cat <<EOF
+PRAGMA journal_mode=WAL;
+PRAGMA synchronous=NORMAL;
+BEGIN;
+DROP TABLE IF EXISTS tracks;
+CREATE TABLE tracks (
+    id TEXT PRIMARY KEY,
+    playlist_id TEXT NOT NULL,
+    track_number INTEGER NOT NULL,
+    title TEXT NOT NULL,
+    artist TEXT NOT NULL,
+    album TEXT NOT NULL,
+    thumbnail_url TEXT,
+    downloaded INTEGER DEFAULT 0,
+    tagged INTEGER DEFAULT 0,
+    genre TEXT
+);
+EOF
+
+    # 4. Stream Data via AWK
+    # Uses SANITY_AWK variable now defined in config.sh
+    sqlite3 -readonly -separator $'\x1f' "$RAW_DB_PATH" \
+        "SELECT track_id, COALESCE(playlist_id, ''), COALESCE(track_number, 0), 
+                COALESCE(title, ''), COALESCE(artist, ''), COALESCE(album, ''), 
+                COALESCE(thumbnail, '') 
+         FROM raw_tracks WHERE track_id != '';" | \
+        awk -F $'\x1f' -v OFS=$'\x1f' -f "$SANITY_AWK"
+
+    # 5. Output Footer
+    cat <<EOF
+CREATE INDEX idx_playlist_id ON tracks(playlist_id);
+CREATE INDEX idx_track_number ON tracks(track_number);
+COMMIT;
+EOF
+
+} | sqlite3 "$DB_FULL_PATH"
+
+# 6. Apply manual rules
+echo "DEBUG: APPLY_NORM_SCRIPT is set to: '$APPLY_NORM_SCRIPT'"
+if [[ -x "$APPLY_NORM_SCRIPT" ]]; then
+	echo "APPLYING RULES"
+    "$APPLY_NORM_SCRIPT"
+fi
+
+echo -e "${GREEN}Rebuild complete: $DB_FULL_PATH${RESET}"
+</file>
+
+<file path="tools/rebuild.sh">
+#!/bin/bash
+# DESC: Rebuild metadata.db from raw-metadata.db using awk stream processing
+
+set -euo pipefail
+
+METADATA_DB="${1:-metadata.db}"
+RAW_DB="${2:-raw-metadata.db}"
+
+[[ -f "$RAW_DB" ]] || { echo "Missing raw database: $RAW_DB" >&2; exit 1; }
+
+{
+    cat <<'SQL'
+PRAGMA journal_mode=WAL;
+PRAGMA synchronous=NORMAL;
+BEGIN;
+DROP TABLE IF EXISTS tracks;
+CREATE TABLE tracks (
+    id TEXT PRIMARY KEY, playlist_id TEXT NOT NULL, track_number INTEGER NOT NULL,
+    title TEXT NOT NULL, artist TEXT NOT NULL, album TEXT NOT NULL,
+    thumbnail_url TEXT, downloaded INTEGER DEFAULT 0, tagged INTEGER DEFAULT 0, genre TEXT
+);
+CREATE INDEX idx_playlist_id ON tracks(playlist_id);
+CREATE INDEX idx_track_number ON tracks(track_number);
+CREATE INDEX idx_downloaded ON tracks(downloaded);
+SQL
+
+    sqlite3 -separator $'\x1f' "$RAW_DB" "
+        SELECT track_id, COALESCE(playlist_id, ''), COALESCE(track_number, 0),
+               COALESCE(title, ''), COALESCE(artist, ''), COALESCE(album, ''), COALESCE(thumbnail, '')
+        FROM raw_tracks WHERE TRIM(COALESCE(track_id, '')) != '';
+    " | awk -F '\x1f' -f ~/.bin/ytplm/lib/ytplm_sanitize.awk
+    
+    echo "COMMIT;"
+
+} | sqlite3 "$METADATA_DB"
+
+echo "Rebuilt: $METADATA_DB"
+</file>
+
+<file path="tools/reconcile-opus-names.sh">
+#!/usr/bin/env bash
+# DESC: Rename legacy opus files to current sanitized filenames
+# TAGS: bash, opus, rename, sanitize, ytplm
+
+set -euo pipefail
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+PROJECT_ROOT="$(cd -- "$SCRIPT_DIR/.." && pwd)"
+
+source "$PROJECT_ROOT/lib/config.sh"
+source "$PROJECT_ROOT/lib/common.sh"
+
+usage() {
+    cat <<'EOF'
+Usage: reconcile-opus-names.sh [OPTIONS] [DIR]
+
+Rename .opus files using ytplm's current sanitize_filename() helper.
+
+Arguments:
+  DIR             Root directory to scan (default: $HOME/Music)
+
+Options:
+  -n, --dry-run   Show proposed renames only (default)
+  -y, --apply     Perform the renames
+  -h, --help      Show this help
+
+Notes:
+- Only renames filenames, not directories.
+- Skips files whose sanitized name is unchanged.
+- Skips when destination already exists.
+EOF
+}
+
+main() {
+    local mode="dry-run"
+    local root="${HOME}/Music"
+
+    while [[ $# -gt 0 ]]; do
+        case "$1" in
+            -n|--dry-run)
+                mode="dry-run"
+                shift
+                ;;
+            -y|--apply)
+                mode="apply"
+                shift
+                ;;
+            -h|--help)
+                usage
+                exit 0
+                ;;
+            -*)
+                echo "Unknown option: $1" >&2
+                usage >&2
+                exit 1
+                ;;
+            *)
+                root="$1"
+                shift
+                ;;
+        esac
+    done
+
+    [[ -d "$root" ]] || {
+        echo "Directory not found: $root" >&2
+        exit 1
+    }
+
+    local changed=0
+    local skipped_same=0
+    local skipped_exists=0
+    local failed=0
+    local scanned=0
+
+    while IFS= read -r -d '' file; do
+        local dir base stem new_stem new_base target
+
+        ((scanned+=1))
+
+        dir="${file%/*}"
+        base="${file##*/}"
+        stem="${base%.opus}"
+        new_stem="$(sanitize_filename "$stem")"
+        new_base="${new_stem}.opus"
+        target="$dir/$new_base"
+
+        if [[ "$base" == "$new_base" ]]; then
+            ((skipped_same+=1))
+            continue
+        fi
+
+        if [[ -e "$target" ]]; then
+            printf '[SKIP exists] %s -> %s\n' "$base" "$new_base"
+            ((skipped_exists+=1))
+            continue
+        fi
+
+        if [[ "$mode" == "dry-run" ]]; then
+            printf '[RENAME] %s -> %s\n' "$base" "$new_base"
+            ((changed+=1))
+            continue
+        fi
+
+        if mv -n -- "$file" "$target"; then
+            printf '[OK] %s -> %s\n' "$base" "$new_base"
+            ((changed+=1))
+        else
+            printf '[FAIL] %s\n' "$base" >&2
+            ((failed+=1))
+        fi
+    done < <(find "$root" -type f -iname '*.opus' -print0)
+
+    echo
+    echo "Mode:           $mode"
+    echo "Scanned:        $scanned"
+    echo "Renamed/shown:  $changed"
+    echo "Skipped same:   $skipped_same"
+    echo "Skipped exists: $skipped_exists"
+    echo "Failed:         $failed"
+}
+
+main "$@"
+</file>
+
+<file path=".gitignore">
+/data/BACKUP-metadata.db
+/data/metadata.db
+/data/metadata.db-shm
+/data/metadata.db-wal
+/data/raw-metadata.db
+/data/raw-metadata.db-shm
+/data/raw-metadata.db-wal
+/data/tracksOnDisk.db
+/tracksOnDisk.db
+/tracksOnDisk.db-shm
+/tracksOnDisk.db-wal
+</file>
+
+<file path="check-album-opus-tags-vs-db.sh">
+#!/bin/bash
+# DESC: Check opus tag ids and playlist_ids under an artist or album dir against the ytplm database
+# TAGS: bash, sqlite, ffprobe, jq, opus, tags, ytplm, audit
+: << 'DOC'
+Scan either:
+  - one album directory, or
+  - an artist directory containing album subdirs
+
+For each directory that directly contains .opus files, extract track_id and
+playlist_id from tags and compare them against the ytplm SQLite database.
+
+Output format:
+  id|playlist_id|db data
+
+Color:
+  green = match
+  red   = problem
+
+Rules:
+  - If an id appears 2 or more times in the same scanned album directory,
+    every file with that id is red.
+  - In duplicate-id cases, show the actual filename on disk.
+  - Duplicate-id detection is per album directory, not global across all dirs.
+DOC
+
+set -euo pipefail
+
+usage() {
+    cat <<EOF
+Usage:
+  $(basename "$0") /path/to/artist-or-album [path/to/metadata.db]
+EOF
+}
+
+die() {
+    printf 'Error: %s\n' "$*" >&2
+    exit 1
+}
+
+need_cmd() {
+    command -v "$1" >/dev/null 2>&1 || die "Missing required command: $1"
+}
+
+get_tag_field() {
+    local file="$1"
+    local field="$2"
+
+    ffprobe -v quiet -print_format json -show_streams "$file" |
+        jq -r --arg field "$field" '
+            first(.streams[]? | select(.codec_type=="audio") | .tags[$field]) // ""
+        '
+}
+
+sql_escape() {
+    printf "%s" "$1" | sed "s/'/''/g"
+}
+
+print_album_report() {
+    local album_dir="$1"
+    local db="$2"
+
+    local total=0
+    local ok=0
+    local missing_id=0
+    local not_in_db=0
+    local duplicate_id_on_disk=0
+    local playlist_mismatch=0
+    local db_duplicate_id=0
+
+    local red green reset
+    if [[ -t 1 ]]; then
+        red=$'\033[31m'
+        green=$'\033[32m'
+        reset=$'\033[0m'
+    else
+        red=""
+        green=""
+        reset=""
+    fi
+
+    local -a files=()
+    local file
+    while IFS= read -r -d '' file; do
+        files+=("$file")
+    done < <(find "$album_dir" -maxdepth 1 -type f -name '*.opus' -print0 | sort -z)
+
+    ((${#files[@]} > 0)) || return 0
+
+    declare -A id_counts
+    declare -A file_track_id_map
+    declare -A file_playlist_id_map
+
+    local track_id
+    local playlist_id
+
+    for file in "${files[@]}"; do
+        track_id="$(get_tag_field "$file" track_id)"
+        [[ -n "$track_id" ]] || track_id="$(get_tag_field "$file" id)"
+        playlist_id="$(get_tag_field "$file" playlist_id)"
+
+        file_track_id_map["$file"]="$track_id"
+        file_playlist_id_map["$file"]="$playlist_id"
+
+        if [[ -n "$track_id" ]]; then
+            id_counts["$track_id"]=$(( ${id_counts["$track_id"]:-0} + 1 ))
+        fi
+    done
+
+    local db_rows
+    local db_playlist_id
+    local db_artist
+    local db_album
+    local db_title
+    local db_track_number
+    local db_data
+    local id_count
+
+    echo "Directory: $album_dir"
+
+    for file in "${files[@]}"; do
+        total=$((total + 1))
+
+        track_id="${file_track_id_map["$file"]}"
+        playlist_id="${file_playlist_id_map["$file"]}"
+
+        if [[ -z "$track_id" ]]; then
+            missing_id=$((missing_id + 1))
+            printf '%s%s|%s|%s%s\n' \
+                "$red" "<missing>" "${playlist_id:-<empty>}" "MISSING_ID" "$reset"
+            continue
+        fi
+
+        db_rows="$(sqlite3 "$db" "
+            SELECT COUNT(*)
+            FROM tracks
+            WHERE id = '$(sql_escape "$track_id")';
+        ")"
+
+        case "$db_rows" in
+            0)
+                not_in_db=$((not_in_db + 1))
+                printf '%s%s|%s|%s%s\n' \
+                    "$red" "$track_id" "${playlist_id:-<empty>}" "NOT_IN_DB" "$reset"
+                continue
+                ;;
+            1)
+                IFS='|' read -r db_playlist_id db_artist db_album db_title db_track_number < <(
+                    sqlite3 -separator '|' "$db" "
+                        SELECT
+                            COALESCE(playlist_id, ''),
+                            COALESCE(artist, ''),
+                            COALESCE(album, ''),
+                            COALESCE(title, ''),
+                            COALESCE(track_number, '')
+                        FROM tracks
+                        WHERE id = '$(sql_escape "$track_id")'
+                        LIMIT 1;
+                    "
+                )
+
+                db_data="${db_artist}/${db_album}/${db_track_number}/${db_title}"
+                id_count="${id_counts["$track_id"]:-0}"
+
+                if (( id_count > 1 )); then
+                    duplicate_id_on_disk=$((duplicate_id_on_disk + 1))
+                    printf '%s%s|%s|DUPLICATE_ID_ON_DISK(%s) | %s%s\n' \
+                        "$red" "$track_id" "${playlist_id:-<empty>}" \
+                        "$id_count" "$(basename "$file")" "$reset"
+                elif [[ "$playlist_id" != "$db_playlist_id" ]]; then
+                    playlist_mismatch=$((playlist_mismatch + 1))
+                    printf '%s%s|%s|DB=%s ; FILE_PLAYLIST_MISMATCH%s\n' \
+                        "$red" "$track_id" "${playlist_id:-<empty>}" "$db_data" "$reset"
+                else
+                    ok=$((ok + 1))
+                    printf '%s%s|%s|%s%s\n' \
+                        "$green" "$track_id" "${playlist_id:-<empty>}" "$db_data" "$reset"
+                fi
+                ;;
+            *)
+                db_duplicate_id=$((db_duplicate_id + 1))
+                printf '%s%s|%s|DB_DUPLICATE_ID(%s)%s\n' \
+                    "$red" "$track_id" "${playlist_id:-<empty>}" "$db_rows" "$reset"
+                ;;
+        esac
+    done
+
+    echo
+    echo "Checked files:          $total"
+    echo "OK:                     $ok"
+    echo "Missing track_id:       $missing_id"
+    echo "Not in DB:              $not_in_db"
+    echo "Duplicate id on disk:   $duplicate_id_on_disk"
+    echo "Playlist mismatch:      $playlist_mismatch"
+    echo "DB duplicate ids:       $db_duplicate_id"
+    echo
+}
+
+main() {
+    local root_dir="${1:-}"
+    local db="${2:-$HOME/.bin/ytplm/data/metadata.db}"
+
+    [[ -n "$root_dir" ]] || { usage; exit 1; }
+    [[ -d "$root_dir" ]] || die "Directory not found: $root_dir"
+    [[ -f "$db" ]] || die "Database not found: $db"
+
+    need_cmd ffprobe
+    need_cmd jq
+    need_cmd sqlite3
+
+    local found_any=0
+    local dir
+
+    while IFS= read -r -d '' dir; do
+        found_any=1
+        print_album_report "$dir" "$db"
+    done < <(
+        find "$root_dir" -type d -print0 |
+        while IFS= read -r -d '' dir; do
+            if find "$dir" -maxdepth 1 -type f -name '*.opus' | grep -q .; then
+                printf '%s\0' "$dir"
+            fi
+        done
+    )
+
+    (( found_any > 0 )) || die "No album directories containing .opus files found under: $root_dir"
+}
+
+main "$@"
+</file>
+
+<file path="check-opus-tags-vs-db.sh">
+#!/bin/bash
+# DESC: Global scan of ~/Music → fix albums with issues
+# TAGS: bash, sqlite, ffprobe, jq, ytplm, audit, interactive
+
+set -euo pipefail
+
+source "$HOME/.bin/ytplm/lib/common.sh"
+
+MUSIC_ROOT="$HOME/Music"
+DB="$HOME/.bin/ytplm/data/metadata.db"
+
+########################################
+# utils
+########################################
+
+need_cmd() { command -v "$1" >/dev/null || { echo "Missing $1"; exit 1; }; }
+
+get_tag() {
+    ffprobe -v quiet -print_format json -show_streams "$1" |
+    jq -r --arg k "$2" '
+        first(.streams[]? | select(.codec_type=="audio") | .tags[$k]) // ""
+    '
+}
+
+sql_escape() { sed "s/'/''/g" <<<"$1"; }
+
+pause_refresh() {
+    read -r -p "Press Enter to refresh... " _
+    clear
+}
+
+########################################
+# detect album problems (FAST PASS)
+########################################
+
+album_has_problems() {
+    local dir="$1"
+    local f id count
+    declare -A seen=()
+
+    while IFS= read -r -d '' f; do
+        id="$(get_tag "$f" track_id)"
+        [[ -z "$id" ]] && return 0
+        seen["$id"]=$(( ${seen["$id"]:-0} + 1 ))
+    done < <(find "$dir" -maxdepth 1 -type f -name '*.opus' -print0)
+
+    for id in "${!seen[@]}"; do
+        (( seen[$id] > 1 )) && return 0
+    done
+
+    return 1
+}
+
+########################################
+# build problem index
+########################################
+
+build_problem_index() {
+    PROBLEM_ARTISTS=()
+    PROBLEM_ALBUMS=()
+
+    local artist album path
+
+    while IFS= read -r -d '' artist; do
+        while IFS= read -r -d '' album; do
+            if album_has_problems "$album"; then
+                PROBLEM_ARTISTS+=("$(basename "$artist")")
+                PROBLEM_ALBUMS+=("$album")
+            fi
+        done < <(find "$artist" -mindepth 1 -maxdepth 1 -type d -print0)
+    done < <(find "$MUSIC_ROOT" -mindepth 1 -maxdepth 1 -type d -print0)
+}
+
+########################################
+# menus
+########################################
+
+artist_menu() {
+    local i choice unique=()
+    mapfile -t unique < <(printf "%s\n" "${PROBLEM_ARTISTS[@]}" | sort -u)
+
+    echo "Artists with problems:"
+    for i in "${!unique[@]}"; do
+        printf "%d) %s\n" $((i+1)) "${unique[$i]}"
+    done
+    echo "q) quit"
+
+    read -r -p "> " choice
+    [[ "$choice" == q ]] && exit 0
+
+    SELECTED_ARTIST="${unique[$((choice-1))]}"
+}
+
+album_menu() {
+    local i idx=0 choice
+
+    echo
+    echo "Albums for: $SELECTED_ARTIST"
+
+    for i in "${!PROBLEM_ALBUMS[@]}"; do
+        if [[ "${PROBLEM_ARTISTS[$i]}" == "$SELECTED_ARTIST" ]]; then
+            idx=$((idx+1))
+            printf "%d) %s\n" "$idx" "$(basename "${PROBLEM_ALBUMS[$i]}")"
+            MAP[$idx]="$i"
+        fi
+    done
+
+    echo "b) back"
+    read -r -p "> " choice
+
+    [[ "$choice" == b ]] && return 1
+
+    SELECTED_ALBUM="${PROBLEM_ALBUMS[${MAP[$choice]}]}"
+}
+
+########################################
+# full audit (your previous logic simplified)
+########################################
+
+audit_album() {
+    local dir="$1"
+    local f id pid dbp artist album title tn
+    local parent expected actual
+
+    parent="$(dirname "$(dirname "$(realpath "$dir")")")"
+
+    declare -A seen=()
+
+    while IFS= read -r -d '' f; do
+        id="$(get_tag "$f" track_id)"
+        pid="$(get_tag "$f" playlist_id)"
+
+        seen["$id"]=$(( ${seen["$id"]:-0} + 1 ))
+
+        if [[ -z "$id" ]]; then
+            echo "MISSING_ID"
+            continue
+        fi
+
+        count=$(sqlite3 "$DB" "select count(*) from tracks where id='$(sql_escape <<<"$id")'")
+        (( count == 0 )) && echo "NOT_IN_DB $id" && continue
+        (( count > 1 )) && echo "DB_DUP $id" && continue
+
+        IFS='|' read -r dbp artist album title tn < <(
+            sqlite3 -separator '|' "$DB" "
+            select playlist_id,artist,album,title,track_number
+            from tracks where id='$(sql_escape <<<"$id")'"
+        )
+
+        (( seen[$id] > 1 )) && echo "DUP $id $(basename "$f")" && continue
+        [[ "$pid" != "$dbp" ]] && echo "PLAYLIST_MISMATCH $id" && continue
+
+        expected="$parent/$(sanitize_filename "$artist")/$(sanitize_filename "$album")/$(printf '%02d - %s.opus' "$tn" "$(sanitize_filename "$title")")"
+        actual="$(realpath "$f")"
+
+        if [[ "$actual" != "$expected" ]]; then
+            echo "PATH_MISMATCH $actual"
+            echo "RENAME $expected"
+        else
+            echo "OK $id"
+        fi
+
+    done < <(find "$dir" -maxdepth 1 -type f -name '*.opus' -print0)
+}
+
+########################################
+# fix loop
+########################################
+
+fix_loop() {
+    while true; do
+        clear
+        audit_album "$SELECTED_ALBUM" | tee /tmp/audit.out
+
+        if ! grep -q -v "^OK" /tmp/audit.out; then
+            echo
+            echo "No problems."
+            read -r -p "Press Enter..." _
+            return
+        fi
+
+        echo
+        echo "1) Fix renames"
+        echo "2) Fix duplicates"
+        echo "b) back"
+        read -r -p "> " c
+
+        case "$c" in
+            1)
+                grep "^RENAME " /tmp/audit.out | while read -r _ target; do
+                    echo "Rename → $target"
+                done
+                pause_refresh
+                ;;
+            2)
+                echo "Duplicate handling not fully wired yet"
+                pause_refresh
+                ;;
+            b) return ;;
+        esac
+    done
+}
+
+########################################
+# main loop
+########################################
+
+main() {
+    need_cmd ffprobe
+    need_cmd jq
+    need_cmd sqlite3
+
+    while true; do
+        clear
+        build_problem_index
+
+        [[ ${#PROBLEM_ALBUMS[@]} -eq 0 ]] && {
+            echo "No problems anywhere."
+            exit 0
+        }
+
+        artist_menu
+        album_menu || continue
+        fix_loop
+    done
+}
+
+main
+</file>
+
+<file path="download.sh">
+#!/usr/bin/env bash
+# DESC: Download and tag tracks from normalized ytplm metadata
+# TAGS: bash, yt-dlp, ffmpeg, sqlite, download, tagging, ytplm
+
+set -euo pipefail
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+
+source "$SCRIPT_DIR/lib/config.sh"
+source "$SCRIPT_DIR/lib/bootstrap.sh"
+source "$SCRIPT_DIR/lib/common.sh"
+source "$SCRIPT_DIR/lib/download-db.sh"
+source "$SCRIPT_DIR/lib/download-tagging.sh"
+source "$SCRIPT_DIR/lib/download-genre.sh"
+source "$SCRIPT_DIR/lib/download-ui.sh"
+source "$SCRIPT_DIR/lib/download-lib.sh"
+
+download_main "$@"
+</file>
+
+<file path="fetch-download.sh">
+#!/usr/bin/env bash
+# DESC: Fetch metadata from plist.txt, then download only normalized playlists
+# TAGS: bash, yt-dlp, sqlite, download, metadata, normalize, ytplm
+
+set -euo pipefail
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+
+source "$SCRIPT_DIR/lib/config.sh"
+source "$SCRIPT_DIR/lib/bootstrap.sh"
+source "$SCRIPT_DIR/lib/common.sh"
+source "$SCRIPT_DIR/lib/metadata.sh"
+source "$SCRIPT_DIR/lib/download-db.sh"
+source "$SCRIPT_DIR/lib/download-tagging.sh"
+source "$SCRIPT_DIR/lib/download-genre.sh"
+source "$SCRIPT_DIR/lib/download-ui.sh"
+source "$SCRIPT_DIR/lib/download-lib.sh"
+
+fetch_and_download_ready_main() {
+    ensure_environment || return $?
+    validate_metadata_dependencies || return $?
+    validate_download_dependencies || return $?
+
+    echo -e "${CYAN}=== Fetch metadata from playlist file ===${RESET}"
+    echo
+
+    get_metadata_main -f "$PLAYLIST_FILE" || {
+        log_error "Metadata fetch stage failed"
+        return 1
+    }
+
+    echo
+    echo -e "${CYAN}=== Download normalized playlists only ===${RESET}"
+    echo
+
+    download_main --all
+}
+
+fetch_and_download_ready_main "$@"
+</file>
+
+<file path="fix-problem-albums.sh">
+#!/bin/bash
+# DESC: Read problem album queue, fix albums, and remove clean ones from the queue
+# TAGS: bash, sqlite, ffprobe, jq, ytplm, audit, queue, rename, interactive
+
+set -euo pipefail
+
+source "$HOME/.bin/ytplm/lib/common.sh"
+
+DB="${1:-$HOME/.bin/ytplm/data/metadata.db}"
+QUEUE_FILE="${2:-$HOME/.bin/ytplm/problem-albums.queue}"
+
+declare -a DUP_GROUP_IDS=()
+declare -a DUP_GROUP_PLAYLISTS=()
+declare -a DUP_GROUP_FILES=()
+
+declare -a RENAME_IDS=()
+declare -a RENAME_PLAYLISTS=()
+declare -a RENAME_ACTUALS=()
+declare -a RENAME_EXPECTEDS=()
+
+declare -a QUEUE_ARTISTS=()
+declare -a QUEUE_ALBUMS=()
+
+need_cmd() {
+    command -v "$1" >/dev/null || {
+        echo "Missing command: $1" >&2
+        exit 1
+    }
+}
+
+get_tag() {
+    local file="$1"
+    local key="$2"
+
+    ffprobe -v quiet -print_format json -show_streams "$file" |
+        jq -r --arg k "$key" '
+            first(.streams[]? | select(.codec_type=="audio") | .tags[$k]) // ""
+        '
+}
+
+sql_escape() {
+    printf "%s" "$1" | sed "s/'/''/g"
+}
+
+prompt_yes_no() {
+    local prompt="$1"
+    local reply
+    read -r -p "$prompt [y/N] " reply
+    [[ "$reply" =~ ^[Yy]$ ]]
+}
+
+pause_for_main_menu() {
+    read -r -p "Press Enter to return to the main menu... " _
+    clear
+}
+
+pause_and_refresh() {
+    read -r -p "Press Enter to refresh the audit... " _
+    clear
+    return 10
+}
+
+reset_scan_state() {
+    DUP_GROUP_IDS=()
+    DUP_GROUP_PLAYLISTS=()
+    DUP_GROUP_FILES=()
+
+    RENAME_IDS=()
+    RENAME_PLAYLISTS=()
+    RENAME_ACTUALS=()
+    RENAME_EXPECTEDS=()
+}
+
+load_queue() {
+    QUEUE_ARTISTS=()
+    QUEUE_ALBUMS=()
+
+    [[ -f "$QUEUE_FILE" ]] || touch "$QUEUE_FILE"
+
+    while IFS='|' read -r artist album; do
+        [[ -n "${artist:-}" && -n "${album:-}" ]] || continue
+        if [[ -d "$album" ]]; then
+            QUEUE_ARTISTS+=("$artist")
+            QUEUE_ALBUMS+=("$album")
+        fi
+    done < "$QUEUE_FILE"
+}
+
+remove_album_from_queue() {
+    local target="$1"
+    local tmp
+
+    tmp="$(mktemp)"
+    awk -F'|' -v target="$target" '$2 != target' "$QUEUE_FILE" > "$tmp"
+    mv -- "$tmp" "$QUEUE_FILE"
+}
+
+add_duplicate_file() {
+    local id="$1"
+    local playlist="$2"
+    local file="$3"
+    local i
+
+    for i in "${!DUP_GROUP_IDS[@]}"; do
+        if [[ "${DUP_GROUP_IDS[$i]}" == "$id" ]]; then
+            DUP_GROUP_FILES[$i]+=$'\n'"$file"
+            return
+        fi
+    done
+
+    DUP_GROUP_IDS+=("$id")
+    DUP_GROUP_PLAYLISTS+=("$playlist")
+    DUP_GROUP_FILES+=("$file")
+}
+
+print_duplicate_groups() {
+    local i
+    local group_num=1
+    local file_num
+    local file
+
+    echo
+    echo "Duplicate-id groups:"
+    for i in "${!DUP_GROUP_IDS[@]}"; do
+        printf '%d) %s | %s\n' \
+            "$group_num" "${DUP_GROUP_IDS[$i]}" "${DUP_GROUP_PLAYLISTS[$i]}"
+        file_num=1
+        while IFS= read -r file; do
+            [[ -n "$file" ]] || continue
+            printf '   %d.%d) %s\n' "$group_num" "$file_num" "$(basename "$file")"
+            file_num=$((file_num + 1))
+        done <<< "${DUP_GROUP_FILES[$i]}"
+        group_num=$((group_num + 1))
+    done
+    echo
+}
+
+duplicate_menu() {
+    local choice
+    local group_idx
+    local subchoice
+    local files=()
+    local file
+    local keep_idx
+    local del_idx
+    local idx
+
+    while true; do
+        print_duplicate_groups
+        echo "Duplicate options:"
+        echo "  number  inspect a group"
+        echo "  q       quit duplicate menu"
+        read -r -p "> " choice
+
+        case "$choice" in
+            q|Q) return 0 ;;
+            ''|*[!0-9]*) echo "Invalid selection." ;;
+            *)
+                group_idx=$((choice - 1))
+                if (( group_idx < 0 || group_idx >= ${#DUP_GROUP_IDS[@]} )); then
+                    echo "Invalid group."
+                    continue
+                fi
+
+                files=()
+                while IFS= read -r file; do
+                    [[ -n "$file" ]] || continue
+                    files+=("$file")
+                done <<< "${DUP_GROUP_FILES[$group_idx]}"
+
+                echo
+                echo "Group: ${DUP_GROUP_IDS[$group_idx]} | ${DUP_GROUP_PLAYLISTS[$group_idx]}"
+                for idx in "${!files[@]}"; do
+                    printf '  %d) %s\n' "$((idx + 1))" "${files[$idx]}"
+                done
+                echo
+                echo "Actions:"
+                echo "  d N   delete one file"
+                echo "  k N   keep file N, delete the others"
+                echo "  x     delete all files in this group"
+                echo "  b     back"
+                read -r -p "> " subchoice keep_idx
+
+                case "$subchoice" in
+                    d)
+                        [[ "${keep_idx:-}" =~ ^[0-9]+$ ]] || { echo "Need a file number."; continue; }
+                        del_idx=$((keep_idx - 1))
+                        (( del_idx >= 0 && del_idx < ${#files[@]} )) || { echo "Invalid file number."; continue; }
+
+                        if prompt_yes_no "Delete ${files[$del_idx]}?"; then
+                            rm -f -- "${files[$del_idx]}"
+                            echo "Deleted."
+                            pause_and_refresh
+                            return 10
+                        fi
+                        ;;
+                    k)
+                        [[ "${keep_idx:-}" =~ ^[0-9]+$ ]] || { echo "Need a file number."; continue; }
+                        keep_idx=$((keep_idx - 1))
+                        (( keep_idx >= 0 && keep_idx < ${#files[@]} )) || { echo "Invalid file number."; continue; }
+
+                        echo "Will keep: ${files[$keep_idx]}"
+                        for idx in "${!files[@]}"; do
+                            [[ "$idx" -eq "$keep_idx" ]] && continue
+                            echo "Will delete: ${files[$idx]}"
+                        done
+                        if prompt_yes_no "Proceed?"; then
+                            for idx in "${!files[@]}"; do
+                                [[ "$idx" -eq "$keep_idx" ]] && continue
+                                rm -f -- "${files[$idx]}"
+                            done
+                            echo "Done."
+                            pause_and_refresh
+                            return 10
+                        fi
+                        ;;
+                    x)
+                        for idx in "${!files[@]}"; do
+                            echo "Will delete: ${files[$idx]}"
+                        done
+                        if prompt_yes_no "Delete all files in this duplicate group?"; then
+                            for idx in "${!files[@]}"; do
+                                rm -f -- "${files[$idx]}"
+                            done
+                            echo "Done."
+                            pause_and_refresh
+                            return 10
+                        fi
+                        ;;
+                    b|B) ;;
+                    *) echo "Invalid action." ;;
+                esac
+                ;;
+        esac
+    done
+}
+
+print_rename_candidates() {
+    local i
+
+    echo
+    echo "Rename candidates:"
+    for i in "${!RENAME_IDS[@]}"; do
+        printf '%d) %s | %s\n' "$((i + 1))" "${RENAME_IDS[$i]}" "${RENAME_PLAYLISTS[$i]}"
+        printf '   FROM: %s\n' "${RENAME_ACTUALS[$i]}"
+        printf '     TO: %s\n' "${RENAME_EXPECTEDS[$i]}"
+    done
+    echo
+}
+
+do_rename_one() {
+    local idx="$1"
+    local actual="${RENAME_ACTUALS[$idx]}"
+    local expected="${RENAME_EXPECTEDS[$idx]}"
+
+    mkdir -p -- "$(dirname "$expected")"
+
+    if [[ -e "$expected" ]]; then
+        echo "Target already exists:"
+        echo "  $expected"
+        return 1
+    fi
+
+    if prompt_yes_no "Rename to canonical path?"; then
+        mv -- "$actual" "$expected"
+        echo "Renamed."
+        pause_and_refresh
+        return 10
+    fi
+
+    return 0
+}
+
+do_rename_all() {
+    local i
+    local actual
+    local expected
+
+    for i in "${!RENAME_IDS[@]}"; do
+        actual="${RENAME_ACTUALS[$i]}"
+        expected="${RENAME_EXPECTEDS[$i]}"
+
+        mkdir -p -- "$(dirname "$expected")"
+
+        if [[ -e "$expected" ]]; then
+            echo "Skipping, target exists:"
+            echo "  $expected"
+            continue
+        fi
+
+        echo "Rename:"
+        echo "  FROM: $actual"
+        echo "    TO: $expected"
+        mv -- "$actual" "$expected"
+    done
+
+    echo "Done."
+    pause_and_refresh
+    return 10
+}
+
+rename_menu() {
+    local choice
+    local idx
+    local rc
+
+    while true; do
+        print_rename_candidates
+        echo "Rename options:"
+        echo "  number  rename one"
+        echo "  a       rename all"
+        echo "  q       quit rename menu"
+        read -r -p "> " choice
+
+        case "$choice" in
+            q|Q) return 0 ;;
+            a|A)
+                if prompt_yes_no "Rename all listed candidates?"; then
+                    rc=0
+                    do_rename_all || rc=$?
+                    if (( rc == 10 )); then
+                        return 10
+                    fi
+                fi
+                ;;
+            ''|*[!0-9]*) echo "Invalid selection." ;;
+            *)
+                idx=$((choice - 1))
+                if (( idx < 0 || idx >= ${#RENAME_IDS[@]} )); then
+                    echo "Invalid candidate."
+                    continue
+                fi
+                rc=0
+                do_rename_one "$idx" || rc=$?
+                if (( rc == 10 )); then
+                    return 10
+                fi
+                ;;
+        esac
+    done
+}
+
+main_menu() {
+    local choice
+    local rc
+
+    while true; do
+        echo
+        echo "Problems found. Choose one:"
+        if (( ${#DUP_GROUP_IDS[@]} > 0 )); then
+            echo "  1) Duplicates"
+        fi
+        if (( ${#RENAME_IDS[@]} > 0 )); then
+            echo "  2) Renames"
+        fi
+        echo "  q) Quit"
+        read -r -p "> " choice
+
+        case "$choice" in
+            1)
+                if (( ${#DUP_GROUP_IDS[@]} > 0 )); then
+                    rc=0
+                    duplicate_menu || rc=$?
+                    if (( rc == 10 )); then
+                        return 10
+                    fi
+                fi
+                ;;
+            2)
+                if (( ${#RENAME_IDS[@]} > 0 )); then
+                    rc=0
+                    rename_menu || rc=$?
+                    if (( rc == 10 )); then
+                        return 10
+                    fi
+                fi
+                ;;
+            q|Q) return 0 ;;
+            *) echo "Invalid selection." ;;
+        esac
+    done
+}
+
+run_album_audit() {
+    local album_dir="$1"
+
+    reset_scan_state
+
+    local red green yellow reset
+    if [[ -t 1 ]]; then
+        red=$'\033[31m'
+        green=$'\033[32m'
+        yellow=$'\033[33m'
+        reset=$'\033[0m'
+    else
+        red=""
+        green=""
+        yellow=""
+        reset=""
+    fi
+
+    local album_dir_abs
+    album_dir_abs="$(realpath "$album_dir")"
+
+    local parent_dir
+    parent_dir="$(dirname "$(dirname "$album_dir_abs")")"
+
+    local -a files=()
+    local file
+    while IFS= read -r -d '' file; do
+        files+=("$file")
+    done < <(find "$album_dir_abs" -maxdepth 1 -type f -name '*.opus' -print0 | sort -z)
+
+    ((${#files[@]} > 0)) || {
+        remove_album_from_queue "$album_dir_abs"
+        return 20
+    }
+
+    declare -A id_counts=()
+    declare -A file_track_id=()
+    declare -A file_playlist_id=()
+
+    local track_id
+    local file_playlist_id
+
+    for file in "${files[@]}"; do
+        track_id="$(get_tag "$file" track_id)"
+        [[ -n "$track_id" ]] || track_id="$(get_tag "$file" id)"
+        file_playlist_id="$(get_tag "$file" playlist_id)"
+
+        file_track_id["$file"]="$track_id"
+        file_playlist_id["$file"]="$file_playlist_id"
+
+        if [[ -n "$track_id" ]]; then
+            id_counts["$track_id"]=$(( ${id_counts["$track_id"]:-0} + 1 ))
+        fi
+    done
+
+    local db_rows
+    local db_playlist_id
+    local db_artist
+    local db_album
+    local db_title
+    local db_track_number
+    local db_data
+    local safe_artist
+    local safe_album
+    local safe_title
+    local expected_path
+    local actual_path
+    local actual_rel
+    local expected_rel
+    local id_count
+    local problems_found=0
+
+    for file in "${files[@]}"; do
+        track_id="${file_track_id["$file"]}"
+        file_playlist_id="${file_playlist_id["$file"]}"
+
+        if [[ -z "$track_id" ]]; then
+            printf '%s%s|%s|%s%s\n' \
+                "$red" "<missing>" "${file_playlist_id:-<empty>}" "MISSING_ID" "$reset"
+            problems_found=1
+            continue
+        fi
+
+        db_rows="$(sqlite3 "$DB" "
+            SELECT COUNT(*)
+            FROM tracks
+            WHERE id = '$(sql_escape "$track_id")';
+        ")"
+
+        case "$db_rows" in
+            0)
+                printf '%s%s|%s|%s%s\n' \
+                    "$red" "$track_id" "${file_playlist_id:-<empty>}" "NOT_IN_DB" "$reset"
+                problems_found=1
+                continue
+                ;;
+            1)
+                IFS='|' read -r db_playlist_id db_artist db_album db_title db_track_number < <(
+                    sqlite3 -separator '|' "$DB" "
+                        SELECT
+                            COALESCE(playlist_id, ''),
+                            COALESCE(artist, ''),
+                            COALESCE(album, ''),
+                            COALESCE(title, ''),
+                            COALESCE(track_number, '')
+                        FROM tracks
+                        WHERE id = '$(sql_escape "$track_id")'
+                        LIMIT 1;
+                    "
+                )
+
+                db_data="${db_artist}/${db_album}/${db_track_number}/${db_title}"
+                id_count="${id_counts["$track_id"]:-0}"
+
+                if (( id_count > 1 )); then
+                    printf '%s%s|%s|DUPLICATE_ID_ON_DISK(%s) | %s%s\n' \
+                        "$red" "$track_id" "${file_playlist_id:-<empty>}" \
+                        "$id_count" "$(basename "$file")" "$reset"
+                    add_duplicate_file "$track_id" "${file_playlist_id:-<empty>}" "$file"
+                    problems_found=1
+                    continue
+                fi
+
+                if [[ "$file_playlist_id" != "$db_playlist_id" ]]; then
+                    printf '%s%s|%s|DB=%s ; FILE_PLAYLIST_MISMATCH%s\n' \
+                        "$red" "$track_id" "${file_playlist_id:-<empty>}" "$db_data" "$reset"
+                    problems_found=1
+                    continue
+                fi
+
+                safe_artist="$(sanitize_filename "$db_artist")"
+                safe_album="$(sanitize_filename "$db_album")"
+                safe_title="$(sanitize_filename "$db_title")"
+
+                expected_path="$parent_dir/$safe_artist/$safe_album/$(printf '%02d - %s.opus' "$db_track_number" "$safe_title")"
+                actual_path="$(realpath "$file")"
+
+                if [[ "$actual_path" != "$expected_path" ]]; then
+                    actual_rel="${actual_path#"$parent_dir/"}"
+                    expected_rel="${expected_path#"$parent_dir/"}"
+
+                    printf '%s%s|%s|PATH_MISMATCH | %s%s\n' \
+                        "$red" "$track_id" "${file_playlist_id:-<empty>}" \
+                        "$actual_rel" "$reset"
+
+                    printf '%s%s|%s|RENAME | %s%s\n' \
+                        "$yellow" "$track_id" "${file_playlist_id:-<empty>}" \
+                        "$expected_rel" "$reset"
+
+                    RENAME_IDS+=("$track_id")
+                    RENAME_PLAYLISTS+=("${file_playlist_id:-<empty>}")
+                    RENAME_ACTUALS+=("$actual_path")
+                    RENAME_EXPECTEDS+=("$expected_path")
+                    problems_found=1
+                else
+                    printf '%s%s|%s|%s%s\n' \
+                        "$green" "$track_id" "${file_playlist_id:-<empty>}" "$db_data" "$reset"
+                fi
+                ;;
+            *)
+                printf '%s%s|%s|DB_DUPLICATE_ID(%s)%s\n' \
+                    "$red" "$track_id" "${file_playlist_id:-<empty>}" "$db_rows" "$reset"
+                problems_found=1
+                ;;
+        esac
+    done
+
+    if (( problems_found == 0 )); then
+        remove_album_from_queue "$album_dir_abs"
+        echo
+        echo "No problems found. Removed from queue."
+        pause_for_main_menu
+        return 20
+    fi
+
+    if [[ -t 0 && -t 1 ]]; then
+        local rc=0
+        main_menu || rc=$?
+        if (( rc == 10 )); then
+            return 10
+        fi
+    fi
+
+    return 0
+}
+
+choose_artist() {
+    local -a unique_artists=()
+    local i
+    local choice
+
+    mapfile -t unique_artists < <(printf '%s\n' "${QUEUE_ARTISTS[@]}" | sort -u)
+
+    echo "Artists with queued problem albums:"
+    for i in "${!unique_artists[@]}"; do
+        printf "%d) %s\n" "$((i + 1))" "${unique_artists[$i]}"
+    done
+    echo "q) quit"
+
+    read -r -p "> " choice
+
+    case "$choice" in
+        q|Q) return 1 ;;
+        ''|*[!0-9]*) echo "Invalid selection."; return 2 ;;
+    esac
+
+    choice=$((choice - 1))
+    (( choice >= 0 && choice < ${#unique_artists[@]} )) || { echo "Invalid selection."; return 2; }
+
+    SELECTED_ARTIST="${unique_artists[$choice]}"
+    return 0
+}
+
+choose_album_for_artist() {
+    local -a matches=()
+    local i
+    local choice
+
+    echo
+    echo "Problem albums for: $SELECTED_ARTIST"
+
+    for i in "${!QUEUE_ALBUMS[@]}"; do
+        if [[ "${QUEUE_ARTISTS[$i]}" == "$SELECTED_ARTIST" ]]; then
+            matches+=("${QUEUE_ALBUMS[$i]}")
+        fi
+    done
+
+    for i in "${!matches[@]}"; do
+        printf "%d) %s\n" "$((i + 1))" "$(basename "${matches[$i]}")"
+    done
+    echo "b) back"
+
+    read -r -p "> " choice
+
+    case "$choice" in
+        b|B) return 1 ;;
+        ''|*[!0-9]*) echo "Invalid selection."; return 2 ;;
+    esac
+
+    choice=$((choice - 1))
+    (( choice >= 0 && choice < ${#matches[@]} )) || { echo "Invalid selection."; return 2; }
+
+    SELECTED_ALBUM="${matches[$choice]}"
+    return 0
+}
+
+main() {
+    local rc
+
+    need_cmd ffprobe
+    need_cmd jq
+    need_cmd sqlite3
+    [[ -f "$DB" ]] || die "Database not found: $DB"
+
+    while true; do
+        clear
+        load_queue
+
+        if (( ${#QUEUE_ALBUMS[@]} == 0 )); then
+            echo "Queue is empty."
+            echo "Run the scan script again when you want a fresh snapshot."
+            exit 0
+        fi
+
+        SELECTED_ARTIST=""
+        SELECTED_ALBUM=""
+
+        if ! choose_artist; then
+            exit 0
+        fi
+
+        while true; do
+            if ! choose_album_for_artist; then
+                break
+            fi
+
+            clear
+            while true; do
+                rc=0
+                run_album_audit "$SELECTED_ALBUM" || rc=$?
+
+                case "$rc" in
+                    10) continue ;;
+                    20) break ;;
+                    0) break ;;
+                    *) exit "$rc" ;;
+                esac
+            done
+
+            break
+        done
+    done
+}
+
+main "$@"
+</file>
+
+<file path="get-metadata.sh">
+#!/usr/bin/env bash
+# DESC: Fetch playlist and track metadata into the ytplm database
+# TAGS: bash, yt-dlp, jq, sqlite, metadata, ytplm
+
+set -euo pipefail
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+
+source "$SCRIPT_DIR/lib/config.sh"
+source "$SCRIPT_DIR/lib/bootstrap.sh"
+source "$SCRIPT_DIR/lib/common.sh"
+source "$SCRIPT_DIR/lib/metadata.sh"
+
+get_metadata_main "$@"
+</file>
+
+<file path="normalize.sh">
+#!/usr/bin/env bash
+# DESC: Normalize inconsistent artist/album metadata within a playlist
+# TAGS: bash, sqlite, metadata, normalize, ytplm
+
+set -euo pipefail
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+
+source "$SCRIPT_DIR/lib/config.sh"
+source "$SCRIPT_DIR/lib/bootstrap.sh"
+source "$SCRIPT_DIR/lib/common.sh"
+source "$SCRIPT_DIR/lib/normalize-lib.sh"
+
+normalize_main "$@"
+</file>
+
+<file path="old-2-check-opus-tags-vs-db.sh">
+#!/bin/bash
+# DESC: Audit one album dir against ytplm db; offer duplicate cleanup and rename fixes
+# TAGS: bash, sqlite, ffprobe, jq, opus, tags, ytplm, audit, paths, rename, interactive
+: << 'DOC'
+Scan all .opus files in a single directory, extract track_id and playlist_id
+from tags, and compare them against the ytplm SQLite database.
+
+Checks:
+  - id exists in DB
+  - playlist_id matches DB
+  - duplicate ids on disk
+  - actual full path matches expected sanitized path derived from DB
+
+Output:
+  - color-coded lines only
+  - no summary footer
+
+If problems are found and stdout/stdin are interactive, a simple menu is shown:
+  1) Duplicates
+  2) Renames
+
+Duplicate menu:
+  - inspect duplicate-id groups
+  - delete one file
+  - delete all files in a group
+  - keep one file and delete the rest
+
+Rename menu:
+  - rename one candidate
+  - rename all candidates
+
+Rules:
+  - duplicate-id files are never auto-renamed
+  - rename candidates are only offered when:
+      * id exists in DB
+      * exactly one DB row exists
+      * playlist_id matches
+      * id is not duplicated on disk
+      * expected target path differs from actual path
+DOC
+
+set -euo pipefail
+
+source "$HOME/.bin/ytplm/lib/common.sh"
+
+usage() {
+    cat <<EOF
+Usage:
+  $(basename "$0") /path/to/album [path/to/metadata.db]
+EOF
+}
+
+die() {
+    printf 'Error: %s\n' "$*" >&2
+    exit 1
+}
+
+need_cmd() {
+    command -v "$1" >/dev/null 2>&1 || die "Missing required command: $1"
+}
+
+get_tag_field() {
+    local file="$1"
+    local field="$2"
+
+    ffprobe -v quiet -print_format json -show_streams "$file" |
+        jq -r --arg field "$field" '
+            first(.streams[]? | select(.codec_type=="audio") | .tags[$field]) // ""
+        '
+}
+
+sql_escape() {
+    printf "%s" "$1" | sed "s/'/''/g"
+}
+
+prompt_yes_no() {
+    local prompt="$1"
+    local reply
+    read -r -p "$prompt [y/N] " reply
+    [[ "$reply" =~ ^[Yy]$ ]]
+}
+
+pause_and_refresh() {
+    read -r -p "Press Enter to refresh the audit... " _
+    clear
+    return 10
+}
+
+# Globals populated by scan
+declare -a DUP_GROUP_IDS=()
+declare -a DUP_GROUP_PLAYLISTS=()
+declare -a DUP_GROUP_FILES=()
+
+declare -a RENAME_IDS=()
+declare -a RENAME_PLAYLISTS=()
+declare -a RENAME_ACTUALS=()
+declare -a RENAME_EXPECTEDS=()
+
+reset_scan_state() {
+    DUP_GROUP_IDS=()
+    DUP_GROUP_PLAYLISTS=()
+    DUP_GROUP_FILES=()
+
+    RENAME_IDS=()
+    RENAME_PLAYLISTS=()
+    RENAME_ACTUALS=()
+    RENAME_EXPECTEDS=()
+}
+
+add_duplicate_file() {
+    local id="$1"
+    local playlist="$2"
+    local file="$3"
+    local i
+
+    for i in "${!DUP_GROUP_IDS[@]}"; do
+        if [[ "${DUP_GROUP_IDS[$i]}" == "$id" ]]; then
+            DUP_GROUP_FILES[$i]+=$'\n'"$file"
+            return
+        fi
+    done
+
+    DUP_GROUP_IDS+=("$id")
+    DUP_GROUP_PLAYLISTS+=("$playlist")
+    DUP_GROUP_FILES+=("$file")
+}
+
+print_duplicate_groups() {
+    local i
+    local group_num=1
+    local file_num
+    local file
+
+    echo
+    echo "Duplicate-id groups:"
+    for i in "${!DUP_GROUP_IDS[@]}"; do
+        printf '%d) %s | %s\n' \
+            "$group_num" "${DUP_GROUP_IDS[$i]}" "${DUP_GROUP_PLAYLISTS[$i]}"
+        file_num=1
+        while IFS= read -r file; do
+            [[ -n "$file" ]] || continue
+            printf '   %d.%d) %s\n' "$group_num" "$file_num" "$(basename "$file")"
+            file_num=$((file_num + 1))
+        done <<< "${DUP_GROUP_FILES[$i]}"
+        group_num=$((group_num + 1))
+    done
+    echo
+}
+
+duplicate_menu() {
+    local choice
+    local group_idx
+    local subchoice
+    local files=()
+    local file
+    local keep_idx
+    local del_idx
+    local idx
+
+    while true; do
+        print_duplicate_groups
+        echo "Duplicate options:"
+        echo "  number  inspect a group"
+        echo "  q       quit duplicate menu"
+        read -r -p "> " choice
+
+        case "$choice" in
+            q|Q)
+                return 0
+                ;;
+            ''|*[!0-9]*)
+                echo "Invalid selection."
+                ;;
+            *)
+                group_idx=$((choice - 1))
+                if (( group_idx < 0 || group_idx >= ${#DUP_GROUP_IDS[@]} )); then
+                    echo "Invalid group."
+                    continue
+                fi
+
+                files=()
+                while IFS= read -r file; do
+                    [[ -n "$file" ]] || continue
+                    files+=("$file")
+                done <<< "${DUP_GROUP_FILES[$group_idx]}"
+
+                echo
+                echo "Group: ${DUP_GROUP_IDS[$group_idx]} | ${DUP_GROUP_PLAYLISTS[$group_idx]}"
+                for idx in "${!files[@]}"; do
+                    printf '  %d) %s\n' "$((idx + 1))" "${files[$idx]}"
+                done
+                echo
+                echo "Actions:"
+                echo "  d N   delete one file"
+                echo "  k N   keep file N, delete the others"
+                echo "  x     delete all files in this group"
+                echo "  b     back"
+                read -r -p "> " subchoice keep_idx
+
+                case "$subchoice" in
+                    d)
+                        [[ "${keep_idx:-}" =~ ^[0-9]+$ ]] || { echo "Need a file number."; continue; }
+                        del_idx=$((keep_idx - 1))
+                        (( del_idx >= 0 && del_idx < ${#files[@]} )) || { echo "Invalid file number."; continue; }
+
+                        if prompt_yes_no "Delete ${files[$del_idx]}?"; then
+                            rm -f -- "${files[$del_idx]}"
+                            echo "Deleted."
+                            pause_and_refresh
+                            return 10
+                        fi
+                        ;;
+                    k)
+                        [[ "${keep_idx:-}" =~ ^[0-9]+$ ]] || { echo "Need a file number."; continue; }
+                        keep_idx=$((keep_idx - 1))
+                        (( keep_idx >= 0 && keep_idx < ${#files[@]} )) || { echo "Invalid file number."; continue; }
+
+                        echo "Will keep: ${files[$keep_idx]}"
+                        for idx in "${!files[@]}"; do
+                            [[ "$idx" -eq "$keep_idx" ]] && continue
+                            echo "Will delete: ${files[$idx]}"
+                        done
+                        if prompt_yes_no "Proceed?"; then
+                            for idx in "${!files[@]}"; do
+                                [[ "$idx" -eq "$keep_idx" ]] && continue
+                                rm -f -- "${files[$idx]}"
+                            done
+                            echo "Done."
+                            pause_and_refresh
+                            return 10
+                        fi
+                        ;;
+                    x)
+                        for idx in "${!files[@]}"; do
+                            echo "Will delete: ${files[$idx]}"
+                        done
+                        if prompt_yes_no "Delete all files in this duplicate group?"; then
+                            for idx in "${!files[@]}"; do
+                                rm -f -- "${files[$idx]}"
+                            done
+                            echo "Done."
+                            pause_and_refresh
+                            return 10
+                        fi
+                        ;;
+                    b|B)
+                        ;;
+                    *)
+                        echo "Invalid action."
+                        ;;
+                esac
+                ;;
+        esac
+    done
+}
+
+print_rename_candidates() {
+    local i
+
+    echo
+    echo "Rename candidates:"
+    for i in "${!RENAME_IDS[@]}"; do
+        printf '%d) %s | %s\n' "$((i + 1))" "${RENAME_IDS[$i]}" "${RENAME_PLAYLISTS[$i]}"
+        printf '   FROM: %s\n' "${RENAME_ACTUALS[$i]}"
+        printf '     TO: %s\n' "${RENAME_EXPECTEDS[$i]}"
+    done
+    echo
+}
+
+do_rename_one() {
+    local idx="$1"
+    local actual="${RENAME_ACTUALS[$idx]}"
+    local expected="${RENAME_EXPECTEDS[$idx]}"
+
+    mkdir -p -- "$(dirname "$expected")"
+
+    if [[ -e "$expected" ]]; then
+        echo "Target already exists:"
+        echo "  $expected"
+        return 1
+    fi
+
+    if prompt_yes_no "Rename to canonical path?"; then
+        mv -- "$actual" "$expected"
+        echo "Renamed."
+        pause_and_refresh
+        return 10
+    fi
+
+    return 0
+}
+
+do_rename_all() {
+    local i
+    local actual
+    local expected
+
+    for i in "${!RENAME_IDS[@]}"; do
+        actual="${RENAME_ACTUALS[$i]}"
+        expected="${RENAME_EXPECTEDS[$i]}"
+
+        mkdir -p -- "$(dirname "$expected")"
+
+        if [[ -e "$expected" ]]; then
+            echo "Skipping, target exists:"
+            echo "  $expected"
+            continue
+        fi
+
+        echo "Rename:"
+        echo "  FROM: $actual"
+        echo "    TO: $expected"
+        mv -- "$actual" "$expected"
+    done
+
+    echo "Done."
+    pause_and_refresh
+    return 10
+}
+
+rename_menu() {
+    local choice
+    local idx
+    local rc
+
+    while true; do
+        print_rename_candidates
+        echo "Rename options:"
+        echo "  number  rename one"
+        echo "  a       rename all"
+        echo "  q       quit rename menu"
+        read -r -p "> " choice
+
+        case "$choice" in
+            q|Q)
+                return 0
+                ;;
+            a|A)
+                if prompt_yes_no "Rename all listed candidates?"; then
+                    do_rename_all || rc=$?
+                    rc="${rc:-0}"
+                    if (( rc == 10 )); then
+                        return 10
+                    fi
+                fi
+                ;;
+            ''|*[!0-9]*)
+                echo "Invalid selection."
+                ;;
+            *)
+                idx=$((choice - 1))
+                if (( idx < 0 || idx >= ${#RENAME_IDS[@]} )); then
+                    echo "Invalid candidate."
+                    continue
+                fi
+                do_rename_one "$idx" || rc=$?
+                rc="${rc:-0}"
+                if (( rc == 10 )); then
+                    return 10
+                fi
+                ;;
+        esac
+        rc=0
+    done
+}
+
+main_menu() {
+    local choice
+    local rc
+
+    while true; do
+        echo
+        echo "Problems found. Choose one:"
+        if (( ${#DUP_GROUP_IDS[@]} > 0 )); then
+            echo "  1) Duplicates"
+        fi
+        if (( ${#RENAME_IDS[@]} > 0 )); then
+            echo "  2) Renames"
+        fi
+        echo "  q) Quit"
+        read -r -p "> " choice
+
+        case "$choice" in
+            1)
+                if (( ${#DUP_GROUP_IDS[@]} > 0 )); then
+                    duplicate_menu || rc=$?
+                    rc="${rc:-0}"
+                    if (( rc == 10 )); then
+                        return 10
+                    fi
+                else
+                    echo "No duplicate groups."
+                fi
+                ;;
+            2)
+                if (( ${#RENAME_IDS[@]} > 0 )); then
+                    rename_menu || rc=$?
+                    rc="${rc:-0}"
+                    if (( rc == 10 )); then
+                        return 10
+                    fi
+                else
+                    echo "No rename candidates."
+                fi
+                ;;
+            q|Q)
+                return 0
+                ;;
+            *)
+                echo "Invalid selection."
+                ;;
+        esac
+        rc=0
+    done
+}
+
+run_audit() {
+    local album_dir="$1"
+    local db="$2"
+
+    reset_scan_state
+
+    local red green yellow reset
+    if [[ -t 1 ]]; then
+        red=$'\033[31m'
+        green=$'\033[32m'
+        yellow=$'\033[33m'
+        reset=$'\033[0m'
+    else
+        red=""
+        green=""
+        yellow=""
+        reset=""
+    fi
+
+    local album_dir_abs
+    album_dir_abs="$(realpath "$album_dir")"
+
+    local parent_dir
+    parent_dir="$(dirname "$(dirname "$album_dir_abs")")"
+
+    local -a files=()
+    local file
+    while IFS= read -r -d '' file; do
+        files+=("$file")
+    done < <(find "$album_dir_abs" -maxdepth 1 -type f -name '*.opus' -print0 | sort -z)
+
+    ((${#files[@]} > 0)) || die "No .opus files found in: $album_dir"
+
+    declare -A id_counts
+    declare -A file_track_id
+    declare -A file_playlist_id
+
+    local track_id
+    local file_playlist_id
+
+    for file in "${files[@]}"; do
+        track_id="$(get_tag_field "$file" track_id)"
+        [[ -n "$track_id" ]] || track_id="$(get_tag_field "$file" id)"
+        file_playlist_id="$(get_tag_field "$file" playlist_id)"
+
+        file_track_id["$file"]="$track_id"
+        file_playlist_id["$file"]="$file_playlist_id"
+
+        if [[ -n "$track_id" ]]; then
+            id_counts["$track_id"]=$(( ${id_counts["$track_id"]:-0} + 1 ))
+        fi
+    done
+
+    local db_rows
+    local db_playlist_id
+    local db_artist
+    local db_album
+    local db_title
+    local db_track_number
+    local db_data
+    local safe_artist
+    local safe_album
+    local safe_title
+    local expected_path
+    local actual_path
+    local actual_rel
+    local expected_rel
+    local id_count
+    local rc=0
+
+    for file in "${files[@]}"; do
+        track_id="${file_track_id["$file"]}"
+        file_playlist_id="${file_playlist_id["$file"]}"
+
+        if [[ -z "$track_id" ]]; then
+            printf '%s%s|%s|%s%s\n' \
+                "$red" "<missing>" "${file_playlist_id:-<empty>}" "MISSING_ID" "$reset"
+            continue
+        fi
+
+        db_rows="$(sqlite3 "$db" "
+            SELECT COUNT(*)
+            FROM tracks
+            WHERE id = '$(sql_escape "$track_id")';
+        ")"
+
+        case "$db_rows" in
+            0)
+                printf '%s%s|%s|%s%s\n' \
+                    "$red" "$track_id" "${file_playlist_id:-<empty>}" "NOT_IN_DB" "$reset"
+                continue
+                ;;
+            1)
+                IFS='|' read -r db_playlist_id db_artist db_album db_title db_track_number < <(
+                    sqlite3 -separator '|' "$db" "
+                        SELECT
+                            COALESCE(playlist_id, ''),
+                            COALESCE(artist, ''),
+                            COALESCE(album, ''),
+                            COALESCE(title, ''),
+                            COALESCE(track_number, '')
+                        FROM tracks
+                        WHERE id = '$(sql_escape "$track_id")'
+                        LIMIT 1;
+                    "
+                )
+
+                db_data="${db_artist}/${db_album}/${db_track_number}/${db_title}"
+                id_count="${id_counts["$track_id"]:-0}"
+
+                if (( id_count > 1 )); then
+                    printf '%s%s|%s|DUPLICATE_ID_ON_DISK(%s) | %s%s\n' \
+                        "$red" "$track_id" "${file_playlist_id:-<empty>}" \
+                        "$id_count" "$(basename "$file")" "$reset"
+                    add_duplicate_file "$track_id" "${file_playlist_id:-<empty>}" "$file"
+                    continue
+                fi
+
+                if [[ "$file_playlist_id" != "$db_playlist_id" ]]; then
+                    printf '%s%s|%s|DB=%s ; FILE_PLAYLIST_MISMATCH%s\n' \
+                        "$red" "$track_id" "${file_playlist_id:-<empty>}" "$db_data" "$reset"
+                    continue
+                fi
+
+                safe_artist="$(sanitize_filename "$db_artist")"
+                safe_album="$(sanitize_filename "$db_album")"
+                safe_title="$(sanitize_filename "$db_title")"
+
+                expected_path="$parent_dir/$safe_artist/$safe_album/$(printf '%02d - %s.opus' "$db_track_number" "$safe_title")"
+                actual_path="$(realpath "$file")"
+
+                if [[ "$actual_path" != "$expected_path" ]]; then
+                    actual_rel="${actual_path#"$parent_dir/"}"
+                    expected_rel="${expected_path#"$parent_dir/"}"
+
+                    printf '%s%s|%s|PATH_MISMATCH | %s%s\n' \
+                        "$red" "$track_id" "${file_playlist_id:-<empty>}" \
+                        "$actual_rel" "$reset"
+
+                    printf '%s%s|%s|RENAME | %s%s\n' \
+                        "$yellow" "$track_id" "${file_playlist_id:-<empty>}" \
+                        "$expected_rel" "$reset"
+
+                    RENAME_IDS+=("$track_id")
+                    RENAME_PLAYLISTS+=("${file_playlist_id:-<empty>}")
+                    RENAME_ACTUALS+=("$actual_path")
+                    RENAME_EXPECTEDS+=("$expected_path")
+                else
+                    printf '%s%s|%s|%s%s\n' \
+                        "$green" "$track_id" "${file_playlist_id:-<empty>}" "$db_data" "$reset"
+                fi
+                ;;
+            *)
+                printf '%s%s|%s|DB_DUPLICATE_ID(%s)%s\n' \
+                    "$red" "$track_id" "${file_playlist_id:-<empty>}" "$db_rows" "$reset"
+                ;;
+        esac
+    done
+
+    if [[ -t 0 && -t 1 ]]; then
+        if (( ${#DUP_GROUP_IDS[@]} > 0 || ${#RENAME_IDS[@]} > 0 )); then
+            main_menu || rc=$?
+            rc="${rc:-0}"
+            if (( rc == 10 )); then
+                return 10
+            fi
+        fi
+    fi
+
+    return 0
+}
+
+main() {
+    local album_dir="${1:-}"
+    local db="${2:-$HOME/.bin/ytplm/data/metadata.db}"
+    local rc
+
+    [[ -n "$album_dir" ]] || { usage; exit 1; }
+    [[ -d "$album_dir" ]] || die "Directory not found: $album_dir"
+    [[ -f "$db" ]] || die "Database not found: $db"
+
+    need_cmd ffprobe
+    need_cmd jq
+    need_cmd sqlite3
+    need_cmd realpath
+
+    while true; do
+        if run_audit "$album_dir" "$db"; then
+            break
+        else
+            rc=$?
+            if (( rc == 10 )); then
+                continue
+            fi
+            return "$rc"
+        fi
+    done
+}
+
+main "$@"
+</file>
+
+<file path="old-3-check-opus-tags-vs-db.sh">
+#!/bin/bash
+# DESC: Audit one album dir against ytplm db; offer duplicate cleanup and rename fixes
+# TAGS: bash, sqlite, ffprobe, jq, opus, tags, ytplm, audit, paths, rename, interactive
+: << 'DOC'
+Start in ~/Music, prompt the user for an artist/album directory to scan, then:
+  - audit ids, playlist_ids, duplicate ids on disk, and canonical DB-derived paths
+  - offer duplicate cleanup and rename fixes when problems exist
+  - keep looping through correction menus until no problems remain
+  - when an album is clean, wait for Enter and return to the main prompt
+
+Rules:
+  - duplicate-id files are never auto-renamed
+  - rename candidates are only offered when:
+      * id exists in DB
+      * exactly one DB row exists
+      * playlist_id matches
+      * id is not duplicated on disk
+      * expected target path differs from actual path
+DOC
+
+set -euo pipefail
+
+source "$HOME/.bin/ytplm/lib/common.sh"
+
+MUSIC_ROOT="$HOME/Music"
+DB_DEFAULT="$HOME/.bin/ytplm/data/metadata.db"
+
+usage() {
+    cat <<EOF
+Usage:
+  $(basename "$0") [path/to/metadata.db]
+EOF
+}
+
+die() {
+    printf 'Error: %s\n' "$*" >&2
+    exit 1
+}
+
+need_cmd() {
+    command -v "$1" >/dev/null 2>&1 || die "Missing required command: $1"
+}
+
+get_tag_field() {
+    local file="$1"
+    local field="$2"
+
+    ffprobe -v quiet -print_format json -show_streams "$file" |
+        jq -r --arg field "$field" '
+            first(.streams[]? | select(.codec_type=="audio") | .tags[$field]) // ""
+        '
+}
+
+sql_escape() {
+    printf "%s" "$1" | sed "s/'/''/g"
+}
+
+prompt_yes_no() {
+    local prompt="$1"
+    local reply
+    read -r -p "$prompt [y/N] " reply
+    [[ "$reply" =~ ^[Yy]$ ]]
+}
+
+pause_for_main_menu() {
+    read -r -p "Press Enter to return to the main menu... " _
+    clear
+}
+
+pause_and_refresh() {
+    read -r -p "Press Enter to refresh the audit... " _
+    clear
+    return 10
+}
+
+# Globals populated by scan
+declare -a DUP_GROUP_IDS=()
+declare -a DUP_GROUP_PLAYLISTS=()
+declare -a DUP_GROUP_FILES=()
+
+declare -a RENAME_IDS=()
+declare -a RENAME_PLAYLISTS=()
+declare -a RENAME_ACTUALS=()
+declare -a RENAME_EXPECTEDS=()
+
+reset_scan_state() {
+    DUP_GROUP_IDS=()
+    DUP_GROUP_PLAYLISTS=()
+    DUP_GROUP_FILES=()
+
+    RENAME_IDS=()
+    RENAME_PLAYLISTS=()
+    RENAME_ACTUALS=()
+    RENAME_EXPECTEDS=()
+}
+
+add_duplicate_file() {
+    local id="$1"
+    local playlist="$2"
+    local file="$3"
+    local i
+
+    for i in "${!DUP_GROUP_IDS[@]}"; do
+        if [[ "${DUP_GROUP_IDS[$i]}" == "$id" ]]; then
+            DUP_GROUP_FILES[$i]+=$'\n'"$file"
+            return
+        fi
+    done
+
+    DUP_GROUP_IDS+=("$id")
+    DUP_GROUP_PLAYLISTS+=("$playlist")
+    DUP_GROUP_FILES+=("$file")
+}
+
+print_duplicate_groups() {
+    local i
+    local group_num=1
+    local file_num
+    local file
+
+    echo
+    echo "Duplicate-id groups:"
+    for i in "${!DUP_GROUP_IDS[@]}"; do
+        printf '%d) %s | %s\n' \
+            "$group_num" "${DUP_GROUP_IDS[$i]}" "${DUP_GROUP_PLAYLISTS[$i]}"
+        file_num=1
+        while IFS= read -r file; do
+            [[ -n "$file" ]] || continue
+            printf '   %d.%d) %s\n' "$group_num" "$file_num" "$(basename "$file")"
+            file_num=$((file_num + 1))
+        done <<< "${DUP_GROUP_FILES[$i]}"
+        group_num=$((group_num + 1))
+    done
+    echo
+}
+
+duplicate_menu() {
+    local choice
+    local group_idx
+    local subchoice
+    local files=()
+    local file
+    local keep_idx
+    local del_idx
+    local idx
+
+    while true; do
+        print_duplicate_groups
+        echo "Duplicate options:"
+        echo "  number  inspect a group"
+        echo "  q       quit duplicate menu"
+        read -r -p "> " choice
+
+        case "$choice" in
+            q|Q)
+                return 0
+                ;;
+            ''|*[!0-9]*)
+                echo "Invalid selection."
+                ;;
+            *)
+                group_idx=$((choice - 1))
+                if (( group_idx < 0 || group_idx >= ${#DUP_GROUP_IDS[@]} )); then
+                    echo "Invalid group."
+                    continue
+                fi
+
+                files=()
+                while IFS= read -r file; do
+                    [[ -n "$file" ]] || continue
+                    files+=("$file")
+                done <<< "${DUP_GROUP_FILES[$group_idx]}"
+
+                echo
+                echo "Group: ${DUP_GROUP_IDS[$group_idx]} | ${DUP_GROUP_PLAYLISTS[$group_idx]}"
+                for idx in "${!files[@]}"; do
+                    printf '  %d) %s\n' "$((idx + 1))" "${files[$idx]}"
+                done
+                echo
+                echo "Actions:"
+                echo "  d N   delete one file"
+                echo "  k N   keep file N, delete the others"
+                echo "  x     delete all files in this group"
+                echo "  b     back"
+                read -r -p "> " subchoice keep_idx
+
+                case "$subchoice" in
+                    d)
+                        [[ "${keep_idx:-}" =~ ^[0-9]+$ ]] || { echo "Need a file number."; continue; }
+                        del_idx=$((keep_idx - 1))
+                        (( del_idx >= 0 && del_idx < ${#files[@]} )) || { echo "Invalid file number."; continue; }
+
+                        if prompt_yes_no "Delete ${files[$del_idx]}?"; then
+                            rm -f -- "${files[$del_idx]}"
+                            echo "Deleted."
+                            pause_and_refresh
+                            return 10
+                        fi
+                        ;;
+                    k)
+                        [[ "${keep_idx:-}" =~ ^[0-9]+$ ]] || { echo "Need a file number."; continue; }
+                        keep_idx=$((keep_idx - 1))
+                        (( keep_idx >= 0 && keep_idx < ${#files[@]} )) || { echo "Invalid file number."; continue; }
+
+                        echo "Will keep: ${files[$keep_idx]}"
+                        for idx in "${!files[@]}"; do
+                            [[ "$idx" -eq "$keep_idx" ]] && continue
+                            echo "Will delete: ${files[$idx]}"
+                        done
+                        if prompt_yes_no "Proceed?"; then
+                            for idx in "${!files[@]}"; do
+                                [[ "$idx" -eq "$keep_idx" ]] && continue
+                                rm -f -- "${files[$idx]}"
+                            done
+                            echo "Done."
+                            pause_and_refresh
+                            return 10
+                        fi
+                        ;;
+                    x)
+                        for idx in "${!files[@]}"; do
+                            echo "Will delete: ${files[$idx]}"
+                        done
+                        if prompt_yes_no "Delete all files in this duplicate group?"; then
+                            for idx in "${!files[@]}"; do
+                                rm -f -- "${files[$idx]}"
+                            done
+                            echo "Done."
+                            pause_and_refresh
+                            return 10
+                        fi
+                        ;;
+                    b|B)
+                        ;;
+                    *)
+                        echo "Invalid action."
+                        ;;
+                esac
+                ;;
+        esac
+    done
+}
+
+print_rename_candidates() {
+    local i
+
+    echo
+    echo "Rename candidates:"
+    for i in "${!RENAME_IDS[@]}"; do
+        printf '%d) %s | %s\n' "$((i + 1))" "${RENAME_IDS[$i]}" "${RENAME_PLAYLISTS[$i]}"
+        printf '   FROM: %s\n' "${RENAME_ACTUALS[$i]}"
+        printf '     TO: %s\n' "${RENAME_EXPECTEDS[$i]}"
+    done
+    echo
+}
+
+do_rename_one() {
+    local idx="$1"
+    local actual="${RENAME_ACTUALS[$idx]}"
+    local expected="${RENAME_EXPECTEDS[$idx]}"
+
+    mkdir -p -- "$(dirname "$expected")"
+
+    if [[ -e "$expected" ]]; then
+        echo "Target already exists:"
+        echo "  $expected"
+        return 1
+    fi
+
+    if prompt_yes_no "Rename to canonical path?"; then
+        mv -- "$actual" "$expected"
+        echo "Renamed."
+        pause_and_refresh
+        return 10
+    fi
+
+    return 0
+}
+
+do_rename_all() {
+    local i
+    local actual
+    local expected
+
+    for i in "${!RENAME_IDS[@]}"; do
+        actual="${RENAME_ACTUALS[$i]}"
+        expected="${RENAME_EXPECTEDS[$i]}"
+
+        mkdir -p -- "$(dirname "$expected")"
+
+        if [[ -e "$expected" ]]; then
+            echo "Skipping, target exists:"
+            echo "  $expected"
+            continue
+        fi
+
+        echo "Rename:"
+        echo "  FROM: $actual"
+        echo "    TO: $expected"
+        mv -- "$actual" "$expected"
+    done
+
+    echo "Done."
+    pause_and_refresh
+    return 10
+}
+
+rename_menu() {
+    local choice
+    local idx
+    local rc
+
+    while true; do
+        print_rename_candidates
+        echo "Rename options:"
+        echo "  number  rename one"
+        echo "  a       rename all"
+        echo "  q       quit rename menu"
+        read -r -p "> " choice
+
+        case "$choice" in
+            q|Q)
+                return 0
+                ;;
+            a|A)
+                if prompt_yes_no "Rename all listed candidates?"; then
+                    rc=0
+                    do_rename_all || rc=$?
+                    if (( rc == 10 )); then
+                        return 10
+                    fi
+                fi
+                ;;
+            ''|*[!0-9]*)
+                echo "Invalid selection."
+                ;;
+            *)
+                idx=$((choice - 1))
+                if (( idx < 0 || idx >= ${#RENAME_IDS[@]} )); then
+                    echo "Invalid candidate."
+                    continue
+                fi
+                rc=0
+                do_rename_one "$idx" || rc=$?
+                if (( rc == 10 )); then
+                    return 10
+                fi
+                ;;
+        esac
+    done
+}
+
+main_menu() {
+    local choice
+    local rc
+
+    while true; do
+        echo
+        echo "Problems found. Choose one:"
+        if (( ${#DUP_GROUP_IDS[@]} > 0 )); then
+            echo "  1) Duplicates"
+        fi
+        if (( ${#RENAME_IDS[@]} > 0 )); then
+            echo "  2) Renames"
+        fi
+        echo "  q) Quit"
+        read -r -p "> " choice
+
+        case "$choice" in
+            1)
+                if (( ${#DUP_GROUP_IDS[@]} > 0 )); then
+                    rc=0
+                    duplicate_menu || rc=$?
+                    if (( rc == 10 )); then
+                        return 10
+                    fi
+                else
+                    echo "No duplicate groups."
+                fi
+                ;;
+            2)
+                if (( ${#RENAME_IDS[@]} > 0 )); then
+                    rc=0
+                    rename_menu || rc=$?
+                    if (( rc == 10 )); then
+                        return 10
+                    fi
+                else
+                    echo "No rename candidates."
+                fi
+                ;;
+            q|Q)
+                return 0
+                ;;
+            *)
+                echo "Invalid selection."
+                ;;
+        esac
+    done
+}
+
+run_audit() {
+    local album_dir="$1"
+    local db="$2"
+
+    reset_scan_state
+
+    local red green yellow reset
+    if [[ -t 1 ]]; then
+        red=$'\033[31m'
+        green=$'\033[32m'
+        yellow=$'\033[33m'
+        reset=$'\033[0m'
+    else
+        red=""
+        green=""
+        yellow=""
+        reset=""
+    fi
+
+    local album_dir_abs
+    album_dir_abs="$(realpath "$album_dir")"
+
+    local parent_dir
+    parent_dir="$(dirname "$(dirname "$album_dir_abs")")"
+
+    local -a files=()
+    local file
+    while IFS= read -r -d '' file; do
+        files+=("$file")
+    done < <(find "$album_dir_abs" -maxdepth 1 -type f -name '*.opus' -print0 | sort -z)
+
+    ((${#files[@]} > 0)) || die "No .opus files found in: $album_dir"
+
+    declare -A id_counts
+    declare -A file_track_id
+    declare -A file_playlist_id
+
+    local track_id
+    local file_playlist_id
+
+    for file in "${files[@]}"; do
+        track_id="$(get_tag_field "$file" track_id)"
+        [[ -n "$track_id" ]] || track_id="$(get_tag_field "$file" id)"
+        file_playlist_id="$(get_tag_field "$file" playlist_id)"
+
+        file_track_id["$file"]="$track_id"
+        file_playlist_id["$file"]="$file_playlist_id"
+
+        if [[ -n "$track_id" ]]; then
+            id_counts["$track_id"]=$(( ${id_counts["$track_id"]:-0} + 1 ))
+        fi
+    done
+
+    local db_rows
+    local db_playlist_id
+    local db_artist
+    local db_album
+    local db_title
+    local db_track_number
+    local db_data
+    local safe_artist
+    local safe_album
+    local safe_title
+    local expected_path
+    local actual_path
+    local actual_rel
+    local expected_rel
+    local id_count
+
+    for file in "${files[@]}"; do
+        track_id="${file_track_id["$file"]}"
+        file_playlist_id="${file_playlist_id["$file"]}"
+
+        if [[ -z "$track_id" ]]; then
+            printf '%s%s|%s|%s%s\n' \
+                "$red" "<missing>" "${file_playlist_id:-<empty>}" "MISSING_ID" "$reset"
+            continue
+        fi
+
+        db_rows="$(sqlite3 "$db" "
+            SELECT COUNT(*)
+            FROM tracks
+            WHERE id = '$(sql_escape "$track_id")';
+        ")"
+
+        case "$db_rows" in
+            0)
+                printf '%s%s|%s|%s%s\n' \
+                    "$red" "$track_id" "${file_playlist_id:-<empty>}" "NOT_IN_DB" "$reset"
+                continue
+                ;;
+            1)
+                IFS='|' read -r db_playlist_id db_artist db_album db_title db_track_number < <(
+                    sqlite3 -separator '|' "$db" "
+                        SELECT
+                            COALESCE(playlist_id, ''),
+                            COALESCE(artist, ''),
+                            COALESCE(album, ''),
+                            COALESCE(title, ''),
+                            COALESCE(track_number, '')
+                        FROM tracks
+                        WHERE id = '$(sql_escape "$track_id")'
+                        LIMIT 1;
+                    "
+                )
+
+                db_data="${db_artist}/${db_album}/${db_track_number}/${db_title}"
+                id_count="${id_counts["$track_id"]:-0}"
+
+                if (( id_count > 1 )); then
+                    printf '%s%s|%s|DUPLICATE_ID_ON_DISK(%s) | %s%s\n' \
+                        "$red" "$track_id" "${file_playlist_id:-<empty>}" \
+                        "$id_count" "$(basename "$file")" "$reset"
+                    add_duplicate_file "$track_id" "${file_playlist_id:-<empty>}" "$file"
+                    continue
+                fi
+
+                if [[ "$file_playlist_id" != "$db_playlist_id" ]]; then
+                    printf '%s%s|%s|DB=%s ; FILE_PLAYLIST_MISMATCH%s\n' \
+                        "$red" "$track_id" "${file_playlist_id:-<empty>}" "$db_data" "$reset"
+                    continue
+                fi
+
+                safe_artist="$(sanitize_filename "$db_artist")"
+                safe_album="$(sanitize_filename "$db_album")"
+                safe_title="$(sanitize_filename "$db_title")"
+
+                expected_path="$parent_dir/$safe_artist/$safe_album/$(printf '%02d - %s.opus' "$db_track_number" "$safe_title")"
+                actual_path="$(realpath "$file")"
+
+                if [[ "$actual_path" != "$expected_path" ]]; then
+                    actual_rel="${actual_path#"$parent_dir/"}"
+                    expected_rel="${expected_path#"$parent_dir/"}"
+
+                    printf '%s%s|%s|PATH_MISMATCH | %s%s\n' \
+                        "$red" "$track_id" "${file_playlist_id:-<empty>}" \
+                        "$actual_rel" "$reset"
+
+                    printf '%s%s|%s|RENAME | %s%s\n' \
+                        "$yellow" "$track_id" "${file_playlist_id:-<empty>}" \
+                        "$expected_rel" "$reset"
+
+                    RENAME_IDS+=("$track_id")
+                    RENAME_PLAYLISTS+=("${file_playlist_id:-<empty>}")
+                    RENAME_ACTUALS+=("$actual_path")
+                    RENAME_EXPECTEDS+=("$expected_path")
+                else
+                    printf '%s%s|%s|%s%s\n' \
+                        "$green" "$track_id" "${file_playlist_id:-<empty>}" "$db_data" "$reset"
+                fi
+                ;;
+            *)
+                printf '%s%s|%s|DB_DUPLICATE_ID(%s)%s\n' \
+                    "$red" "$track_id" "${file_playlist_id:-<empty>}" "$db_rows" "$reset"
+                ;;
+        esac
+    done
+
+    if (( ${#DUP_GROUP_IDS[@]} == 0 && ${#RENAME_IDS[@]} == 0 )); then
+        echo
+        echo "No problems found."
+        pause_for_main_menu
+        return 20
+    fi
+
+    if [[ -t 0 && -t 1 ]]; then
+        local rc=0
+        main_menu || rc=$?
+        if (( rc == 10 )); then
+            return 10
+        fi
+    fi
+
+    return 0
+}
+
+prompt_for_album_dir() {
+    local input
+    local oldpwd
+
+    while true; do
+        echo "Music root: $MUSIC_ROOT"
+
+        oldpwd="$PWD"
+        cd "$MUSIC_ROOT" || return 1
+        read -e -r -p "Enter artist/album dir (relative to ~/Music, or q to quit): " input
+	input="${input//\\ / }"
+	input="${input//\\(/(}"
+	input="${input//\\)/)}"
+
+        cd "$oldpwd" || return 1
+
+        case "$input" in
+            q|Q)
+                return 1
+                ;;
+            "")
+                clear
+                continue
+                ;;
+        esac
+
+        SELECTED_ALBUM_DIR="$MUSIC_ROOT/$input"
+
+        if [[ ! -d "$SELECTED_ALBUM_DIR" ]]; then
+            echo "Directory not found: $SELECTED_ALBUM_DIR"
+            echo
+            continue
+        fi
+
+        return 0
+    done
+}
+
+main() {
+    local db="${1:-$DB_DEFAULT}"
+    local album_dir
+    local rc
+
+    [[ -d "$MUSIC_ROOT" ]] || die "Music root not found: $MUSIC_ROOT"
+    [[ -f "$db" ]] || die "Database not found: $db"
+
+    need_cmd ffprobe
+    need_cmd jq
+    need_cmd sqlite3
+    need_cmd realpath
+
+    clear
+
+    while true; do
+        if ! prompt_for_album_dir; then
+            exit 0
+        fi
+
+        clear
+
+        while true; do
+            rc=0
+            run_audit "$SELECTED_ALBUM_DIR" "$db" || rc=$?
+
+            case "$rc" in
+                10)
+                    continue
+                    ;;
+                20)
+                    break
+                    ;;
+                0)
+                    break
+                    ;;
+                *)
+                    exit "$rc"
+                    ;;
+            esac
+        done
+    done
+}
+
+main "$@"
+</file>
+
+<file path="old-check-opus-tags-vs-db.sh">
+#!/bin/bash
+# DESC: Check opus tag ids and playlist_ids in one album dir against the ytplm database
+# TAGS: bash, sqlite, ffprobe, jq, opus, tags, ytplm, audit, paths, rename
+: << 'DOC'
+Scan all .opus files in a single directory, extract track_id and playlist_id
+from tags, and compare them against the ytplm SQLite database.
+
+Checks:
+  - id exists in DB
+  - playlist_id matches DB
+  - duplicate ids on disk
+  - actual full path matches expected sanitized path derived from DB
+
+Output format:
+  id|playlist_id|db data
+
+Color:
+  green  = match
+  red    = problem
+  yellow = dry-run rename target
+
+Rules:
+  - If an id appears 2 or more times in the scanned directory, every file with
+    that id is red.
+  - In duplicate-id cases, show the actual filename on disk.
+  - Path mismatch compares the real full path to the expected sanitized full path
+    built from DB artist/album/track_number/title using the real ytplm
+    sanitize_filename() from lib/common.sh.
+  - With --dry-run, show proposed rename targets for safe path mismatches.
+
+Usage:
+  check-opus-tags-vs-db.sh /path/to/album
+  check-opus-tags-vs-db.sh --dry-run /path/to/album
+  check-opus-tags-vs-db.sh /path/to/album /path/to/metadata.db
+DOC
+
+set -euo pipefail
+
+source "$HOME/.bin/ytplm/lib/common.sh"
+
+usage() {
+    cat <<EOF
+Usage:
+  $(basename "$0") [--dry-run] /path/to/album [path/to/metadata.db]
+EOF
+}
+
+die() {
+    printf 'Error: %s\n' "$*" >&2
+    exit 1
+}
+
+need_cmd() {
+    command -v "$1" >/dev/null 2>&1 || die "Missing required command: $1"
+}
+
+get_tag_field() {
+    local file="$1"
+    local field="$2"
+
+    ffprobe -v quiet -print_format json -show_streams "$file" |
+        jq -r --arg field "$field" '
+            first(.streams[]? | select(.codec_type=="audio") | .tags[$field]) // ""
+        '
+}
+
+sql_escape() {
+    printf "%s" "$1" | sed "s/'/''/g"
+}
+
+main() {
+    local dry_run=0
+
+    while [[ $# -gt 0 ]]; do
+        case "$1" in
+            --dry-run)
+                dry_run=1
+                shift
+                ;;
+            -h|--help)
+                usage
+                exit 0
+                ;;
+            --)
+                shift
+                break
+                ;;
+            -*)
+                die "Unknown option: $1"
+                ;;
+            *)
+                break
+                ;;
+        esac
+    done
+
+    local album_dir="${1:-}"
+    local db="${2:-$HOME/.bin/ytplm/data/metadata.db}"
+
+    [[ -n "$album_dir" ]] || { usage; exit 1; }
+    [[ -d "$album_dir" ]] || die "Directory not found: $album_dir"
+    [[ -f "$db" ]] || die "Database not found: $db"
+
+    need_cmd ffprobe
+    need_cmd jq
+    need_cmd sqlite3
+    need_cmd realpath
+
+    local total=0
+    local ok=0
+    local missing_id=0
+    local not_in_db=0
+    local duplicate_id_on_disk=0
+    local playlist_mismatch=0
+    local path_mismatch=0
+    local rename_proposals=0
+    local db_duplicate_id=0
+
+    local red green yellow reset
+    if [[ -t 1 ]]; then
+        red=$'\033[31m'
+        green=$'\033[32m'
+        yellow=$'\033[33m'
+        reset=$'\033[0m'
+    else
+        red=""
+        green=""
+        yellow=""
+        reset=""
+    fi
+
+    local album_dir_abs
+    album_dir_abs="$(realpath "$album_dir")"
+
+    local parent_dir
+    parent_dir="$(dirname "$(dirname "$album_dir_abs")")"
+
+    local -a files=()
+    local file
+    while IFS= read -r -d '' file; do
+        files+=("$file")
+    done < <(find "$album_dir_abs" -maxdepth 1 -type f -name '*.opus' -print0 | sort -z)
+
+    ((${#files[@]} > 0)) || die "No .opus files found in: $album_dir"
+
+    declare -A id_counts
+    declare -A file_track_id
+    declare -A file_playlist_id
+
+    local track_id
+    local file_playlist_id
+    local id_count
+
+    for file in "${files[@]}"; do
+        track_id="$(get_tag_field "$file" track_id)"
+        [[ -n "$track_id" ]] || track_id="$(get_tag_field "$file" id)"
+        file_playlist_id="$(get_tag_field "$file" playlist_id)"
+
+        file_track_id["$file"]="$track_id"
+        file_playlist_id["$file"]="$file_playlist_id"
+
+        if [[ -n "$track_id" ]]; then
+            id_counts["$track_id"]=$(( ${id_counts["$track_id"]:-0} + 1 ))
+        fi
+    done
+
+    local db_rows
+    local db_playlist_id
+    local db_artist
+    local db_album
+    local db_title
+    local db_track_number
+    local db_data
+    local safe_artist
+    local safe_album
+    local safe_title
+    local expected_path
+    local actual_path
+    local actual_rel
+    local expected_rel
+
+    for file in "${files[@]}"; do
+        total=$((total + 1))
+
+        track_id="${file_track_id["$file"]}"
+        file_playlist_id="${file_playlist_id["$file"]}"
+
+        if [[ -z "$track_id" ]]; then
+            missing_id=$((missing_id + 1))
+            printf '%s%s|%s|%s%s\n' \
+                "$red" "<missing>" "${file_playlist_id:-<empty>}" "MISSING_ID" "$reset"
+            continue
+        fi
+
+        db_rows="$(sqlite3 "$db" "
+            SELECT COUNT(*)
+            FROM tracks
+            WHERE id = '$(sql_escape "$track_id")';
+        ")"
+
+        case "$db_rows" in
+            0)
+                not_in_db=$((not_in_db + 1))
+                printf '%s%s|%s|%s%s\n' \
+                    "$red" "$track_id" "${file_playlist_id:-<empty>}" "NOT_IN_DB" "$reset"
+                continue
+                ;;
+            1)
+                IFS='|' read -r db_playlist_id db_artist db_album db_title db_track_number < <(
+                    sqlite3 -separator '|' "$db" "
+                        SELECT
+                            COALESCE(playlist_id, ''),
+                            COALESCE(artist, ''),
+                            COALESCE(album, ''),
+                            COALESCE(title, ''),
+                            COALESCE(track_number, '')
+                        FROM tracks
+                        WHERE id = '$(sql_escape "$track_id")'
+                        LIMIT 1;
+                    "
+                )
+
+                db_data="${db_artist}/${db_album}/${db_track_number}/${db_title}"
+                id_count="${id_counts["$track_id"]:-0}"
+
+                if (( id_count > 1 )); then
+                    duplicate_id_on_disk=$((duplicate_id_on_disk + 1))
+                    printf '%s%s|%s|DUPLICATE_ID_ON_DISK(%s) | %s%s\n' \
+                        "$red" "$track_id" "${file_playlist_id:-<empty>}" \
+                        "$id_count" "$(basename "$file")" "$reset"
+                elif [[ "$file_playlist_id" != "$db_playlist_id" ]]; then
+                    playlist_mismatch=$((playlist_mismatch + 1))
+                    printf '%s%s|%s|DB=%s ; FILE_PLAYLIST_MISMATCH%s\n' \
+                        "$red" "$track_id" "${file_playlist_id:-<empty>}" "$db_data" "$reset"
+                else
+                    safe_artist="$(sanitize_filename "$db_artist")"
+                    safe_album="$(sanitize_filename "$db_album")"
+                    safe_title="$(sanitize_filename "$db_title")"
+
+                    expected_path="$parent_dir/$safe_artist/$safe_album/$(printf '%02d - %s.opus' "$db_track_number" "$safe_title")"
+                    actual_path="$(realpath "$file")"
+
+                    if [[ "$actual_path" != "$expected_path" ]]; then
+                        path_mismatch=$((path_mismatch + 1))
+
+                        actual_rel="${actual_path#"$parent_dir/"}"
+                        expected_rel="${expected_path#"$parent_dir/"}"
+
+                        printf '%s%s|%s|PATH_MISMATCH | %s%s\n' \
+                            "$red" "$track_id" "${file_playlist_id:-<empty>}" \
+                            "$actual_rel" "$reset"
+
+                        if (( dry_run == 1 )); then
+                            rename_proposals=$((rename_proposals + 1))
+                            printf '%s%s|%s|RENAME | %s%s\n' \
+                                "$yellow" "$track_id" "${file_playlist_id:-<empty>}" \
+                                "$expected_rel" "$reset"
+                        fi
+                    else
+                        ok=$((ok + 1))
+                        printf '%s%s|%s|%s%s\n' \
+                            "$green" "$track_id" "${file_playlist_id:-<empty>}" "$db_data" "$reset"
+                    fi
+                fi
+                ;;
+            *)
+                db_duplicate_id=$((db_duplicate_id + 1))
+                printf '%s%s|%s|DB_DUPLICATE_ID(%s)%s\n' \
+                    "$red" "$track_id" "${file_playlist_id:-<empty>}" "$db_rows" "$reset"
+                ;;
+        esac
+    done
+
+    echo
+    echo "Directory:              $album_dir_abs"
+    echo "Checked files:          $total"
+    echo "OK:                     $ok"
+    echo "Missing track_id:       $missing_id"
+    echo "Not in DB:              $not_in_db"
+    echo "Duplicate id on disk:   $duplicate_id_on_disk"
+    echo "Playlist mismatch:      $playlist_mismatch"
+    echo "Path mismatch:          $path_mismatch"
+    echo "Rename proposals:       $rename_proposals"
+    echo "DB duplicate ids:       $db_duplicate_id"
+}
+
+main "$@"
+</file>
+
+<file path="problem-albums.queue">
+Badgerino|/home/mrthingfish/Music/Badgerino/Blues Covers
+Tom Waits|/home/mrthingfish/Music/Tom Waits/Orphans Brawlers, Bawlers & Bastards
+Tom Waits|/home/mrthingfish/Music/Tom Waits/Small Change
+Tom Waits|/home/mrthingfish/Music/Tom Waits/Tom Waits Live in Boston at Paradise Theater, 1977
+Tom Waits|/home/mrthingfish/Music/Tom Waits/Blue Valentine
+Tom Waits|/home/mrthingfish/Music/Tom Waits/The Black Rider
+Tom Waits|/home/mrthingfish/Music/Tom Waits/Foreign Affairs
+Pink Floyd|/home/mrthingfish/Music/Pink Floyd/The Dark Side of the Moon
+Pink Floyd|/home/mrthingfish/Music/Pink Floyd/A Momentary Lapse of Reason
+Pink Floyd|/home/mrthingfish/Music/Pink Floyd/Wish You Were Here
+Pink Floyd|/home/mrthingfish/Music/Pink Floyd/Obscured by Clouds
+Pink Floyd|/home/mrthingfish/Music/Pink Floyd/The Wall
+Pink Floyd|/home/mrthingfish/Music/Pink Floyd/Animals
+Pink Floyd|/home/mrthingfish/Music/Pink Floyd/The Endless River
+Pink Floyd|/home/mrthingfish/Music/Pink Floyd/Atom Heart Mother
+Elvis Costello|/home/mrthingfish/Music/Elvis Costello/Spike
+Elvis Costello|/home/mrthingfish/Music/Elvis Costello/Imperial Bedroom
+Elvis Costello|/home/mrthingfish/Music/Elvis Costello/When I Was Cruel
+Bonnie Raitt|/home/mrthingfish/Music/Bonnie Raitt/Home Plate
+Bonnie Raitt|/home/mrthingfish/Music/Bonnie Raitt/Takin' My Time
+Bonnie Raitt|/home/mrthingfish/Music/Bonnie Raitt/Road Tested
+Frank Zappa|/home/mrthingfish/Music/Frank Zappa/Uncle Meat
+Frank Zappa|/home/mrthingfish/Music/Frank Zappa/Ship Arriving Too Late To Save A Drowning Witch
+Frank Zappa|/home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert
+Frank Zappa|/home/mrthingfish/Music/Frank Zappa/Thing-Fish
+Frank Zappa|/home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 1
+Frank Zappa|/home/mrthingfish/Music/Frank Zappa/Cruising With Ruben & The Jets
+Frank Zappa|/home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 5
+Frank Zappa|/home/mrthingfish/Music/Frank Zappa/Guitar
+Frank Zappa|/home/mrthingfish/Music/Frank Zappa/Fillmore East - June 1971
+Frank Zappa|/home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 4
+Frank Zappa|/home/mrthingfish/Music/Frank Zappa/Waka_Wazoo
+Frank Zappa|/home/mrthingfish/Music/Frank Zappa/We're Only In It For The Money
+Frank Zappa|/home/mrthingfish/Music/Frank Zappa/Waka Jawaka
+Frank Zappa|/home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 3
+Jeff Buckley|/home/mrthingfish/Music/Jeff Buckley/Sketches for My Sweetheart The Drunk (Expanded Edition)
+Edie Brickell|/home/mrthingfish/Music/Edie Brickell/Shooting Rubberbands At The Stars
+Skid Row|/home/mrthingfish/Music/Skid Row/Skid Row
+Tom Petty|/home/mrthingfish/Music/Tom Petty/Pack Up The Plantation Live!
+Tom Petty|/home/mrthingfish/Music/Tom Petty/The Live Anthology
+Motorhead|/home/mrthingfish/Music/Motorhead/Motorhead
+Motorhead|/home/mrthingfish/Music/Motorhead/Ace of Spades
+Steely Dan|/home/mrthingfish/Music/Steely Dan/Countdown To Ecstasy
+Rory Gallagher|/home/mrthingfish/Music/Rory Gallagher/Rory Gallagher
+Rory Gallagher|/home/mrthingfish/Music/Rory Gallagher/Irish Tour ‘74
+Ozzy Osbourne|/home/mrthingfish/Music/Ozzy Osbourne/No More Tears (30th Anniversary Expanded Edition)
+Ozzy Osbourne|/home/mrthingfish/Music/Ozzy Osbourne/Blizzard Of Ozz
+Bob Seger|/home/mrthingfish/Music/Bob Seger/Ultimate Hits Rock And Roll Never Forgets
+Prince|/home/mrthingfish/Music/Prince/One Nite Alone... The Aftershow_ It Ain't Over! (Up Late with Prince & The NPG)
+Prince|/home/mrthingfish/Music/Prince/The Hits 2
+Prince|/home/mrthingfish/Music/Prince/The Hits 1
+Prince|/home/mrthingfish/Music/Prince/The Very Best Of Prince
+The Band|/home/mrthingfish/Music/The Band/The Band
+The Band|/home/mrthingfish/Music/The Band/Northern Lights-Southern Cross
+The Band|/home/mrthingfish/Music/The Band/Cahoots
+Pearl Jam|/home/mrthingfish/Music/Pearl Jam/Vitalogy
+Pearl Jam|/home/mrthingfish/Music/Pearl Jam/Vs.
+Pearl Jam|/home/mrthingfish/Music/Pearl Jam/No Code
+Genesis|/home/mrthingfish/Music/Genesis/Abacab
+Marvin Gaye|/home/mrthingfish/Music/Marvin Gaye/The Very Best Of Marvin Gaye
+Marvin Gaye|/home/mrthingfish/Music/Marvin Gaye/Marvin Gaye Live!
+Marvin Gaye|/home/mrthingfish/Music/Marvin Gaye/What's Going On
+Marvin Gaye|/home/mrthingfish/Music/Marvin Gaye/Anthology_ The Best Of Marvin Gaye
+John Lennon|/home/mrthingfish/Music/John Lennon/Rock 'N' Roll
+John Lennon|/home/mrthingfish/Music/John Lennon/Imagine
+John Lennon|/home/mrthingfish/Music/John Lennon/John Lennon in Jazz
+John Lennon|/home/mrthingfish/Music/John Lennon/Sometime In New York City
+John Lennon|/home/mrthingfish/Music/John Lennon/Double Fantasy
+Lou Reed|/home/mrthingfish/Music/Lou Reed/Rock 'n' Roll Animal (Live)
+Willie Nelson|/home/mrthingfish/Music/Willie Nelson/Phases And Stages
+Willie Nelson|/home/mrthingfish/Music/Willie Nelson/Red Headed Stranger
+Willie Nelson|/home/mrthingfish/Music/Willie Nelson/The Early Years
+Willie Nelson|/home/mrthingfish/Music/Willie Nelson/Greatest Hits (& Some That Will Be)
+Willie Nelson|/home/mrthingfish/Music/Willie Nelson/Without A Song
+Willie Nelson|/home/mrthingfish/Music/Willie Nelson/Naked Willie
+Willie Nelson|/home/mrthingfish/Music/Willie Nelson/The Sound In Your Mind
+Neil Young|/home/mrthingfish/Music/Neil Young/Harvest
+The Bluerunners|/home/mrthingfish/Music/The Bluerunners/Various
+Counting Crows|/home/mrthingfish/Music/Counting Crows/Films About Ghosts The Best Of
+Elton John|/home/mrthingfish/Music/Elton John/Goodbye Yellow Brick Road
+Elton John|/home/mrthingfish/Music/Elton John/Blue Moves
+Elton John|/home/mrthingfish/Music/Elton John/Regimental Sgt. Zippo
+Elton John|/home/mrthingfish/Music/Elton John/Tumbleweed Connection
+Elton John|/home/mrthingfish/Music/Elton John/Honky Chateau
+Elton John|/home/mrthingfish/Music/Elton John/Madman Across The Water
+fIREHOSE|/home/mrthingfish/Music/fIREHOSE/Ragin', Full-On
+fIREHOSE|/home/mrthingfish/Music/fIREHOSE/If'n
+Hitsville USA|/home/mrthingfish/Music/Hitsville USA/The Motown Singles Collection Vol. 1
+Violent Femmes|/home/mrthingfish/Music/Violent Femmes/Violent Femmes
+John Coltrane|/home/mrthingfish/Music/John Coltrane/A Love Supreme
+Soundgarden|/home/mrthingfish/Music/Soundgarden/Badmotorfinger
+Rush|/home/mrthingfish/Music/Rush/Exit ... Stage Left
+Rush|/home/mrthingfish/Music/Rush/2112
+Rush|/home/mrthingfish/Music/Rush/Moving Pictures
+Rush|/home/mrthingfish/Music/Rush/Hemispheres
+Howlin' Wolf|/home/mrthingfish/Music/Howlin' Wolf/20th Century Masters_ The Millennium Collection_ The Best Of Howlin' Wolf
+Megadeth|/home/mrthingfish/Music/Megadeth/Peace Sells... But Who's Buying
+Ramones|/home/mrthingfish/Music/Ramones/Rocket to Russia
+Ramones|/home/mrthingfish/Music/Ramones/Ramones
+Van Halen|/home/mrthingfish/Music/Van Halen/Women and Children First
+Van Halen|/home/mrthingfish/Music/Van Halen/For Unlawful Carnal Knowledge
+Van Halen|/home/mrthingfish/Music/Van Halen/Fair Warning
+Yo-Yo Ma|/home/mrthingfish/Music/Yo-Yo Ma/Portrait of Yo-Yo Ma
+Wilco|/home/mrthingfish/Music/Wilco/Yankee Hotel Foxtrot
+Bill Evans Trio|/home/mrthingfish/Music/Bill Evans Trio/Sunday At The Village Vanguard
+The Cure|/home/mrthingfish/Music/The Cure/Pornography
+The Cure|/home/mrthingfish/Music/The Cure/Bloodflowers
+Sex Pistols|/home/mrthingfish/Music/Sex Pistols/Never Mind The Bollocks, Here's The Sex Pistols
+TOOL|/home/mrthingfish/Music/TOOL/Ænima
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Red Rocks Amphitheatre, Morrison, CO 7_8_78
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Live Albums Collection
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Skeletons from the Closet_ The Best of the Grateful Dead
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Dick's Picks Vol. 5_ Oakland Auditorium Arena, Oakland, CA 12_26_79
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Blues for Allah
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Complete Studio Albums Collection
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Blues For Allah
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/To Terrapin_ May 28, 1977 Hartford, CT
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Blues For Allah The Angel's Share
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Wake of the Flood
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Spring 1990 The Other One Sampler
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Hundred Year Hall
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Workingman's Dead_ The Angel's Share
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Veneta, OR 8_27_72_ The Complete Sunshine Daydream Concert
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/From the Mars Hotel
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Download Series Vol. 5_ Hampton Coliseum, Hampton, VA 3_27_88
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/In the Dark
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Dead Set
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Anthem of the Sun
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Dick's Picks Vol. 3_ Hollywood Sportatorium, Pembroke Pines, FL 5_22_77
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Cornell 5_8_77
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Madison Square Garden, New York, NY 3_9_81
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Thankfully Grateful
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Workingman’s Dead
+Waylon Jennings|/home/mrthingfish/Music/Waylon Jennings/Waylon & Willie
+Black Rebel Motorcycle Club|/home/mrthingfish/Music/Black Rebel Motorcycle Club/B.R.M.C.
+Wings|/home/mrthingfish/Music/Wings/Back To The Egg
+Wings|/home/mrthingfish/Music/Wings/Wingspan
+The Beatles|/home/mrthingfish/Music/The Beatles/Anthology 4
+The Beatles|/home/mrthingfish/Music/The Beatles/The Beatles 1967 - 1970
+The Beatles|/home/mrthingfish/Music/The Beatles/Full Albums in Mono
+The Beatles|/home/mrthingfish/Music/The Beatles/The Beatles In Mono
+The Beatles|/home/mrthingfish/Music/The Beatles/Anthology 1
+The Beatles|/home/mrthingfish/Music/The Beatles/Let It Be
+The Beatles|/home/mrthingfish/Music/The Beatles/Abbey Road
+The Beatles|/home/mrthingfish/Music/The Beatles/Mono Masters
+Fugazi|/home/mrthingfish/Music/Fugazi/Live at Tempodrome Berlin Germany 06_28_92_FLS0478
+Dead Kennedys|/home/mrthingfish/Music/Dead Kennedys/Bedtime For Democracy
+Fleetwood Mac|/home/mrthingfish/Music/Fleetwood Mac/Then Play On
+The Black Crowes|/home/mrthingfish/Music/The Black Crowes/Three Snakes And One Charm
+The Soft Machine|/home/mrthingfish/Music/The Soft Machine/The Soft Machine
+The Soft Machine|/home/mrthingfish/Music/The Soft Machine/Volume Two
+The Rolling Stones|/home/mrthingfish/Music/The Rolling Stones/12 X 5
+The Rolling Stones|/home/mrthingfish/Music/The Rolling Stones/Ballads
+The Rolling Stones|/home/mrthingfish/Music/The Rolling Stones/Hot Rocks 1964-1971
+The Rolling Stones|/home/mrthingfish/Music/The Rolling Stones/Bridges To Babylon
+The Rolling Stones|/home/mrthingfish/Music/The Rolling Stones/Forty Licks
+The Rolling Stones|/home/mrthingfish/Music/The Rolling Stones/Hackney Diamonds
+The Rolling Stones|/home/mrthingfish/Music/The Rolling Stones/The Rolling Stones, Now!
+The Rolling Stones|/home/mrthingfish/Music/The Rolling Stones/Honk
+The Rolling Stones|/home/mrthingfish/Music/The Rolling Stones/Between The Buttons
+The Rolling Stones|/home/mrthingfish/Music/The Rolling Stones/Through The Past, Darkly (Big Hits Vol. 2)
+The Rolling Stones|/home/mrthingfish/Music/The Rolling Stones/Flowers
+The Rolling Stones|/home/mrthingfish/Music/The Rolling Stones/Sucking In The Seventies
+The Rolling Stones|/home/mrthingfish/Music/The Rolling Stones/Rock And Roll Circus
+Cello Music|/home/mrthingfish/Music/Cello Music/Cello Music
+The Pretenders|/home/mrthingfish/Music/The Pretenders/Pretenders
+Bryan Adams|/home/mrthingfish/Music/Bryan Adams/Anthology
+Bryan Adams|/home/mrthingfish/Music/Bryan Adams/Classic Pt. II
+Bruce Springsteen|/home/mrthingfish/Music/Bruce Springsteen/Born In The U.S.A.
+Kansas|/home/mrthingfish/Music/Kansas/Leftoverture
+Uncle Tupelo|/home/mrthingfish/Music/Uncle Tupelo/March 16-20, 1992
+</file>
+
+<file path="rebuild-music2.sh">
+#!/bin/bash
+# DESC: Rebuild a clean ~/Music2 tree from files in ~/Music using DB-backed IDs
+# TAGS: bash, sqlite, ffprobe, jq, ytplm, music, rebuild, dedupe, filesystem
+: << 'DOC'
+Walk ~/Music recursively, newest files first, and rebuild a canonical library in
+~/Music2 using the ytplm database as the source of truth.
+
+For each .opus file:
+  - read track_id tag (fallback: id)
+  - if no id tag, leave file in ~/Music
+  - if id not found in DB, leave file in ~/Music
+  - if id found in DB, build canonical target path in ~/Music2:
+      ~/Music2/Artist/Album/NN - Title.opus
+  - if target does not exist, move file there
+  - if target already exists, leave file in ~/Music
+
+This naturally deduplicates by canonical target path. Files that cannot be
+resolved, or that collide with an existing target, remain in ~/Music.
+
+Behavior:
+  - verbose output
+  - newest files first by mtime
+  - no overwrite
+  - uses the real sanitize_filename() from ytplm lib/common.sh
+
+Usage:
+  rebuild-music2.sh
+  rebuild-music2.sh --dry-run
+  rebuild-music2.sh --src ~/Music --dst ~/Music2
+  rebuild-music2.sh --db ~/.bin/ytplm/data/metadata.db
+DOC
+
+set -euo pipefail
+
+source "$HOME/.bin/ytplm/lib/common.sh"
+
+SRC_DIR="$HOME/Music"
+DST_DIR="$HOME/Music2"
+DB="$HOME/.bin/ytplm/data/metadata.db"
+DRY_RUN=0
+LOG_FILE="$HOME/.bin/ytplm/rebuild-music2.log"
+
+usage() {
+    sed -n '/^: << '\''DOC'\''$/,/^DOC$/p' "$0" | sed '1d;$d'
+}
+
+need_cmd() {
+    command -v "$1" >/dev/null 2>&1 || {
+        printf 'Missing command: %s\n' "$1" >&2
+        exit 1
+    }
+}
+
+log() {
+    printf '%s\n' "$*" | tee -a "$LOG_FILE"
+}
+
+sql_escape() {
+    printf "%s" "$1" | sed "s/'/''/g"
+}
+
+get_tag_field() {
+    local file="$1"
+    local field="$2"
+
+    ffprobe -v quiet -print_format json -show_streams "$file" |
+        jq -r --arg field "$field" '
+            first(.streams[]? | select(.codec_type=="audio") | .tags[$field]) // ""
+        '
+}
+
+resolve_track_id() {
+    local file="$1"
+    local id
+
+    id="$(get_tag_field "$file" track_id)"
+    [[ -n "$id" ]] || id="$(get_tag_field "$file" id)"
+    printf '%s\n' "$id"
+}
+
+move_or_report() {
+    local src="$1"
+    local dst="$2"
+
+    if [[ "$DRY_RUN" -eq 1 ]]; then
+        log "[MOVE] $src -> $dst"
+        return 0
+    fi
+
+    mkdir -p -- "$(dirname "$dst")"
+    mv -- "$src" "$dst"
+    log "[MOVE] $src -> $dst"
+}
+
+main() {
+    local file_count=0
+    local moved_count=0
+    local missing_id_count=0
+    local not_in_db_count=0
+    local collision_count=0
+    local error_count=0
+
+    local file
+    local track_id
+    local db_row
+    local track_number
+    local title
+    local artist
+    local album
+    local safe_artist
+    local safe_album
+    local safe_title
+    local target
+
+    while [[ $# -gt 0 ]]; do
+        case "$1" in
+            --dry-run)
+                DRY_RUN=1
+                shift
+                ;;
+            --src)
+                SRC_DIR="${2:?Missing value for --src}"
+                shift 2
+                ;;
+            --dst)
+                DST_DIR="${2:?Missing value for --dst}"
+                shift 2
+                ;;
+            --db)
+                DB="${2:?Missing value for --db}"
+                shift 2
+                ;;
+            -h|--help)
+                usage
+                exit 0
+                ;;
+            *)
+                printf 'Unknown option: %s\n' "$1" >&2
+                exit 1
+                ;;
+        esac
+    done
+
+    need_cmd ffprobe
+    need_cmd jq
+    need_cmd sqlite3
+    need_cmd find
+    need_cmd sort
+    need_cmd realpath
+
+    [[ -d "$SRC_DIR" ]] || { printf 'Source dir not found: %s\n' "$SRC_DIR" >&2; exit 1; }
+    [[ -f "$DB" ]] || { printf 'Database not found: %s\n' "$DB" >&2; exit 1; }
+
+    : > "$LOG_FILE"
+
+    log "[INFO] Source:   $SRC_DIR"
+    log "[INFO] Target:   $DST_DIR"
+    log "[INFO] DB:       $DB"
+    log "[INFO] Log:      $LOG_FILE"
+    [[ "$DRY_RUN" -eq 1 ]] && log "[INFO] Mode:     dry-run" || log "[INFO] Mode:     move"
+    log "[INFO] Starting rebuild..."
+
+    while IFS= read -r -d '' file; do
+        file_count=$((file_count + 1))
+        log "[FILE] $file"
+
+        track_id="$(resolve_track_id "$file")"
+
+        if [[ -z "$track_id" ]]; then
+            missing_id_count=$((missing_id_count + 1))
+            log "  [SKIP] missing id tag"
+            continue
+        fi
+
+        db_row="$(sqlite3 -separator '|' "$DB" "
+            SELECT track_number, title, artist, album
+            FROM tracks
+            WHERE id = '$(sql_escape "$track_id")'
+            LIMIT 1;
+        ")"
+
+        if [[ -z "$db_row" ]]; then
+            not_in_db_count=$((not_in_db_count + 1))
+            log "  [SKIP] id not found in DB: $track_id"
+            continue
+        fi
+
+        IFS='|' read -r track_number title artist album <<< "$db_row"
+
+        if [[ -z "${track_number:-}" || -z "${title:-}" || -z "${artist:-}" || -z "${album:-}" ]]; then
+            error_count=$((error_count + 1))
+            log "  [ERROR] incomplete DB row for id: $track_id"
+            continue
+        fi
+
+        safe_artist="$(sanitize_filename "$artist")"
+        safe_album="$(sanitize_filename "$album")"
+        safe_title="$(sanitize_filename "$title")"
+
+        target="$DST_DIR/$safe_artist/$safe_album/$(printf '%02d - %s.opus' "$track_number" "$safe_title")"
+
+        if [[ -e "$target" ]]; then
+            collision_count=$((collision_count + 1))
+            log "  [SKIP] target exists: $target"
+            continue
+        fi
+
+        if move_or_report "$file" "$target"; then
+            moved_count=$((moved_count + 1))
+        else
+            error_count=$((error_count + 1))
+            log "  [ERROR] failed to move"
+        fi
+    done < <(
+        find "$SRC_DIR" -type f -name '*.opus' -printf '%T@|%p\0' |
+        sort -z -t '|' -k1,1nr |
+        while IFS= read -r -d '' line; do
+            printf '%s\0' "${line#*|}"
+        done
+    )
+
+    log
+    log "[DONE] Rebuild complete."
+    log "[DONE] Scanned:          $file_count"
+    log "[DONE] Moved:            $moved_count"
+    log "[DONE] Missing id:       $missing_id_count"
+    log "[DONE] Not in DB:        $not_in_db_count"
+    log "[DONE] Target exists:    $collision_count"
+    log "[DONE] Errors:           $error_count"
+    log "[DONE] Left in source:   $((missing_id_count + not_in_db_count + collision_count + error_count))"
+}
+
+main "$@"
+</file>
+
+<file path="renameThese.txt">
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/80 - Hotel California (Live at Santa Monica Civic Auditorium, Santa Monica, CA, 7 29 1980) (2018....opus
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/100 - Take It to the Limit (Live at the Millennium Concert, Staples Center, Los Angeles, CA,....opus
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/103 - Dirty Laundry (Live at the Millennium Concert, Staples Center, Los Angeles, CA, 12 31 1999)....opus
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/82 - I Can't Tell You Why (Live at Santa Monica Civic Auditorium, Santa Monica, CA, 7 28 1980) (2018....opus
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/99 - Ol' 55 (Live at the Millennium Concert, Staples Center, Los Angeles, CA, 12 31 1999) (2018....opus
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/86 - Seven Bridges Road (Live at Santa Monica Civic Auditorium, Santa Monica, CA, 7 28 1980) (2018....opus
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/81 - Heartache Tonight (Live at Santa Monica Civic Auditorium, Santa Monica, CA, 7 27 1980) (2018....opus
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/93 - Life in the Fast Lane (Live at Santa Monica Civic Auditorium, Santa Monica, CA, 7 27 1980)....opus
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/104 - Funk #49 (Live at the Millennium Concert, Staples Center, Los Angeles, CA, 12 31 1999) (2018....opus
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/98 - Please Come Home for Christmas (Live at the Millennium Concert, Staples Center, Los Angeles,....opus
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/97 - Peaceful Easy Feeling (Live at the Millennium Concert, Staples Center, Los Angeles, CA,....opus
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/102 - Funky New Year (Live at the Millennium Concert, Staples Center, Los Angeles, CA, 12 31 1999)....opus
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/96 - Victim of Love (Live at the Millennium Concert, Staples Center, Los Angeles, CA, 12 31 1999)....opus
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/95 - Hotel California (Live at the Millennium Concert, Staples Center, Los Angeles, CA, 12 31 1999)....opus
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/85 - Life's Been Good (Live at Santa Monica Civic Auditorium, Santa Monica, CA, 7 29 1980) (2018....opus
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/101 - Those Shoes (Live at the Millennium Concert, Staples Center, Los Angeles, CA, 12 31 1999) (2018....opus
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/105 - All She Wants to Do Is Dance (Live at the Millennium Concert, Staples Center, Los Angeles, CA,....opus
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/106 - The Best of My Love (Live at the Millennium Concert, Staples Center, Los Angeles, CA,....opus
+[RENAME] /home/mrthingfish/Music/Tom Waits/Small Change/03 - Jitterbug Boy (Sharing A Curbstone With Chuck E. Weiss, Robert Marchese, Paul Body and The Mug....opus
+[RENAME] /home/mrthingfish/Music/ZZ Top/Fandango!/03 - Backdoor Medley_ Backdoor Love Affair _ Mellow Down Easy _ Backdoor Love Affair No. 2 _ Long....opus
+[RENAME] /home/mrthingfish/Music/Suicidal Tendencies/Suicidal Tendencies/09 - I Saw Your Mommy....opus
+[RENAME] /home/mrthingfish/Music/Pink Floyd/The Piper at the Gates of Dawn/05 - Pow R. Toc. H..opus
+[RENAME] /home/mrthingfish/Music/Pink Floyd/Ummagumma/10 - Several Species Of Small Furry Animals Gathered Together In A Cave And Grooving With A Pict....opus
+[RENAME] /home/mrthingfish/Music/Pink Floyd/Obscured by Clouds/04 - The Gold It's in the....opus
+[RENAME] /home/mrthingfish/Music/Elvis Costello/Spike/01 - ... This Town....opus
+[RENAME] /home/mrthingfish/Music/Elvis Costello/When I Was Cruel/08 - Dust 2 ....opus
+[RENAME] /home/mrthingfish/Music/Frank Zappa/Uncle Meat/31 - King Kong (Live On A Flat Bed Diesel In The Middle Of A Race Track At A Miami Pop Festival.......opus
+[RENAME] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 1/14 - Don't Eat the Yellow Snow_Nanook Rubs It_St. Alphonzo's Pancake Breakfast_Father....opus
+[RENAME] /home/mrthingfish/Music/Frank Zappa/Cruising With Ruben & The Jets/11 - No. No. No..opus
+[RENAME] /home/mrthingfish/Music/Frank Zappa/Waka_Wazoo/24 - Winterland '72 Opening and Band Introductions (Live At Winterland Ballroom, San Francisco -....opus
+[RENAME] /home/mrthingfish/Music/Jane's Addiction/Ritual De Lo Habitual/07 - Then She Did....opus
+[RENAME] /home/mrthingfish/Music/Jeff Buckley/Sketches for My Sweetheart The Drunk (Expanded Edition)/16 - Back In N.Y.C..opus
+[RENAME] /home/mrthingfish/Music/Edie Brickell/Shooting Rubberbands At The Stars/02 - Little Miss S..opus
+[RENAME] /home/mrthingfish/Music/The Breeders/Last Splash/11 - S.O.S..opus
+[RENAME] /home/mrthingfish/Music/Ozzy Osbourne/Diary Of A Madman/07 - S.A.T.O..opus
+[RENAME] /home/mrthingfish/Music/Ozzy Osbourne/No More Tears (30th Anniversary Expanded Edition)/10 - A.V.H..opus
+[RENAME] /home/mrthingfish/Music/Prince/One Nite Alone... The Aftershow_ It Ain't Over! (Up Late with Prince & The NPG)/03 - Medley_ Just Friends (Sunny) _ If You Want Me to Stay (Live from One Nite Alone Tour... The....opus
+[RENAME] /home/mrthingfish/Music/Prince/The Hits 2/14 - Sexy M.F..opus
+[RENAME] /home/mrthingfish/Music/Prince/The Hits 1/14 - Alphabet St..opus
+[RENAME] /home/mrthingfish/Music/Prince/The Very Best Of Prince/12 - Alphabet St..opus
+[RENAME] /home/mrthingfish/Music/Motley Crue/Girls, Girls, Girls/07 - All In The Name Of....opus
+[RENAME] /home/mrthingfish/Music/Elton John/Blue Moves/01 - Your Starter For....opus
+[RENAME] /home/mrthingfish/Music/fIREHOSE/If'n/08 - For The Singer Of R.E.M..opus
+[RENAME] /home/mrthingfish/Music/Minutemen/Double Nickels on the Dime/21 - Take 5, D..opus
+[RENAME] /home/mrthingfish/Music/John Coltrane/A Love Supreme/02 - A Love Supreme, Pt. II -  Resolution.opus
+[RENAME] /home/mrthingfish/Music/Rush/Moving Pictures/25 - Working Man _ Cygnus X-1 Book II_ Hemispheres - Armageddon_ The Battle Of Heart And Mind _....opus
+[RENAME] /home/mrthingfish/Music/Ramones/Ramones/59 - I Don't Wanna Walk Around with You (Live at the Roxy, Hollywood, CA, 8_12_76) (Set 1) (2016....opus
+[RENAME] /home/mrthingfish/Music/Ramones/Ramones/60 - Today Your Love, Tomorrow the World (Live at the Roxy, Hollywood, CA 8_12_76) (Set 1) (2016....opus
+[RENAME] /home/mrthingfish/Music/Wilco/Yankee Hotel Foxtrot/05 - Jesus, Etc..opus
+[RENAME] /home/mrthingfish/Music/The Cure/Bloodflowers/06 - There Is No If....opus
+[RENAME] /home/mrthingfish/Music/Sex Pistols/Never Mind The Bollocks, Here's The Sex Pistols/08 - Anarchy in the U.K..opus
+[RENAME] /home/mrthingfish/Music/TOOL/Ænima/03 - H..opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/09 - The Music Never Stopped (Live at the Great American Music Hall, San Francisco, CA 8_13_75)....opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/Live Albums Collection/41 - Smokestack Lightnin' (Live at the Fillmore East in New York City, NY February 13, 1970) (2001....opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/Live Albums Collection/39 - Wake up Little Susie (Live at the Fillmore East in New York City, NY February 13, 1970) (2001....opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/Live Albums Collection/18 - Not Fade Away _ Goin' down the Road Feeling Bad (Live at Manhattan Center, New York, NY, April....opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/Live Albums Collection/38 - I've Been All Around This World (Live at Fillmore East, New York City, NY February 14, 1970)....opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/Complete Studio Albums Collection/10 - That's It for the Other One_ Cryptical Envelopment _ Quadlibet for Tender Feet _ The Faster We....opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/Blues For Allah/10 - Franklin's Tower (Live at Great American Music Hall, San Francisco, CA, Soundcheck_Rehearsal,....opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/Blues For Allah/15 - Crazy Fingers (Live at Great American Music Hall, San Francisco, CA, Soundcheck_Rehearsal,....opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/Blues For Allah/13 - Franklin's Tower (Reprise) [Live at Great American Music Hall, San Francisco, CA,....opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/Blues For Allah/11 - Help on the Way ᐳ (Reprise) [Live at Great American Music Hall, San Francisco, CA,....opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/Blues For Allah/08 - Help on the Way ᐳ (Live at Great American Music Hall, San Francisco, CA, Soundcheck_Rehearsal,....opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/Blues For Allah/20 - Stronger Than Dirt (Or Milkin' the Turkey) [Reprise] [Live at Kezar Stadium, San Francisco, CA,....opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/Blues For Allah/12 - Slipknot! (Reprise) [Live at Great American Music Hall, San Francisco, CA,....opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/Blues For Allah/14 - King Solomon's Marbles (Live at Great American Music Hall, San Francisco, CA,....opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/Blues For Allah/16 - Sage and Spirit (Live at Great American Music Hall, San Francisco, CA, Soundcheck_Rehearsal,....opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/Anthem of the Sun/01 - That's It for the Other One_ Cryptical Envelopment _ Quadlibet for Tender Feet _ The Faster We....opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/Thankfully Grateful/12 - Stuck Inside of Mobile with the Memphis Blues Again (Live at Hampton Coliseum, Hampton, VA,....opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/Thankfully Grateful/15 - Weather Report Suite_ Prelude _ Pt. 1_Pt. 2 (Let It Grow) (Live at Boston Music Hall, November....opus
+[RENAME] /home/mrthingfish/Music/The Beatles/Let It Be/41 - Medley I’m Ready (aka Rocker) Save The Last Dance For Me Don’t Let Me Down (1969 Glyn....opus
+[RENAME] /home/mrthingfish/Music/The Beatles/Abbey Road/38 - The Long One (Comprising of ‘You Never Give Me Your Money’, ’Sun King’ ’Mean Mr....opus
+[RENAME] /home/mrthingfish/Music/The Beatles/Mono Masters/26 - The Beatles _ Sgt  Pepper's Lonely Hearts Club Band (Mono) Instrumental (Take 1).opus
+[RENAME] /home/mrthingfish/Music/Dead Kennedys/Bedtime For Democracy/20 - D.M.S.O..opus
+[RENAME] /home/mrthingfish/Music/Misfits/Collection/16 - Earth A.D..opus
+[RENAME] /home/mrthingfish/Music/Misfits/Earth A.D. Die, Die My Darling/01 - Earth A.D..opus
+[RENAME] /home/mrthingfish/Music/Cello Music/Cello Music/26 - Forgotten Fairy Tales, Op. 4, No. 1_ Sung Outside a Prince's Door (Arr. for Cello & Piano by....opus
+[RENAME] /home/mrthingfish/Music/Cello Music/Cello Music/07 - 6 Songs, Op. 4 (Transcr. D. Müller-Schott for Cello & Piano) _ No. 1, Den forældreløse.....opus
+[RENAME] /home/mrthingfish/Music/Cello Music/Cello Music/25 - Dvořák_ 4 Romantic Pieces, Op. 75, B. 150 - I. Allegro moderato (Arr. Soltani For Solo Cello....opus
+[RENAME] /home/mrthingfish/Music/Bruce Springsteen/Born In The U.S.A./01 - Born in the U.S.A..opus
+[RENAME] /home/mrthingfish/Music/Kansas/Leftoverture/08 - Magnum Opus Father Padilla Meets the Perfect Gnat Howling at the Moon Man Overboard ....opus
+</file>
+
+<file path="scan-problem-albums.sh">
+#!/bin/bash
+# DESC: Scan ~/Music once and write album dirs with problems to a queue file
+# TAGS: bash, sqlite, ffprobe, jq, ytplm, audit, queue
+
+set -euo pipefail
+
+source "$HOME/.bin/ytplm/lib/common.sh"
+
+MUSIC_ROOT="$HOME/Music"
+DB="${1:-$HOME/.bin/ytplm/data/metadata.db}"
+QUEUE_FILE="${2:-$HOME/.bin/ytplm/problem-albums.queue}"
+
+need_cmd() {
+    command -v "$1" >/dev/null || {
+        echo "Missing command: $1" >&2
+        exit 1
+    }
+}
+
+get_tag() {
+    local file="$1"
+    local key="$2"
+
+    ffprobe -v quiet -print_format json -show_streams "$file" |
+        jq -r --arg k "$key" '
+            first(.streams[]? | select(.codec_type=="audio") | .tags[$k]) // ""
+        '
+}
+
+sql_escape() {
+    printf "%s" "$1" | sed "s/'/''/g"
+}
+
+album_has_problems() {
+    local dir="$1"
+    local parent_dir
+    local file
+    local id
+    local playlist_id
+    local db_rows
+    local db_playlist_id
+    local db_artist
+    local db_album
+    local db_title
+    local db_track_number
+    local safe_artist
+    local safe_album
+    local safe_title
+    local expected_path
+    local actual_path
+
+    declare -A id_counts=()
+
+    parent_dir="$(dirname "$(dirname "$(realpath "$dir")")")"
+
+    while IFS= read -r -d '' file; do
+        id="$(get_tag "$file" track_id)"
+        [[ -n "$id" ]] || id="$(get_tag "$file" id)"
+
+        if [[ -z "$id" ]]; then
+            return 0
+        fi
+
+        id_counts["$id"]=$(( ${id_counts["$id"]:-0} + 1 ))
+    done < <(find "$dir" -maxdepth 1 -type f -name '*.opus' -print0)
+
+    for id in "${!id_counts[@]}"; do
+        if (( id_counts["$id"] > 1 )); then
+            return 0
+        fi
+    done
+
+    while IFS= read -r -d '' file; do
+        id="$(get_tag "$file" track_id)"
+        [[ -n "$id" ]] || id="$(get_tag "$file" id)"
+        playlist_id="$(get_tag "$file" playlist_id)"
+
+        [[ -n "$id" ]] || return 0
+
+        db_rows="$(sqlite3 "$DB" "
+            SELECT COUNT(*)
+            FROM tracks
+            WHERE id = '$(sql_escape "$id")';
+        ")"
+
+        case "$db_rows" in
+            0) return 0 ;;
+            1)
+                IFS='|' read -r db_playlist_id db_artist db_album db_title db_track_number < <(
+                    sqlite3 -separator '|' "$DB" "
+                        SELECT
+                            COALESCE(playlist_id, ''),
+                            COALESCE(artist, ''),
+                            COALESCE(album, ''),
+                            COALESCE(title, ''),
+                            COALESCE(track_number, '')
+                        FROM tracks
+                        WHERE id = '$(sql_escape "$id")'
+                        LIMIT 1;
+                    "
+                )
+
+                if [[ "$playlist_id" != "$db_playlist_id" ]]; then
+                    return 0
+                fi
+
+                safe_artist="$(sanitize_filename "$db_artist")"
+                safe_album="$(sanitize_filename "$db_album")"
+                safe_title="$(sanitize_filename "$db_title")"
+
+                expected_path="$parent_dir/$safe_artist/$safe_album/$(printf '%02d - %s.opus' "$db_track_number" "$safe_title")"
+                actual_path="$(realpath "$file")"
+
+                if [[ "$actual_path" != "$expected_path" ]]; then
+                    return 0
+                fi
+                ;;
+            *)
+                return 0
+                ;;
+        esac
+    done < <(find "$dir" -maxdepth 1 -type f -name '*.opus' -print0)
+
+    return 1
+}
+
+main() {
+    echo "[INFO] Music root: $MUSIC_ROOT"
+    echo "[INFO] Database:   $DB"
+    echo "[INFO] Queue file: $QUEUE_FILE"
+    echo "[INFO] Starting scan..."
+
+    local artist_dir
+    local album_dir
+    local artist_name
+    local count=0
+
+    need_cmd ffprobe
+    need_cmd jq
+    need_cmd sqlite3
+    [[ -d "$MUSIC_ROOT" ]] || { echo "Music root not found: $MUSIC_ROOT" >&2; exit 1; }
+    [[ -f "$DB" ]] || { echo "Database not found: $DB" >&2; exit 1; }
+
+    : > "$QUEUE_FILE"
+
+    while IFS= read -r -d '' artist_dir; do
+        artist_name="$(basename "$artist_dir")"
+        echo "[ARTIST] $artist_name"
+
+
+        while IFS= read -r -d '' album_dir; do
+            echo "  [CHECK] $(basename "$album_dir")"
+
+            if find "$album_dir" -maxdepth 1 -type f -name '*.opus' | grep -q .; then
+                if album_has_problems "$album_dir"; then
+                    printf '%s|%s\n' "$artist_name" "$(realpath "$album_dir")" >> "$QUEUE_FILE"
+                    echo "  [PROBLEM] $(basename "$album_dir")"
+
+                    count=$((count + 1))
+                fi
+            fi
+        done < <(find "$artist_dir" -mindepth 1 -maxdepth 1 -type d -print0)
+
+    done < <(find "$MUSIC_ROOT" -mindepth 1 -maxdepth 1 -type d -print0)
+
+    echo "[DONE] Wrote $count problem album(s) to:"
+    echo "  $QUEUE_FILE"
+}
+
+main "$@"
+</file>
+
+<file path="test.txt">
+playlist_id                                title                                                        playlist_count  raw_track_rows  missing_count
+-----------------------------------------  -----------------------------------------------------------  --------------  --------------  -------------
+OLAK5uy_lScsDKDTMLRU739uuA1pVp1MYCQP94PI4  Album - Anthology                                            36              8               28           
+OLAK5uy_k6DQIzfcQ94K-SZ2nlQicUOafxFeTCRaQ  Album - The Endless River                                    18              0               18           
+OLAK5uy_kzeFzqprHkQM8-VhF8ZfdnXbXa90yoyvM  Album - Nothing's Shocking                                   11              6               5            
+OLAK5uy_l0Nk0p9e2YptXqZz0MeGG13yGijONsKyk  Album - Legacy                                               116             112             4            
+PLLIRtkuwE0TseYzsI4N-AEwNokkIx9jFy         Bryan Adams - “Classic Pt. II” (Full Album)                  53              49              4            
+OLAK5uy_lhNc2Lur7AwLhM-PTQ3D5dCECGz4mhT8Q  Album - Star Time                                            71              68              3            
+OLAK5uy_nEbMw9FToP5riZ-fOhZbRnG8NnFgZFBP8  Album - Honk (Deluxe)                                        47              45              2            
+OLAK5uy_k5TQ1P3EgIgG3ZA0Qqjr2-YKhoV3Awkks  Album - John Lennon in Jazz (A Jazz Tribute to John Lennon)  17              15              2            
+OLAK5uy_lIzq3mtJrIEo2RsGP8sJ6AXWYZBXsd84k  Album - Pretenders II                                        12              10              2            
+OLAK5uy_ms4gaa32_AAiAZZNr0t8mekuDtkaHq6q4  Album - The Bottom Line 1979 (live)                          12              10              2            
+OLAK5uy_m6Eb8Tmj_vCs0Gl3_-4IQiSAyVyWRFBU8  Album - 30 Greatest Hits                                     30              29              1            
+OLAK5uy_k3eeaTNdPpwG8mFKNSNhNhX4RNAa-55nc  Album - Danzig                                               10              9               1            
+OLAK5uy_lETvxzRtORYQtaEiNU3qfsWcprSps9_Ec  Album - Down Every Road 1962-1994                            100             99              1            
+OLAK5uy_nx4LqjNrBbNQF86kPPO2VMw_mGgg9oF9c  Album - Moontan (Remastered & Expanded)                      21              20              1            
+OLAK5uy_mPOpG9nPewSF2Lwni-YSc8UX7dkERtzT0  Album - No Depression                                        19              18              1            
+OLAK5uy_n9WUTB_4OQrdWpYLJE6XEWZi9UswQjD7E  Album - Plastic Surgery Disasters/In God We Trust, Inc.      22              21              1            
+OLAK5uy_mT4_wj5w5pfWHUCiv3sW_vGWaIydqurM4  Album - Portrait of Yo-Yo Ma                                 13              12              1            
+OLAK5uy_mghP0aAiAdau-mMijnbWpGx8upiisA39c  Album - Static Age                                           17              16              1            
+OLAK5uy_mnQmwmdTbuQRCxN6NpUB9VNJl9B1ZEJ6c  Album - The Very Best Of Marvin Gaye                         22              21              1
+</file>
+
+<file path="menu">
+#!/usr/bin/env bash
+# THIS IS A TEST
+# DESC: Main menu for ytplm
+# TAGS: bash, menu, ytplm
+
+set -euo pipefail
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+cd "$SCRIPT_DIR"
+
+source "lib/config.sh"
+source "lib/bootstrap.sh"
+source "lib/common.sh"
+
+ensure_environment || exit $?
+
+declare -a MENU_ORDER=()
+declare -A MENU_LABELS=()
+declare -A MENU_FUNCS=()
+
+register_menu_item() {
+    local key="$1"
+    local label="$2"
+    local func="$3"
+
+    MENU_ORDER+=("$key")
+    MENU_LABELS["$key"]="$label"
+    MENU_FUNCS["$key"]="$func"
+}
+
+count_available_playlists() {
+    awk '
+        /^[[:space:]]*$/ { next }
+        /^[[:space:]]*#/ { next }
+        { count++ }
+        END { print count + 0 }
+    ' "$PLAYLIST_FILE" 2>/dev/null
+}
+
+has_metadata_inconsistencies() {
+    sqlite3 "$DB" "
+        SELECT 1
+        FROM tracks
+        WHERE artist IS NOT NULL
+          AND artist != ''
+          AND album IS NOT NULL
+          AND album != ''
+        GROUP BY playlist_id
+        HAVING COUNT(DISTINCT artist) > 1
+            OR COUNT(DISTINCT album) > 1
+        LIMIT 1;
+    "
+}
+
+build_menu() {
+    MENU_ORDER=()
+    MENU_LABELS=()
+    MENU_FUNCS=()
+
+    register_menu_item "1" "Fetch and update playlist metadata" "run_fetch_metadata"
+
+    if [[ "$(has_metadata_inconsistencies)" == "1" ]]; then
+        register_menu_item "2" "Normalize playlist artist/album metadata (inconsistencies found)" "run_normalize"
+    else
+        register_menu_item "2" "Normalize playlist artist/album metadata" "run_normalize"
+    fi
+
+    register_menu_item "3" "Download tracks with metadata tagging" "run_download"
+    register_menu_item "4" "Fetch metadata, then download ready playlists" "run_fetch_and_download_ready"
+}
+
+show_main_menu() {
+    local key
+    local label
+
+    build_menu
+
+    echo -e "${CYAN}=== YouTube Music Playlist Manager ===${RESET}"
+
+    for key in "${MENU_ORDER[@]}"; do
+        label="${MENU_LABELS[$key]}"
+
+        if [[ "$key" == "2" && "$label" == *"(inconsistencies found)"* ]]; then
+            echo -e "${RED}${key}) ${label}${RESET}"
+        else
+            echo -e "${GREEN}${key})${RESET} ${label}"
+        fi
+    done
+
+    echo -e "${GREEN}0)${RESET} Exit"
+    echo
+}
+
+run_fetch_metadata() {
+	clear
+    local playlist_count
+
+    echo -e "${CYAN}=== Fetch and Update Playlist Metadata ===${RESET}"
+    echo
+
+    playlist_count="$(count_available_playlists)"
+
+    if [[ "$playlist_count" -eq 0 ]]; then
+        echo -e "${RED}No available playlists${RESET}"
+        echo
+        return 0
+    fi
+
+    ./get-metadata.sh -f "$PLAYLIST_FILE"
+    echo
+    return 0
+}
+
+run_normalize() {
+	clear
+    ./normalize.sh
+    echo
+    return 0
+}
+
+run_download() {
+	clear
+    echo -e "${CYAN}=== Download Tracks ===${RESET}"
+    echo
+    ./download.sh
+    echo
+    return 0
+}
+
+run_fetch_and_download_ready() {
+	clear
+    local playlist_count
+    local metadata_status=0
+
+    echo -e "${CYAN}=== Fetch Metadata and Download Ready Playlists ===${RESET}"
+    echo
+
+    playlist_count="$(count_available_playlists)"
+
+    if [[ "$playlist_count" -eq 0 ]]; then
+        echo -e "${RED}No available playlists${RESET}"
+        echo
+        return 0
+    fi
+
+    if ./get-metadata.sh -f "$PLAYLIST_FILE"; then
+        metadata_status=0
+    else
+        metadata_status=$?
+    fi
+
+    echo
+
+    if [[ "$metadata_status" -ne 0 ]]; then
+        echo -e "${RED}Metadata fetch failed. Skipping download step.${RESET}"
+        echo
+        return 0
+    fi
+
+    ./download.sh --all
+    echo
+    return 0
+}
+
+dispatch_menu_choice() {
+    local choice="$1"
+    local func="${MENU_FUNCS[$choice]:-}"
+
+    if [[ -n "$func" ]]; then
+        "$func"
+        return 0
+    fi
+
+    return 1
+}
+
+main() {
+    local option
+
+    while true; do
+        show_main_menu
+        read -rp "Choose an option: " option
+
+        case "$option" in
+            0|q|"")
+                echo -e "${YELLOW}Exiting...${RESET}"
+                break
+                ;;
+        esac
+
+        if ! dispatch_menu_choice "$option"; then
+            echo -e "${RED}Invalid option.${RESET}"
+            sleep 1
+        fi
+    done
+}
+
+main "$@"
+</file>
+
+</files>
+```
+
+## File: data/bkp/normalization-rules.tsv.bkp
+```
+playlist_id|library_artist|library_album
+PLAu_Y6V7IbIcZ-aQrckrjC67t77ekI--P|Bluerunners|Bluerunners
+OLAK5uy_k4ftkHx5Gd7uZ1m3m-Tb16LKiwsuJ-4pY|The Black Crowes|Happiness Bastards
+OLAK5uy_k5TQ1P3EgIgG3ZA0Qqjr2-YKhoV3Awkks|John Lennon|John Lennon in Jazz
+OLAK5uy_k6n1I9dhpaX5o1BVQwc_4RrWj4AdJjpgM|John Lennon|Sometime In New York City
+OLAK5uy_kD_T0zCQRM413uCb9grK6kzRLWq3E5hOs|Prince|The Hits 2
+OLAK5uy_kIvQvfpDjY0m9CFceIIVq90my_i-UlJW4|Tom Petty And The Heartbreakers|Pack Up The Plantation: Live!
+OLAK5uy_kMYUf67KBKajdfVs1yLtSmN1ZpKo-hPFQ|Bonnie Raitt|Road Tested
+OLAK5uy_kQdrECE-ozwNQzDlLQT2vsgVQp8DfHElE|Miles Davis|Kind Of Blue
+OLAK5uy_kZooKkh-Lb77Hy3yzX0D9xz9JkFkpNbME|Motown|Hitsville USA
+OLAK5uy_ksQwLFsgGKre9GMXQSDVz5g2nyduEwvOQ|Ozzy Osbourne|No More Tears (30th Anniversary Expanded Edition)
+OLAK5uy_kbNnLNPcv2u6DieeCum5qb3V-SdGKfSgo|The Rolling Stones|Hackney Diamonds
+OLAK5uy_kdrB_rMjfQs5GPH6ZJW-ZypUd3MAuEhHk|Willie Nelson|Greatest Hits (& Some That Will Be)
+OLAK5uy_kjYlAtRb2Qw6zw9PRXoZJH6I1O-lqy6v0|Black Flag|The First Four Years
+OLAK5uy_kjarqu6U5bZTMfN9Ujv7NWddOVxMdUBqE|Black Flag|My War
+OLAK5uy_kkt1I7Hk5rLiRSWPSVyKi9cIBup9VFG4Q|David Allan Coe|The Essential David Allan Coe
+OLAK5uy_klevBMgxMePyY1P8DscOlTkWIa7gUf1mc|The Black Crowes|Warpaint
+OLAK5uy_kmOhQd3NCpXY4Grg7QK_3SZSaVjyx1ZHA|Elton John|Tumbleweed Connection
+OLAK5uy_kmSk6_uxmKKhJEPXwx9Js7V8h6DOsfQfY|Motorhead|Motorhead
+OLAK5uy_kpLyJAg74RdANHwB2VZBzGQf5nUlaxFFY|Black Flag|Slip It In
+OLAK5uy_ksDoX0IMBEvkV82BosJpfbkdugjWd7MkE|Elvis Costello|North
+OLAK5uy_kt9c4Zzw5ATPgd37LvPJkONkYL-QQBAIk|Minutemen|Double Nickels on the Dime
+OLAK5uy_kvvMQ2mdkMKoxl7osF-x0rqPfpZg058pg|The Pretenders|Pretenders
+OLAK5uy_kzO4h4S6E5iMeJltMnIufj5WLzYh3YM6Q|Badgerino|Psychedelic Blues Covers
+OLAK5uy_l5TVNATbFQoCOdE83BGKxsmNR1v6-iOug|John Mellencamp|Scarecrow
+OLAK5uy_l6Q4-PMK3jpIi4sVx11CsdzIdoDSvtgUg|Edie Brickell|Hunter and the Dog Star
+OLAK5uy_l8lPd6dtzAJOZAgYGRRH0E-Gpw2lzb554|Minutemen|What Makes a Man Start Fires
+```
+
+## File: data/errors.txt
+```
+wal
+```
+
+## File: data/normalization-rules.tsv
+```
+playlist_id|artist|album
+PLAu_Y6V7IbIcZ-aQrckrjC67t77ekI--P|bluerunners|bluerunners
+PLvpYo_2ILJrwu5ccBynJ-umjVwgqi-Oqa|metallica|and justice for jason
+PLLqHvCY0wW0s34Ksj3fTwdwVzZFKovWZ8|the beatles|full albums in mono
+PLuRfAMqRDX-ZQjRZ-r1gv2W58NLVetThF|the beatles|mono masters
+PLuRfAMqRDX-a4i_gYKLPPScfhyW7E4ROC|the beatles|the beatles in mono
+OLAK5uy_nlKGiuSIRlQ6FG-uqLMlYk3rPC5HIt8yw|WingS|WinGsPan
+```
+
+## File: data/playlist-genres.txt
+```
+OLAK5uy_k0gfN9Dv56gM2tqobucrSw5DWY2zeszl0|
+OLAK5uy_k0iZf7vsCq1vMLTR2oGYjKBHGh7nH9Eis|progressive rock
+OLAK5uy_k0N28ttgCjdEqyy02W7h0v1Kg78hs9AnM|60s
+OLAK5uy_k0_Xh7KGER1bueFffcZA9oFpWI6FA_cws|
+OLAK5uy_k29gB0WNbYN6jXzabBljTBqVb4LWB7CI8|
+OLAK5uy_k2Af-xmTCmUcdqgfwkim_7Qqz4OHVVVpA|country
+OLAK5uy_k2IGS4v_Qk0BMwu803Ar8dgC9IRr1eEXc|heavy metal
+OLAK5uy_k2xMJGlq0qobYSxMFIh0en3VKJJXp3k3g|heavy metal
+OLAK5uy_k3CV9Z9Nd0AXjXHYVU2cYpGpG6EReiHAY|progressive rock
+OLAK5uy_k3EChYtrHBdpK08w_ub-xkk7RhJtdTDds|heavy metal
+OLAK5uy_k3eeaTNdPpwG8mFKNSNhNhX4RNAa-55nc|heavy metal
+OLAK5uy_k3ZTak5Mcvdtxq02BCxN3v4z2Fgp0Ij_Q|soul
+OLAK5uy_k426cnT4CG8q80oaphmtIwHQTKqv6wvbo|rock
+OLAK5uy_k4bwalTX-iwYNPWLioyZOjLFtfoSu2nv8|rock
+OLAK5uy_k4ftkHx5Gd7uZ1m3m-Tb16LKiwsuJ-4pY|
+OLAK5uy_k5pf3m3GdhpBee1jeIwh5_IjLE_poqeCA|
+OLAK5uy_k5pzN9U-lJgenxRhwP0y-Cwmy_esolnzk|hard rock
+OLAK5uy_k5TQ1P3EgIgG3ZA0Qqjr2-YKhoV3Awkks|
+OLAK5uy_k6DHdfZd_y-IM51r33fR9xL7pL1x6MuEo|rock
+OLAK5uy_k6DQIzfcQ94K-SZ2nlQicUOafxFeTCRaQ|progressive rock
+OLAK5uy_k6n1I9dhpaX5o1BVQwc_4RrWj4AdJjpgM|
+OLAK5uy_k6n1I9dhpaX5o1BVQwc_4RrWj4AdJjpgM|john lennon
+OLAK5uy_k6xkcPFZlo0JEPkumMjojUL6KoCMho3N4|zappa
+OLAK5uy_k6XYxSwB24rwY5ekZAUMedS7bXeQK72KE|70s
+OLAK5uy_k7EoPeNS9DwvuEyj3xXEH2OF-Alibn9fI|thrash metal
+OLAK5uy_k7nNzka5c9hg6tmtQSxe1QmdSlDRj6Y4E|
+OLAK5uy_k7ylnJx506ySWdZ2r0r2JYbffwVYVSvEo|country
+OLAK5uy_k83LnktoK-oaQTewclmEpN03Vmpb_TKhc|
+OLAK5uy_k8cDZerhuv_CHXLnWwmMropbtgUvLuQNs|1975
+OLAK5uy_k9_2x-CvYa00OAdQzOaWttiyMlA_QOxqk|hard rock
+OLAK5uy_k9b5_yJ08Vt8sVR4YXCd2TDWW5yIFk00o|rock
+OLAK5uy_k9RN8DufONinhbetlKhqXoZ_6lFpEz-NA|soul
+OLAK5uy_k9ysaCFUMMFKLKOT4AYanElpK3GLR4SO0|classic rock
+OLAK5uy_k9-ZhyB92Te_8yKPw6kgz4pxv_I2I6sDI|new wave
+OLAK5uy_kagQ05SsQ8MQpJzCyOmmcwSzpALCf_86M|rock
+OLAK5uy_kaoQovbvTr-LX0doHI5bl6keF5Nd81E-Y|
+OLAK5uy_kb4Anb5fee1qsOp0pHkIoN2-XsQmHcj3M|art rock
+OLAK5uy_kBeH46xYcGZhofOtWQG2Ug_ZWLPkz5mqw|hard rock
+OLAK5uy_kBn3RHxq1iHLF0cuGjuqoVhRlLpaIY3Zc|classic rock
+OLAK5uy_kbNnLNPcv2u6DieeCum5qb3V-SdGKfSgo|
+OLAK5uy_kbNnLNPcv2u6DieeCum5qb3V-SdGKfSgo|blues rock
+OLAK5uy_k_bRIGv5-r_sxDmmTu-JnivN-aXCn1nRg|cover
+OLAK5uy_kbVNzIsyqha_GSv8CYOCIuCIZltV5Apr4|1978
+OLAK5uy_kCFyTpqoxRbaqe3JJ4CMERagtAmGMyORI|rock
+OLAK5uy_kchEQX6Umfz-ZQ0F16uzfHWhBTiyFHSek|reggae
+OLAK5uy_kCoHT5U0FINFd64LT0o2BDbipda1fPYtE|classic rock
+OLAK5uy_kcqLxDCEFuUX9_Rvh5jurfs1yh2yp7T7c|blues rock
+OLAK5uy_kcVOKl6kTpD0O9IxnRB9V9oj6NXsXpcS0|ycdtosa
+OLAK5uy_kD0zJnWpTI9OmMe1cbVjJR01QZQhbIQwI|southern rock
+OLAK5uy_kD-jD_AcErp3xrD4-fwRblxx5k0fjl4v8|alternative rock
+OLAK5uy_kdrB_rMjfQs5GPH6ZJW-ZypUd3MAuEhHk|
+OLAK5uy_kdrB_rMjfQs5GPH6ZJW-ZypUd3MAuEhHk|country
+OLAK5uy_kD_T0zCQRM413uCb9grK6kzRLWq3E5hOs|
+OLAK5uy_kD_T0zCQRM413uCb9grK6kzRLWq3E5hOs|funk
+OLAK5uy_kdzBDJnZy4Utd2MEVjtYHBtGvZXia3x1A|blues rock
+OLAK5uy_kEq35sdv03UabwLVcLRHHksbFoQrT79mE|rock
+OLAK5uy_keqT6PR9wJuSmtrD12vtr_4MaZLMEjAIw|classic rock
+OLAK5uy_keVPaeBfSVyA7L-XV1_jwbxUBXV18asV4|classic rock
+OLAK5uy_keWoQUGetv5n5E7f2Zrg36XPMeLcKNXl4|punk
+OLAK5uy_keYKTqaf5aK0b524biizplBP9B0LdXWu0|hard rock
+OLAK5uy_kF1tSkfCPi6KlOPP3zFX_lmtyYljh-UI4|19731221
+OLAK5uy_kf6RHys1xNrhy9Ml2mC0inmh7aKs5IF1Y|
+OLAK5uy_kFPkBcUCUuulw0SizfN76f4nWpT9-rC9Y|hard rock
+OLAK5uy_kfU_RqNLVWT34nLv5siYiOpR_WdnD0-2E|covers
+OLAK5uy_kFWZs2ZO2r9ziIQGQro8UcbbXntwKKeXM|alternative rock
+OLAK5uy_kg1KzZektfalMGXrqJ9JHjWGnLlZw26uk|hard rock
+OLAK5uy_kgBdKqHRKIY5H955PK3vHldkf-7jDoaGM|rock
+OLAK5uy_kgCtUHo22K1suEgDIhU1HV2PSY80UKztY|soul
+OLAK5uy_kgToHv9eG73Qpdj-KS2zxytdSjJgKuOAg|2013
+OLAK5uy_kGtT0ha1q6Wkw6d6r9zKr1DRoJBP43cDY|80s
+OLAK5uy_kHEoXoGzDlGV8yfCBV5LZWQ8NTixajnvA|alt-country
+OLAK5uy_kHqKBd_z4X-Q9hLeX-Xzd1Juhqf2WqyVM|funk
+OLAK5uy_khrjVieGs3OZAo9feb5vAcV_yNnmtEzIQ|folk
+OLAK5uy_khSutEqk2ajAqCnJXjh7hIlzDqZTy_Br8|70s
+OLAK5uy_khWlApljMD_HuqnXTnQ85P4fGeUYMfZwo|classic rock
+OLAK5uy_khXK7KbblH9w8Zo5Zvwo3fofDH4AOAPSo|1992
+OLAK5uy_khXl-cDz4iVmOZ_TrVPV7YSi2rznVM2zE|soundtrack
+OLAK5uy_khyHk48SgDrcWCvu_KGFWZowUKf5lMOLY|glam rock
+OLAK5uy_ki0_erVsB4F7PQxgU3cls0dNSeRXocjCc|country
+OLAK5uy_kI3Tm2L8DXgnJ2qmvEoDOgONoMSlPzYTs|80s
+OLAK5uy_ki4CcAmh2YmIwFlnkkQbci4hgeNjbCTc8|country
+OLAK5uy_kIbOox9RytA3KmYwpZarSqqMuCBBBPoPI|hard rock
+OLAK5uy_kiHew0Nj9ww0dsaBdvymKukKGnXS59-_w|blues rock
+OLAK5uy_kImXj3ZAx51xGZkDg0ckBkOSGDteudxBk|christmas
+OLAK5uy_kIvQvfpDjY0m9CFceIIVq90my_i-UlJW4|
+OLAK5uy_kIvQvfpDjY0m9CFceIIVq90my_i-UlJW4|classic rock
+OLAK5uy_kIwnt2yUlsWb01S_iB_z9Gt_96tnut7Kw|
+OLAK5uy_kiyNpybro_snrUqF4hQ6dU0Q4NjHphkRw|christmas
+OLAK5uy_kIzCuwkECvcJgM0awvX4ACzkt3EvPydqI|progressive rock
+OLAK5uy_kjarqu6U5bZTMfN9Ujv7NWddOVxMdUBqE|
+OLAK5uy_kJEfOW8A1Js3Jy5R1csK6JlzqJZ5y9Zbg|hard rock
+OLAK5uy_kjYlAtRb2Qw6zw9PRXoZJH6I1O-lqy6v0|
+OLAK5uy_kJzHkEWEyBRGneZbEMRuwyid5M6fsyG-M|classic rock
+OLAK5uy_kk2yyO0of3EkFtWNquTeyXQm1Anugk0uQ|punk
+OLAK5uy_kKb13NwE5i0J04VZnfJIwmwgqG1rIBIg8|jazz
+OLAK5uy_kKg6HBIxhrZ7W9OGaMoAFREGLXOuxYVC8|
+OLAK5uy_kKI9nyjBB-K98YGh4IBnhbUG1QgBt8Obk|alternative
+OLAK5uy_kKisVJMcbhLEgrDw4ixoyr3lwB0-YBu9M|best new reissues
+OLAK5uy_kKQiQsogza8hCBmXmMr1pXBkZG9b9KaaY|rock
+OLAK5uy_kkt1I7Hk5rLiRSWPSVyKi9cIBup9VFG4Q|
+OLAK5uy_kkt1I7Hk5rLiRSWPSVyKi9cIBup9VFG4Q|country
+OLAK5uy_kKzmiwGsUH5BhqqgOfHDefQWiixN1q2EQ|progressive metal
+OLAK5uy_klevBMgxMePyY1P8DscOlTkWIa7gUf1mc|
+OLAK5uy_kLlK1R7ZFo96xsoRYAim3DyZDdG5faGmE|pop
+OLAK5uy_kLphbZs1ntyeiWP1sxka8yixfN7d2pDc8|
+OLAK5uy_klU9jB4SMO5SqEyFazPAVbDek2j0JVQxY|progressive rock
+OLAK5uy_kLVt5ClEGoKSgwu-sfPJ10dHCgZg9Eh10|1969
+OLAK5uy_klxWDedbSRqgjGzYYSvyq3KdHY1wbTt_U|glam rock
+OLAK5uy_km0pQRQlIvL23JQi4ytajSxs-mXdvXLO8|classic rock
+OLAK5uy_kMHNxLGpo4NxdhX6syKMEIDM0SmiR_cmo|blues
+OLAK5uy_kMIyGpXvjXzolKe-l03jBEYeAsJSpq7cw|progressive rock
+OLAK5uy_kMn5xWxiCoNjKCFgYZeNVvzbdTRPu3QEk|
+OLAK5uy_kmOhQd3NCpXY4Grg7QK_3SZSaVjyx1ZHA|
+OLAK5uy_kmOhQd3NCpXY4Grg7QK_3SZSaVjyx1ZHA|elton john
+OLAK5uy_kmOkE8sVdkfkKd_rDGwtK5EEXiCiPMF9o|classic rock
+OLAK5uy_kmSk6_uxmKKhJEPXwx9Js7V8h6DOsfQfY|
+OLAK5uy_kmszdTaX5IPeJbLbV5qUN4LB4OCZRBXY8|punk
+OLAK5uy_kMyT0K6BvbRzpwuy59YBLdvshPJyeJhBY|rock
+OLAK5uy_kMYUf67KBKajdfVs1yLtSmN1ZpKo-hPFQ|
+OLAK5uy_kMYUf67KBKajdfVs1yLtSmN1ZpKo-hPFQ|blues rock
+OLAK5uy_kN7LnIV4Cx6m2fby70GIDF1eZjyzxCBfQ|classic rock
+OLAK5uy_knAeAwrGnA2jt-8rQdTItV6mpnB3ytyKg|
+OLAK5uy_kNANFuHzr_3bZH3S5aXxOT4X1ouKnjY4k|classic rock
+OLAK5uy_kndOdg7qYSgwaz6fSrAD_V19pIFY1IhnM|thrash metal
+OLAK5uy_kN_eOO1v_gvMqxxN3hEVl3cG9Ky7TkBkc|country
+OLAK5uy_kNgILgPamHVtH6ViimWURgA-xQWaSL3_4|progressive metal
+OLAK5uy_kNH5_0dq0SINuzQFBDRKoCCcO0aTcGxoo|rock
+OLAK5uy_knhaXYOzWbFWvs5LMj3gJBy1mYNoCDkHE|
+OLAK5uy_knIlPHJfSPB1IRisWphNq07FHLukcLOCg|rock
+OLAK5uy_knL2ghZiZSi7x3MmQXj7ztT9xIRhVNYnU|grunge
+OLAK5uy_kNvKgLcw0FDc5Z8PeUjY1nm79v_8UmsH4|grunge
+OLAK5uy_kOE9ITaROONkCzsqNfQvzQ42-aB9BDfdw|
+OLAK5uy_kojS0C3l6gUvDaGXWmRH8_lYvIyfvVk_M|post-punk
+OLAK5uy_kOr4-fO2SdJ2W-SbK2fJ2qz_JK97XMm3g|grunge
+OLAK5uy_kozaitB4Phd0USTgxXmXUOljGh5_oiKEQ|
+OLAK5uy_kPj-T7Je8Gi6II4NvNq4LFmhDJhKObVy8|hard rock
+OLAK5uy_kpKwA3SP20ORU9oBNyG_rETXhgpjpblHs|
+OLAK5uy_kpLyJAg74RdANHwB2VZBzGQf5nUlaxFFY|
+OLAK5uy_kQdrECE-ozwNQzDlLQT2vsgVQp8DfHElE|
+OLAK5uy_kQdrECE-ozwNQzDlLQT2vsgVQp8DfHElE|jazz
+OLAK5uy_kQDTosvXUaAbu4fxXkkfWx_rOsNg6iR9E|blues rock
+OLAK5uy_kqF9F8pTNDZKZ6Rhz9I0eEiVwr0QjWPSw|progressive rock
+OLAK5uy_kQXpKyItmIHaMppZYVYwQf93kWTKRBJsU|new wave
+OLAK5uy_kQY8qgFIwQj7c88qgCIRgPF0JcjlGuFHE|1980
+OLAK5uy_krtGKMzfNPdEtbDNnmpyWttAMXSRpDtAQ|
+OLAK5uy_ks6Tmwa2Nu9V4Oie7s9F90-Lw4hYx2oXE|blues
+OLAK5uy_ksDoX0IMBEvkV82BosJpfbkdugjWd7MkE|
+OLAK5uy_ksDoX0IMBEvkV82BosJpfbkdugjWd7MkE|opelmelange
+OLAK5uy_kSgM5dzdvSBrY6kD9dx396t1ms08HvpM8|progressive rock
+OLAK5uy_ksQwLFsgGKre9GMXQSDVz5g2nyduEwvOQ|
+OLAK5uy_ksQwLFsgGKre9GMXQSDVz5g2nyduEwvOQ|heavy metal
+OLAK5uy_ksTfZWvyak68vBorwY-4_7WAGEuIkt92I|
+OLAK5uy_kSxA3IV3xpP1jCo4iNFKPLcaA8trAJGf0|60s
+OLAK5uy_ksxDdqa18SAotMAInqbvsE4Z4sPS_bDE8|1965
+OLAK5uy_kT4WsarfRaytnvA8aSj-Wq-JtcFN8JQyc|jazz
+OLAK5uy_kt69CfsTXgg1Bh61F-wdL0pdyMeeMAhcM|soul
+OLAK5uy_kt9c4Zzw5ATPgd37LvPJkONkYL-QQBAIk|
+OLAK5uy_kucQtk6X-_IdJ8vF0ABF5AchcM45K9efw|classic rock
+OLAK5uy_kUEc5xIdhqaiYLksdRtedB-6fSCxN06RQ|female vocalists
+OLAK5uy_kUIbl1Rp9UVmAqjoB7kZ85SWA61C-2rFs|progressive rock
+OLAK5uy_kunInnOpcKECWIBQGB0Qj6ZjquxDvfckg|
+OLAK5uy_kupcx3348L6ZzmZ-iYWTxog8RAoE0HR3A|classic rock
+OLAK5uy_kUskD6rnSs7KST66vOiWShLIJFamUB6ao|rock
+OLAK5uy_kuW7_dQz4fQv7e3wvQhsjbhYQIl2aF_NM|blues
+OLAK5uy_kv0B7MbmcuYOCQNPPhFwldndq7lEzN8wM|jazz
+OLAK5uy_kV46z21hKQdr-gQuUi-a3fA8BEfKmV61o|jazz rock
+OLAK5uy_kv4BkqFGrloB1NmhcGZMqyr2xp8RcSEB4|stoner rock
+OLAK5uy_kV93Y4QRzNYIFVNo83unlOX0U6T-Ux96k|country
+OLAK5uy_kVH4y-mWuX0UlJi2rQXDPxVHCee_eaA-k|female vocalists
+OLAK5uy_kvpUWhdcqiofjNmwnO7bfVlGDCcfsPGD4|
+OLAK5uy_kvvMQ2mdkMKoxl7osF-x0rqPfpZg058pg|
+OLAK5uy_kvvMQ2mdkMKoxl7osF-x0rqPfpZg058pg|new wave
+OLAK5uy_kW6F6fOt6wx-2JEBS20wvIUvjj6I2T0Mw|punk
+OLAK5uy_kw8rDAlIt5yGYp_bQlG1TLeD1NdePx9lo|hard rock
+OLAK5uy_kwHm7IYsHPYkH7jgJx6nx0NSvHLUybCVA|britpop
+OLAK5uy_kWOD5SIti5T9SnlycbgjbscENvJdsx2G0|female vocalists
+OLAK5uy_kwsC8S1zlLwYatugOScASIq458rEzS41Y|progressive rock
+OLAK5uy_kxBXANIDGPDv0b8ksyn1dDXn4aW1rWrdU|rock
+OLAK5uy_kxIFMg46LgPgPliGiTfn1Cjueb9yevHcI|60s
+OLAK5uy_kxk_lSv8ZOf-eZeqp627XdaEIOozc34Ec|60s
+OLAK5uy_kXqhyDIzuZJ9AL1FOjZk6gIE4o9ML5yeM|rock
+OLAK5uy_kY0DJKFka21mSIJrfWtTsErTnNeYvK8rA|heavy metal
+OLAK5uy_kYAAiz3XE0ss55bgZ9d1v5Tzqr6vvyRVo|heavy metal
+OLAK5uy_ky-ihvTuvMxTWOsW_ICT6ZQQgqU62NrTA|grunge
+OLAK5uy_kYMuqmwf_9mUwTm_gq41qnVr6lehi8W3o|
+OLAK5uy_kynAU1oQ9BgUqD1N9TujSDfcwA_s_dfK0|psychedelic rock
+OLAK5uy_kYu4TXksHDwoN11ncCodJM_gw-nqtmwn0|ycdtosa
+OLAK5uy_kz0J7csz9OTpLf6xN7qvsSZiSU9KcH1Xc|rock
+OLAK5uy_kZ6OR6OP9f1CdUy6GYkV9iYApnxr3eoGA|ambient
+OLAK5uy_kzeFzqprHkQM8-VhF8ZfdnXbXa90yoyvM|alternative rock
+OLAK5uy_kzJn69CejR-_vwm7mYt-QSzxeyiR-X0pI|classic rock
+OLAK5uy_kzkAUUUf7oxsCGOOMmfxMzBUTbUG0jIf0|alt-country
+OLAK5uy_kZLU0R3GFbJ1_87WIRSDYUu93L3ZViBu4|rock
+OLAK5uy_kzO4h4S6E5iMeJltMnIufj5WLzYh3YM6Q|
+OLAK5uy_kzOf9h56AtPeb02WftExUrxLWwc2LGlmo|jazz fusion
+OLAK5uy_kZooKkh-Lb77Hy3yzX0D9xz9JkFkpNbME|
+OLAK5uy_kZooKkh-Lb77Hy3yzX0D9xz9JkFkpNbME|the contours
+OLAK5uy_kZSE_SIuIp2MM6gf6p4ybazfLlqKX9vkE|experimental
+OLAK5uy_l0Nk0p9e2YptXqZz0MeGG13yGijONsKyk|classic rock
+OLAK5uy_l1NsSbjWZJTpuuRUctsKKd56vxOENrXMI|
+OLAK5uy_l2Pn2Sj5gbWaJ6TLOvZB8m4bBqSWajwAE|
+OLAK5uy_l33lV-pSSSn7IHoVBPYrblCO9mLI5ICVc|grunge
+OLAK5uy_l36dm0tsMgF_IV0ML8GjhSiX2GgglsA2E|hard rock
+OLAK5uy_l3Iw5bEiF8yqp47G59JlDBiSoanRALAXU|
+OLAK5uy_l3yCl4IOFKJ4vpj2jl6_gL3gZQOJPVP3w|rock
+OLAK5uy_l4hf_VRlD_teeL0xTUaH5gcf_0c_KO2oI|funk
+OLAK5uy_l5TVNATbFQoCOdE83BGKxsmNR1v6-iOug|
+OLAK5uy_l5TVNATbFQoCOdE83BGKxsmNR1v6-iOug|rock
+OLAK5uy_l5wUff32bitKYLH3DySXAjJ1D0G0lnJt4|latin
+OLAK5uy_l67o4oCkkTkhemg_cyZskVVv0XyOjZOIo|female vocalists
+OLAK5uy_l6a4oOu9fMEduILEcZIPv4P9l5D3gWTHo|hard rock
+OLAK5uy_l6J0IYQQ9zTbh_teJb7GYlx9T1nUKIyro|progressive rock
+OLAK5uy_l6Q4-PMK3jpIi4sVx11CsdzIdoDSvtgUg|
+OLAK5uy_l6qkzXKoUosWEzwpoEMk5MXszeG5z8hgw|psychedelic rock
+OLAK5uy_l8-G6hpZizryG-0_cSw-OpM31xeK-ZE9E|country
+OLAK5uy_l8lPd6dtzAJOZAgYGRRH0E-Gpw2lzb554|
+OLAK5uy_l8RKJfva67-Mch_gbOW4L-44g-S23UfZk|grunge
+OLAK5uy_l8vqOyheJ7cTWMxaOOPGBnceUaGRTIsgo|thrash metal
+OLAK5uy_l917qR4IwrYiDXKrLOYFgy6xm3sucOMTw|classic rock
+OLAK5uy_l91ZsrgK4Gvn-mXCity7SjLGWtHChZtB4|rock
+OLAK5uy_l9CRP7Wu2dQJNkSnGhKnikYwHwKLI3JO8|
+OLAK5uy_l9CRP7Wu2dQJNkSnGhKnikYwHwKLI3JO8|80s
+OLAK5uy_lA0kWh6Mkkj3mZhzV0vJ429vsjwmBzF_Y|progressive metal
+OLAK5uy_la3SlVKmeEMaTaSjkA1gZMjf1I3cF2x5o|80s
+OLAK5uy_lA8BT2pGn1uyL21AF_m2kxz17tsGcjZWI|blues
+OLAK5uy_lAAvxX4j9gsleHYGMauqu9NJETwiYR0FM|2003
+OLAK5uy_lAdyeErsKKmnJbxjrZW58jvVgKIt34HfE|tdhassociation
+OLAK5uy_lAfntKnDoESPIyOlo06thePfhfE8YrBf4|grunge
+OLAK5uy_lAhJ7nZt6ne3Tw3eG_y36X1xZLb--5N0g|classic rock
+OLAK5uy_lamQx0oSRDVKz7lLbwieBeBFGFEnXaKBk|
+OLAK5uy_lAmxF4_3NcwdErQCVL4lrhBwBa6Srzcdc|progressive rock
+OLAK5uy_lAsfq9CsdKxYHgIPuTQtyIZw_r38prpWs|progressive rock
+OLAK5uy_laTrfJPzy17ZokLNIuq7U79bhIK_OJdho|ambient
+OLAK5uy_lB37BzkW5_zrKhhazQmrn5J4JlPqA2Ckk|1987
+OLAK5uy_lb7YNh-cPHZnacF4gw_iVI29IZ01yv_3Y|
+OLAK5uy_lb7YNh-cPHZnacF4gw_iVI29IZ01yv_3Y|bossa nova
+OLAK5uy_lBeJPOZTQP5v0jK0KMSecV28c9l2-Pllk|grunge
+OLAK5uy_lBEUTh4nphUo59M4wD5jKtaXdMVZJJbxE|90s
+OLAK5uy_lbOpMMxw8R_c4rEUx7dUhselux-958NXg|classic rock
+OLAK5uy_lbp-A5S0NszcJ-lXiTsvfESsTKB6QVGEk|punk rock
+OLAK5uy_lBQbb9yRPtpLV0hp3QRHNiix0hbIvWGZI|1969
+OLAK5uy_l_b-W_ss_19Cy7L9BrZuv1vS0VUzhFlaU|
+OLAK5uy_l_b-W_ss_19Cy7L9BrZuv1vS0VUzhFlaU|jazz
+OLAK5uy_lc4VneYj0pzEUYrnPkpdiPDbD7jQGFG7Q|jazz
+OLAK5uy_lcb4s6uwVFUB_CPNlVu-M3wxmFuplfBko|psychedelic
+OLAK5uy_lce6EsjUS8c1l0Lv24KJeShZAuedk2wLs|1971
+OLAK5uy_lchEgkncI75rpPCNrHUxQJjgWVNB6Hexk|progressive rock
+OLAK5uy_lCL51K1he4XOlvJhf05I7CsrKKCZC238I|blues
+OLAK5uy_lcQR3_itj5ZqeRVJZiu-nqsAiVIyFQohg|progressive rock
+OLAK5uy_lcRPsPJruuPI2QUPNt6KoZ2ysrw9-L0lQ|punk
+OLAK5uy_lcTQbpl9wVGiCbRr__zXJQHqfDxsnm8IY|
+OLAK5uy_lD82hRPMacmRgwRiSljvVgZw-P4Ez7jos|classic rock
+OLAK5uy_lD9aKPLSGbivafRkBTGuqtERj2WrvhGH0|hard rock
+OLAK5uy_lDIdg0kspPl6L88QlehbvbhzMZB271SB4|classic rock
+OLAK5uy_ldqEXpWZkYIGfg4_vlL78qv2TuM2oa3sE|female vocalists
+OLAK5uy_ldvHbidgqbR8SNN-42YNz_yKq8gH2PQBg|
+OLAK5uy_lDXihQ1ZDYmlnvs3D6x9AV1V8IDC9g0pw|jazz
+OLAK5uy_lE2vdhO71rMV1lGNwnJD_Br-Z4RgMHzSI|grunge
+OLAK5uy_lE7-JRyPmUGss_n6K0X4vTpuF3Y1_BcLs|
+OLAK5uy_le901nudKAXeQsFl1S0Ao__k3e6rJaTlM|90s
+OLAK5uy_lEcRIwq2vQLbidjVJZI4K55-gL5-2hbJU|classic rock
+OLAK5uy_lEGkWxxgrk8oHUdle0vsjftOeOaibz4II|classic rock
+OLAK5uy_lEic7T301tolf9gWls_wVksT2MnZwYa4I|hard rock
+OLAK5uy_lETvxzRtORYQtaEiNU3qfsWcprSps9_Ec|
+OLAK5uy_lETvxzRtORYQtaEiNU3qfsWcprSps9_Ec|country
+OLAK5uy_levUP6rl1i5LQcG6TIbmfRsdPHdinQCLg|1980
+OLAK5uy_lE_VZ01BqJlt8AjBt7aaVbi7uPtVBL0dw|progressive rock
+OLAK5uy_lezVVTcABENkQUiMQqjrNovZm9maCf1n4|classic rock
+OLAK5uy_lf1dDNiso7Z7_aFBnzLypi481Ew6Wcf5I|
+OLAK5uy_lf1dDNiso7Z7_aFBnzLypi481Ew6Wcf5I|classic rock
+OLAK5uy_lf6Eb8sAbRopI_EWnIh7I905bB3h0Odlo|blues
+OLAK5uy_lf6jsYkBOcfA6eAzNNIr2PeQv0Cns519A|alternative rock
+OLAK5uy_lfBlhBZMlaqZCHE5LR-kEo7kIrB4QWCDw|hard rock
+OLAK5uy_lfC3cHIX2Cb4h0ojH22sTDeco9Hk4ZQdA|progressive rock
+OLAK5uy_lfVRToLvBOLorv3R_263WYMjBqWoL-4rg|
+OLAK5uy_lfVRToLvBOLorv3R_263WYMjBqWoL-4rg|progressive rock
+OLAK5uy_lGjuUDlcgnQ6YMs3P4nbQy4MqtGr3LzDs|rock
+OLAK5uy_lgK_Z_5aPuvfxssCNpKXW21tArjmS3q54|
+OLAK5uy_lGPZ2U6HO3yeFVijxu0OMzTK86JJtLB_M|cover
+OLAK5uy_lGQF0wFfqfFkG_sTpOeJR9cSwJIo_JOx8|classic rock
+OLAK5uy_lguFPkmP1bxxgSInS827JFq-54s-4VHUY|funk
+OLAK5uy_l-gXxtv23EojUteRu5Zq1rKW3InI_bwsU|heavy metal
+OLAK5uy_lH02vaYSQ5Btcp3GmLRNSK9tLxLjnrJNo|punk rock
+OLAK5uy_lH0hZKqa1s1pYxXMYLXy3-pk0fUFxIKVw|classic rock
+OLAK5uy_lH7-LfX5qh7TLysyHa1PxKi4NKv_WWyHk|70s
+OLAK5uy_lH7_UaJMlA1zETQnq3f1p19c0al_3yZU0|rock
+OLAK5uy_lhNc2Lur7AwLhM-PTQ3D5dCECGz4mhT8Q|
+OLAK5uy_lhNc2Lur7AwLhM-PTQ3D5dCECGz4mhT8Q|funk
+OLAK5uy_lHVr3Qxigj9TgO9hsVpdeYcI7-3-Prolc|1989
+OLAK5uy_lIdiyHN99MznMXy7PD28Yub_C-AeqikgU|ambient
+OLAK5uy_l_IHkBqod_I10ymISr_mroAz-T1rsfrsw|
+OLAK5uy_liIUyODUpn1meTUJ8JwepV794sC9_fElA|blues rock
+OLAK5uy_lIJAOiLu1-OmqZNjhO-QYRSibwfy1Tf3Q|horror punk
+OLAK5uy_lIkvxmpOVkHEt5IlaDlShYkRqfSntWw1I|1975
+OLAK5uy_lInVpvsoll6f0Bv4hyPsFZvtyVuc0MpS8|80s
+OLAK5uy_lirCIxLpU2odTVLZ_Sbo1wZaeu5IStivs|60s
+OLAK5uy_lIzq3mtJrIEo2RsGP8sJ6AXWYZBXsd84k|
+OLAK5uy_lj0iLHllpVY5axRBiuKkszeujAbG3UyWs|1973
+OLAK5uy_l-J6CgA2O1fdVDIXe4y3hteWVf3sGDtYQ|alternative
+OLAK5uy_ljbg-mrFL6J5XqfRQT06ResYBaXoX9QE8|classic rock
+OLAK5uy_ljCzkwI83r25upN0GqTnL0pSlKu5V7Es8|hard rock
+OLAK5uy_lJFAGYu5-AQI-uuo933xfsw242oiR2Efo|progressive rock
+OLAK5uy_lJ-FMxRxV5G3qhTT1Rw4-pKqcPvUXWj_Y|hard rock
+OLAK5uy_ljJ9e8laC6hHvDqhrTntFN-kacTFI-4P4|classic rock
+OLAK5uy_lJJQQKb6i5-emYEUz_R5bxQIuJmatmWSA|sxsw 2005
+OLAK5uy_ljl53ju7Xl5VoVDML8q_28J0NksjH6C9c|2002
+OLAK5uy_lJlBwY8J0ezSODyk5eXLUlq8wCBVGybD4|rock
+OLAK5uy_lJp4-HEvm5DBTHbHvuvv_VnVVqHT_8ViE|post-hardcore
+OLAK5uy_lJPNT-pOYasXKUdduvjasSLhVuKto_y9k|hard rock
+OLAK5uy_lJQ5mueGhfIGCVdWGk90CtIfEo_GQur_k|
+OLAK5uy_ljtk3jjt7WY-6UkPj2nqHaYXDmfSS7uEc|
+OLAK5uy_ljZLZszpotMuJ2oE67NKmwDWfMhAV6doI|ws2010 - 20
+OLAK5uy_lK1VEsK7WlNeAG_DFg8vvy-nCTIVExwU0|hard rock
+OLAK5uy_lK6mwRDxEm4umV4pTR3UIA_KD-K59kKsk|post-hardcore
+OLAK5uy_lkbTKmuRx_xHJne6K_g4trmA2NKXjaolQ|punk
+OLAK5uy_lkEGq1lsQg1cRzbu2RAsmTjlEbzziNMMI|
+OLAK5uy_lkEGq1lsQg1cRzbu2RAsmTjlEbzziNMMI|funk
+OLAK5uy_lkwlTkDVA4fPcHdY3bxJuwDuWYdWnLjsk|classic rock
+OLAK5uy_ll4_yn_BiBk6WohOyHRGvbKHTB9PMGuqA|country
+OLAK5uy_lldHrTGSmfmbacfgcFp5y2IVFUyI3CIec|
+OLAK5uy_lldHrTGSmfmbacfgcFp5y2IVFUyI3CIec|rock
+OLAK5uy_lLDKLjo4mYbk4-Aq05aVqwOLjX9N58C_k|psychedelic rock
+OLAK5uy_llFar0uV6rAoFc_RR3bptsvLdX-8TgxkM|
+OLAK5uy_lLTN5rDT7EE5e7FuJEtkum7V-y4ATo3mM|alternative metal
+OLAK5uy_llWTZwXAMnKFMwtPVFY7p92sgt-Bo3A74|
+OLAK5uy_lm7bPUx7Wirsops8aszD6KiKzl9k1ufQ0|progressive rock
+OLAK5uy_lmNLfFyYSZQ8Zu9pB9pjQNOfalhR-XwVo|rock
+OLAK5uy_lMRxP2OM9jM0x51e4N_nvzJXoWwV5jAjM|hard rock
+OLAK5uy_lmvSrMjpO_Z1gjlBm7XT-KeVu7HZ1EgjE|southern rock
+OLAK5uy_lmxDI1DRsYsCZFN5bulenXV8bRfN_GZTU|punk
+OLAK5uy_lNi80v38Iox3CDpOpQlcN1VaoJTfhrRNg|
+OLAK5uy_lNi80v38Iox3CDpOpQlcN1VaoJTfhrRNg|jazz rock
+OLAK5uy_lnLc37w2ZjJDjgqvEVMZTvid7QI6DmepU|
+OLAK5uy_lno9TRSHksq_rJEBKvGHDZ5jDvjpkVVew|soul
+OLAK5uy_lnpTBqlOSluLqcPkjV8LTh_OmYbycPCHE|ambient
+OLAK5uy_lNQqtzLdMd5awW9bsxBOjNRfSx57wld-A|soul
+OLAK5uy_lNsfYEuQjf5su5k4HuOZrwcmfvXU2WQwI|punk
+OLAK5uy_lNW2ONqq2MjZr4yzbSLJQUD72KO6xRKwI|rock
+OLAK5uy_lNwGc23NGlheu6wE11hik3sSwQk58knnM|vinyl
+OLAK5uy_loCQWFKewLl161lkwPJbPZ6wEtB3gywqA|progressive rock
+OLAK5uy_loiUHPsrO8IDyl4bw2nMP4MH0PC7VFL_g|ska punk
+OLAK5uy_loKmzl_a690GUTO3O3irATW-Q60Czk9BI|progressive rock
+OLAK5uy_lOoq3-8nztHs3jECpTMugg17x-hWqnZz8|classic rock
+OLAK5uy_loRrUdY8QFWtQ5IZco1AxYdl2-HbEYP7w|
+OLAK5uy_loRrUdY8QFWtQ5IZco1AxYdl2-HbEYP7w|soul
+OLAK5uy_lOWvxbyxSakNJBr3T4taG96SuTihpHGn4|classic rock
+OLAK5uy_lOXBsol0uKU5GVg8S2VIHHm29hhIMC4Tg|2021
+OLAK5uy_lp6BoQQvvS78moYBUPdzb87d-xV0_KHnE|hard rock
+OLAK5uy_lpfzOMX65pT4l5gs0S2lUklATJLNJZV9I|hard rock
+OLAK5uy_lPJoMreedGkio8Uu1e3Bx0W1QYUJWDXxQ|1968
+OLAK5uy_lPo6Be50btWb_ECf0HFbeQmC647EYqFaQ|80s
+OLAK5uy_lPp-jqBS8UtWe9J4F_uADQZzFXr8JoOGA|psychedelic rock
+OLAK5uy_lQ5s3VaxqwEa6JhVGpvSI0ZIbGXyGF-iE|
+OLAK5uy_lqa-dSnQjl2x6IR-phdw8m96YUhmR4xiA|horror punk
+OLAK5uy_lQcBan-SG3JELTFtc7_ODB8vEM2QY-IXo|
+OLAK5uy_lQcBan-SG3JELTFtc7_ODB8vEM2QY-IXo|blues rock
+OLAK5uy_lqcFZTOPHGwcnP0nYMzNuY0IES0fl7Fe4|rock
+OLAK5uy_lqqAEWczHypm7VjzSqxe6EfpzhHyruY4w|punk rock
+OLAK5uy_lqQBwE7DtXZJrHsB6B0919YUz7anQLDow|jazz rock
+OLAK5uy_lQtQWeCtUo6kayIvBCz2WVCUpGtRTsCOs|grunge
+OLAK5uy_lQy0vV46sKm1poxzhz2tjsGLPn4EA_xRQ|blues
+OLAK5uy_lqzAf09Y8WZshvhR6MeJs-XbZ7Ly6VbTU|classic rock
+OLAK5uy_lQzcFwDdzIDlyXWlYnjVoAYSMkIPSDKFo|classic rock
+OLAK5uy_lR50n7_ieBlL3erf845xrSu_oHNi53sVE|progressive rock
+OLAK5uy_lrCrcAdxFG4aMzMrebs7o9TU384xyF240|progressive rock
+OLAK5uy_lrE1hYFVT9EzIyp6J7u2Hf_ad3Drop6nA|psychedelic rock
+OLAK5uy_lrh_71uBaj3bQrw5Optcvp6l4470dGkyk|jazz rock
+OLAK5uy_lRKQMzppYcAuSCzyP48V_Z-Djf5xKcdxs|
+OLAK5uy_lRKQMzppYcAuSCzyP48V_Z-Djf5xKcdxs|rock
+OLAK5uy_lrnd85ZXf8cJ6nxdLiha9BjWzkor94x9c|country
+OLAK5uy_lRqfXlwC52jQL0q5s79gQDVPy9DzHbiJM|classic rock
+OLAK5uy_lruvjYysW7BB-jL94f3-Xrghi1I7-_EcU|classic rock
+OLAK5uy_ls3FjPARWMLnehXFa-HJwk7SOfJZ3O_K8|
+OLAK5uy_ls3FjPARWMLnehXFa-HJwk7SOfJZ3O_K8|classic rock
+OLAK5uy_l_s8jw39YioWnXLPkHyjEDkma8TXQPlZY|psychedelic rock
+OLAK5uy_lScsDKDTMLRU739uuA1pVp1MYCQP94PI4|
+OLAK5uy_lScsDKDTMLRU739uuA1pVp1MYCQP94PI4|rock
+OLAK5uy_lSEvd_S13obnUuFDZvc71tUW0ipFAgMH8|progressive rock
+OLAK5uy_lshQ_24C727fzoU34ePFtEW8mNnjOuDdE|
+OLAK5uy_lsKwBEVkZb9fbggGUn56hBKQWWP2JN5zs|heavy metal
+OLAK5uy_lsX-V6h560-2wDUOjSLZENTO6rwrUNetM|classic rock
+OLAK5uy_lSza7aA85vMKSEiQ0wDr1nkAXpwO80x9Q|thrash metal
+OLAK5uy_ltMk1ALyNFZQfYLvqLqUAh8Wu1YwiyhXY|hard rock
+OLAK5uy_lTn3jWrUC4Z8LuEnLAauddIMmkTtjI5io|1993
+OLAK5uy_lTopx2WjmJac6TQCC1whxH371bGbHVxaY|90s
+OLAK5uy_ltSYX8Pr3q93oKGFLv5-EqXA7HA-e1AuM|classic rock
+OLAK5uy_lttalAatK3sje7VkUpiP_-_q4YJW_GcRs|rock
+OLAK5uy_ltyDjZ-7kvUm95JCxdLwa8UUkEPGynPpk|
+OLAK5uy_ltyDjZ-7kvUm95JCxdLwa8UUkEPGynPpk|classic rock
+OLAK5uy_luF4g-Dnf0lQg9iX5QGWavQklfZunnO7I|
+OLAK5uy_luwi0OaFxxAjxl3SZsCTLsngkwZ8ITkq4|grunge
+OLAK5uy_lVFI9jW3ThM5tjoLs5eL2zeYNWtVKDUU8|hard rock
+OLAK5uy_lvo6onB1RK9-rjWgEMgX-IUvjFbIGoV1A|hard rock
+OLAK5uy_lVZYiIyjziB75okImh7TGniLeG51_WJJ0|
+OLAK5uy_lWDPQRtAD5OYnqtCB5In2LABlGyOSr8e8|60s
+OLAK5uy_lWFGzDJxJDubx5-hluH_jkfoestezWraQ|classic rock
+OLAK5uy_lw_ujBBtCBnkQNmWcDV0Myrks9cZcbRDg|
+OLAK5uy_lw_ujBBtCBnkQNmWcDV0Myrks9cZcbRDg|country
+OLAK5uy_lX0StmNeHHPwwnrRwsLxNrkSMwj3GnXAs|psychedelic rock
+OLAK5uy_lX2umEPK83z-3dPQMc-7tqndpX08eclKc|
+OLAK5uy_lx9K5RpiBEwd3E4C1GKqY7e06qTlwydvs|70s
+OLAK5uy_lxAxNBdtjmNF0Cbkwi9QAU8-G2dlQRZVg|blues
+OLAK5uy_lxcjqPUS96AsxEJnHnWIovtH8OYwlBIkw|hard rock
+OLAK5uy_lxHbXpp0Gk4SRCIdavkny4SRc9S6uuWfk|
+OLAK5uy_lxHbXpp0Gk4SRCIdavkny4SRc9S6uuWfk|country
+OLAK5uy_lxhcv7ileyWBhOcUx-9UOP_R5z5AHND7A|rock
+OLAK5uy_lxI4dzwFJw87NktOMQhDcbO3Zo6mFud50|new wave
+OLAK5uy_lxjsRZ9On7jUPbgSa4CX2rkEJNXn3iXZU|
+OLAK5uy_lXO30xbTb64u9y4eBGEl8KFgHf7HVVc4E|alternative rock
+OLAK5uy_lY9ogwwjXTNY47v6bolSPmWE5gihcV8aQ|60s
+OLAK5uy_lY_cp6cZ9qTZimae6njBiThkG4I24Nl4g|1973
+OLAK5uy_lymwlZaqRu9ri8s6B7WwvpRgR3yXAMAew|rock
+OLAK5uy_lY-O2GkTHATSm6gwB8c9l7v-bUCY8V6r8|1986
+OLAK5uy_lZ9vbh2HnNM5uaZeuubEkaUxc7c59Rc8w|alternative rock
+OLAK5uy_lzbk6Gh3DGEfAVu2We1aQn2RXcPc4Bae4|soul
+OLAK5uy_lZNSjcdKH9_PEFpoQJt_SuyglQ6lLyYNA|hard rock
+OLAK5uy_lZsYBdcv3RDKwbaX88U6jcGrxpCmZrLoE|classic country
+OLAK5uy_lZwODEzpGzRiv4Jv0rifde6PAGDKw5ixY|
+OLAK5uy_lzx_G2VkrfQwt4cTTesNOehMbjeHcOErs|hard rock
+OLAK5uy_lzz-rInmu0YZhE91IFB0BSpcM8G-zeYpU|
+OLAK5uy_lzz-rInmu0YZhE91IFB0BSpcM8G-zeYpU|country
+OLAK5uy_lzZvS4QYhfLUAS-jJV_rtQwalwEh9CYPQ|hard rock
+OLAK5uy_m0khWue9lezPbQVJ34cInc8KWtrwY13Uw|female vocalists
+OLAK5uy_m0sKTwWZ6En_PHaZ-UwHw_A__LemCwIN4|
+OLAK5uy_m0sKTwWZ6En_PHaZ-UwHw_A__LemCwIN4|december 11 1968
+OLAK5uy_m0sKTwWZ6En_PHaZ-UwHw_A__LemCwIN4|the rolling stones
+OLAK5uy_m0sKTwWZ6En_PHaZ-UwHw_A__LemCwIN4|time machine destination
+OLAK5uy_m1LoD-mvQS6-pE9y_3mPBclHT9KOKFpzs|80s
+OLAK5uy_m1MC7wnuWqQKTwjy28tI7snjIY4hFfJww|rock
+OLAK5uy_m1VmKfbSYyUQl0KRtb3EdwBhtAH0_f3J4|jazz
+OLAK5uy_m1vOScnlMWpGBfXxrMozGmVP1mhnv95-w|southern rock
+OLAK5uy_m29GwhumdGlZ0NAwOxTWvo4XbE3XbLX-U|
+OLAK5uy_m29GwhumdGlZ0NAwOxTWvo4XbE3XbLX-U|blues
+OLAK5uy_m2CrjiXkmOY7P469ZDdkZyrRqhGrSoN0c|77davez-all-tracks
+OLAK5uy_m2DIVW-zlf5mWuTWHuLi9CUuVFO78lcZs|blues rock
+OLAK5uy_m-35U84Nfew9lXmlFNJD_DStZacRYoqWo|metal
+OLAK5uy_m3j5AY2WtZWWJi5MxLCgsG9BTsH5JMxmc|1979
+OLAK5uy_m3Mr9Vs3Hs85a1sIZBPYgv761KS9YorRU|80s
+OLAK5uy_m3v2NeZ9-AwNTfR7ONhqek2bWzaioYXQo|southern rock
+OLAK5uy_m4eXAb_Tux5VF-iHSPywqTRET5GcdAVl4|alternative
+OLAK5uy_m4LYEsa_IPl00OKnWMF9_ZgXGhPsEp5ew|1975
+OLAK5uy_m4oH0MlcSO_9MADlNSvGWbiGPACnT7nqQ|
+OLAK5uy_m4WaQkoMAKVu8FP8wFKYN-VKuqCFi2Ols|blues rock
+OLAK5uy_m5QwbFneeFr_ev9np1bdPWuOlCYAdroMQ|
+OLAK5uy_m5QwbFneeFr_ev9np1bdPWuOlCYAdroMQ|country
+OLAK5uy_m5RnxrFtwBPRpQd1qwjcI9sgv9AQeSf3s|thrash metal
+OLAK5uy_m663ebjKVF9FTeknzn1GrCgFlzyHXyhcI|psychedelic rock
+OLAK5uy_m6ar2VP39LMXkXYWkizxXD23XR_RJBaos|alternative rock
+OLAK5uy_m6Eb8Tmj_vCs0Gl3_-4IQiSAyVyWRFBU8|soul
+OLAK5uy_m6N6kCwnmfoWTo9bya6ecKRL4E8HElTqw|
+OLAK5uy_m70nIfToD6bt6Bqtbx-h8tJIsEzLUbDnM|classic rock
+OLAK5uy_m7QeRIInopDMjlXuC_hiNQfQTnu2cQtxs|rock
+OLAK5uy_m7y0E5yL3Cul4TtjG81p3j8OKcmvAv5Eg|
+OLAK5uy_m8mO_gk-BVsQd12kZ_WRCvFvvOtHDFyjM|punk rock
+OLAK5uy_m8WewJNC8QkhjSDqznlQq4sWKHlTkcXeg|classic rock
+OLAK5uy_m9ziWC49hJIid5hCUJoLkuErfuV5yQxZw|southern rock
+OLAK5uy_mA3W1cV28PxZxlVXzSKTfUe_zQ8P_92aw|punk
+OLAK5uy_mAbKBs8eHi1hV2HP99v9brseD68FbPxZE|70s
+OLAK5uy_majeP4GW8tafu1VFAPhs9ABgwjPh7qKGI|classic rock
+OLAK5uy_maMunJ5XI-8LHZspICdPQ7Ndrm3_Mrwp0|
+OLAK5uy_maPl9G0e-iNrbDn_jb3jHMhK-If3060s0|grunge
+OLAK5uy_maR4OltrCuMZQC0Uv36g8QyY7ah17JnLc|
+OLAK5uy_maR4OltrCuMZQC0Uv36g8QyY7ah17JnLc|60s
+OLAK5uy_mauVy3n3BHdxGx_bj7MPVplgFMhNdm_2w|
+OLAK5uy_mauVy3n3BHdxGx_bj7MPVplgFMhNdm_2w|hardcore punk
+OLAK5uy_mbbhlCEsFCnATuJtTxkFX3yRDBl7DRLPU|jazz-rock fusion
+OLAK5uy_mbgDsLy2OxXCdfuQ0CTekNrPi69IDj4Kk|rock
+OLAK5uy_mbIk7q-eV6JlSL-QBKfLNLg7-uM5ErXeU|1989
+OLAK5uy_mB-L8AsJSKV2R1MulrHk92ph4O9ywL0nQ|post-punk
+OLAK5uy_mbnYI_o_BOki5JfGXfYRm5glojzCiAUBg|rock
+OLAK5uy_mBRwfJ6ASjQfLV0yGQDqw25qMFWj9thZw|progressive rock
+OLAK5uy_mC564-hDkfTAqimxq_gG05VAcJh61td-4|classic rock
+OLAK5uy_mCBS48bhGwgL4rYLMg1joP2i-l-2KQfzc|classic rock
+OLAK5uy_mcJIwtWftPBeh_HvD2odlyCMLRe6qLHAE|grunge
+OLAK5uy_mcL5K5E9IHM5GPQ-8AyzPM7JgQMMn1uhs|heavy metal
+OLAK5uy_mcMasqxmsTIgrfFBemdLc-SciJgoEZzyw|hard rock
+OLAK5uy_mDA_79GX6bq1jbqvovfvHeE7P0XVu5EUY|alternative rock
+OLAK5uy_mDdxFXz0pvBZ6XD0GqkWrzcNzqJ-8KCgk|psychedelic rock
+OLAK5uy_mdFS1HlQLQTfjXtUMbUZIWCBZwT173S4g|new wave
+OLAK5uy_mDJe5CigLikDlEVsVWyYgbWpEMO7KOVQ0|country rock
+OLAK5uy_mdW6w5gR9Oaf-7MK1HuRKMbcth5z8DZHI|classic rock
+OLAK5uy_mdXB4Fj4nKdwNwy8R8RaPCgqeIi0UDLb8|
+OLAK5uy_mEcaeTzfcj_8T-dljptGNpeueXLiFOA4U|1993
+OLAK5uy_meIfPtlgHRjfEBkNgylV0qNZo1VD4xw68|hard rock
+OLAK5uy_mEiHRafDfKi89KpHKtMBZf5L-6IWbaZbA|
+OLAK5uy_mem50J_qB6fRKsw6mjIdL7l7ICzgMYNAI|folk
+OLAK5uy_mF9PLmxQGSHQ-YWaNXHsRbM_i5iOQLidI|soul
+OLAK5uy_mfFe9ydRS0s74BjlaMNFXkHF8ZGRNA1YE|blues
+OLAK5uy_mFjAXYt4XJn3aneriprAVQaOvxCBO5AWw|
+OLAK5uy_mfQmpoxrLUsB_WwC_vJHEQ-kWo-WyeFFs|mixtaperoom
+OLAK5uy_mfqVV-hpFyMzhef1wWZ-PMkAmeYuFWljA|80s
+OLAK5uy_mfSABxaFHtJk2XsIEl_KRPWyHlFEzMmd8|blues rock
+OLAK5uy_mFzYfx-kguYY9pDhyaodkjPFZ8yJKPTlk|
+OLAK5uy_mG7jWQ9SFZ2fEX0SsrfUi2bvxgEitYO3o|
+OLAK5uy_mG7jWQ9SFZ2fEX0SsrfUi2bvxgEitYO3o|female vocalists
+OLAK5uy_mghP0aAiAdau-mMijnbWpGx8upiisA39c|horror punk
+OLAK5uy_mGKEm5-ER1NZhpWiMD27kzSkLhuWMhFsk|blues rock
+OLAK5uy_mGR_R8SnyfX250Oy5Z3FVWmkESuCN_nVU|progressive rock
+OLAK5uy_mgTadYStrL_6Ku_dx1TflIqTqabJKHB6U|
+OLAK5uy_mgTadYStrL_6Ku_dx1TflIqTqabJKHB6U|soul
+OLAK5uy_mH1Wdh7jVmSuwyxpavfaTgWUHlGHGlTMU|new wave
+OLAK5uy_mH2EyQKausm2aOH81mLsFCdo822GDhlgY|heavy metal
+OLAK5uy_m_HGfcGMDBGX4u6z735fPNTC48-rMbeRA|classic rock
+OLAK5uy_mhoU3URgsWoEi1S-3dG_Dbn3lLUc4vQ0I|heavy metal
+OLAK5uy_mHSPWHCtdBiqMc7ESEt5LWO6dGoWK2SS0|wsum 91.7 fm madison
+OLAK5uy_micILf5EAXWM4T1W6PuCyZcTk0N26uDig|indie
+OLAK5uy_miReBePh4pdJIYIe0qr29T_6Cntgtnmik|
+OLAK5uy_miReBePh4pdJIYIe0qr29T_6Cntgtnmik|country
+OLAK5uy_miT4yxiBPPyV6xHClICCWbkb68VV9CEKE|stoner rock
+OLAK5uy_mIUXGtQST1Le_5ySFj9ifrA7u7LlDiR6w|progressive rock
+OLAK5uy_mJ54ZdoNORQX2H1Sb79qvIp_y8p14rmYk|classic rock
+OLAK5uy_mjT64qv7WL50Ufi7Q5VKMni49kc4kmRr0|hard rock
+OLAK5uy_mKDvITl8E2_Ii3nk2WYy5X5tQry9s1H1M|progressive rock
+OLAK5uy_mke-M0Te-Uxe1cRvE9vFxNfaf2IwB0avA|classic rock
+OLAK5uy_mKGnImZcMHq9bHT6uqVcjilikFAopKi1M|progressive rock
+OLAK5uy_ml6FroEsQ8i3oiTjJNgpTbb-DzmOtxFvU|trip-hop
+OLAK5uy_mLHjM5NsmwIHi3xPaTwme_7YCcgSTjafo|rock
+OLAK5uy_mli_2FVRhG2Z9D7sSpWtJ0OivFyjqt9yM|rock
+OLAK5uy_mliVOPTJGhRW1gaINgGYFyuuR-CxFY5AU|james taylor
+OLAK5uy_mlluVSGw9z9sYcYE52PhxXMnVdFOJMwIM|classic rock
+OLAK5uy_mLOIPaZ04p9bGI_8PAQOaPIPlCvorZUog|heavy metal
+OLAK5uy_mm4TrfQ9M5Osh3Ipg7r4jlfvjQjtm3Qgc|horror punk
+OLAK5uy_mm4Y_hc15Xsw2Vu0Ptd-yM23-xpdccqw0|folk rock
+OLAK5uy_mM7D2y0gEKaLqXbK-nWgih4f-YHCmU-Ac|rock
+OLAK5uy_m-MlxteHFuFhZ5NnkegA2mSJwJ2UShNQo|hard rock
+OLAK5uy_mN0E_SDauTXQTydnLuHeNs7UUMSMJNS7E|
+OLAK5uy_mNAf1PYIcbToO44q5oW4bmzsuPSjIhs5c|
+OLAK5uy_mn-MpwVjDlA228kMT2lHhVCRt98EUqkPQ|soul
+OLAK5uy_mnQmwmdTbuQRCxN6NpUB9VNJl9B1ZEJ6c|
+OLAK5uy_mnQmwmdTbuQRCxN6NpUB9VNJl9B1ZEJ6c|soul
+OLAK5uy_mNqx-iWQKySNlnq4ZAZpwq3RLzOQHW3J4|jazz
+OLAK5uy_mNqz7YpeNJ7dECxHZRsQXEdIpUFFWyoLc|rock
+OLAK5uy_mnR83R71pRaufcEiBtzdJ3r4u-qbar1RA|alternative rock
+OLAK5uy_mnsXjPJVq8NEN4iD7usTjUG_Q6zBQssss|blues rock
+OLAK5uy_mN_VTA_34gCcqV1wKxryVr_CKxM4CuGLQ|classic rock
+OLAK5uy_mnwoM8u3_ggNMtvgV6VTP_gsrt86aRboc|classic rock
+OLAK5uy_mnzfP7oL39n2IZ3MN_a8jELbq9moZ59RU|hard rock
+OLAK5uy_mO5-8IKV098kkCm31z3BK_8Kei99cUpq8|pop
+OLAK5uy_mO6LoBQmkXq6ZPyLQ6snqEs_IBlmbZAao|rock
+OLAK5uy_moHa8omKrEZ1c_pL0zDrfXmPK5nTZRJz8|noise rock
+OLAK5uy_moODfiNK6nLsFS9CjXwFPqtQgUnWeRDNE|rock
+OLAK5uy_mPOpG9nPewSF2Lwni-YSc8UX7dkERtzT0|alt-country
+OLAK5uy_mQ2Uc-JIGLc_6BAEPskR932gQaNFuMkNw|1970s
+OLAK5uy_mq8ceWkrkqnf5tek1WDc9BEnH6T-WVGGM|
+OLAK5uy_mQh9UCNWKTE3YPxdp4no1s02kl2tSqto0|
+OLAK5uy_mq-iuhEPD1s0CaNyYvHjCjnG4dTtdwvKQ|hard rock
+OLAK5uy_mqJ0hd7fV1mrP6rMYNTXJAICDmHCek0D4|hard rock
+OLAK5uy_mQlnZodgaQux0Nhu4g8UWgy00Q1rK-3bU|new wave
+OLAK5uy_mQNQB-FywLNfGDOXCPrHLFXJF2YfRCz4g|steely dan
+OLAK5uy_mQPsLZYj_Ie0Q3y03hA8HuxiH4zEJdfKQ|
+OLAK5uy_mQPuK3dyeS70hTM30wKgKpBrvEVWAFKdk|rock
+OLAK5uy_mQUVoxyFtRfWqOOQB1Qj7Xhd6N3EemzOw|progressive rock
+OLAK5uy_mr8s6EmjGPjEO-gGHIDNW4D1u36w3oR8c|
+OLAK5uy_mrDZNrebsGvNzO_9MqCDkQWvguT6RQXCE|progressive rock
+OLAK5uy_mrHs2ZWf2QuVEVmlJ74mff68T9sCqTqmw|pop
+OLAK5uy_mrHs2ZWf2QuVEVmlJ74mff68T9sCqTqmw|rock
+OLAK5uy_mRMeD3vqk97ABPe3_5Yh_slD8oN4Zqfmg|
+OLAK5uy_mRMeD3vqk97ABPe3_5Yh_slD8oN4Zqfmg|soul
+OLAK5uy_mRQlOkmYYrAVM_v7ex44EIY71-oChkSgs|classic rock
+OLAK5uy_ms4gaa32_AAiAZZNr0t8mekuDtkaHq6q4|
+OLAK5uy_mSLYy6VbBM2AKoINMY7nZHFSkH8VkCBv0|progressive rock
+OLAK5uy_mSn7xiR8rt0NW9iTM5GZV-MMR2yDvnISo|singer-songwriter
+OLAK5uy_mSOhVYfA4mGwMGSRP_OIh3B7yQXu8I0b0|rock
+OLAK5uy_mSOj7odRf-b721NSZfUbawo7sKOh8ZSKY|roots rock
+OLAK5uy_mSQvIHDf7UlQDi_TcmXbq_7aY8-7-99W8|60s
+OLAK5uy_mswpc45kJJbIQMRbd7h1EvGOHRIE0PSV8|
+OLAK5uy_mT2qbC-lJBJZUa6RNIO8H3_B0TayfdSpw|alternative rock
+OLAK5uy_mT4_wj5w5pfWHUCiv3sW_vGWaIydqurM4|
+OLAK5uy_mt-OahVphecbeYwXSUl4l5pd_pj6LYOgY|classic rock
+OLAK5uy_mTVqvXbI51wgQ-R8pwha-1zHnffISPkLc|1974
+OLAK5uy_mU842GmhU5NLeisEksfI07-DWpJpUCWYc|
+OLAK5uy_mUajdRETPlzBUyUUAevotKnUmgTF7hnHc|rock
+OLAK5uy_mUl5-vH1oAcnpAr8dD8ojl_lVps40L-zM|rock
+OLAK5uy_mUuAURd9jPo3N3xkkMSWV4isdR3gNSMb0|new wave
+OLAK5uy_muVyAKpgtRXe8gQhy-6jp205s4LWOGdrw|classic rock
+OLAK5uy_mU_XJ9x8IBLFQGkXbYuthHl1KG5rSOUFY|new wave
+OLAK5uy_mv1S_DNrmrMldalEdo5OGPYMU855Owb8k|blues rock
+OLAK5uy_mv8L7u6_1KnHF5VsJ_IhzCI2bEGwqpIH8|hard rock
+OLAK5uy_mvC8Ybkny_vR4HJtwxjLc_HugW0o5wHQQ|
+OLAK5uy_mvC8Ybkny_vR4HJtwxjLc_HugW0o5wHQQ|rock
+OLAK5uy_mvCYahOtFCS0MgoduyXA7CrlCI9IsOpho|rock
+OLAK5uy_mVjoBOrBDL31CRuC-8tWklxLxvDGdQsoA|folk
+OLAK5uy_mvTwNdvZ1O8lOQojlg2i9IPrdF_nDi8JU|grunge
+OLAK5uy_m_vv8ZDg0Fquxsw21fPf6ceww7BWjwn-0|experimental rock
+OLAK5uy_mW72-D61XdKoWs8AJHWsoduSDRRYiUR1Y|
+OLAK5uy_mWlKvnZrlUxjuznijKJZrFw6apTwDv-UY|1972
+OLAK5uy_mwqPX6X9pdi9FlQxQoYILlqOWOxKK4U0c|
+OLAK5uy_mwRd8XLsEPb5G1IKU7re3yANIvUZFBBYE|
+OLAK5uy_mwTv5rr5UVyLNdkJyE80mSA5yheLIcctE|
+OLAK5uy_mwTv5rr5UVyLNdkJyE80mSA5yheLIcctE|70s
+OLAK5uy_mwwXL00w1u4EyTZtxZMIxyyE-Pslc1ht8|80s
+OLAK5uy_mx8SQGOmniRjTG39cys6DXw3g4JBmodS0|progressive rock
+OLAK5uy_mxv-NTNq7O3ZQ77Zy_S-RHHx22gtym0AE|
+OLAK5uy_mY9_HvpUSqlIZC_wgCRNoLX2ECLQzak08|1964
+OLAK5uy_my9t8aKi1O3SFKz_NxPA61DzxhIeKPKJw|
+OLAK5uy_my9t8aKi1O3SFKz_NxPA61DzxhIeKPKJw|funk
+OLAK5uy_myaCvWMHggSLDqdAlbKRhwj6BZlsRPj3I|progressive rock
+OLAK5uy_myICtttUH4i4V7vLB9U0xgPnPlwRjZaw4|hard rock
+OLAK5uy_myknz_P4NL6gCh7eixdDY1RefSrQEHZik|classic rock
+OLAK5uy_mYp2X6OH03hsFOLZHrnMk7griAOuA9kuA|80s
+OLAK5uy_mYq4gxdQ-HjhNUXxEZW0qKb-HAB5hb4qk|progressive metal
+OLAK5uy_mywfH7lvXfIqImNQjLvYfG4uVh-kY3qAA|classic rock
+OLAK5uy_mZ30nX-j5-6tlw6-tF9b_HqsW7XmIklPc|hard rock
+OLAK5uy_mz6yoUOJXZzgMr4WLF2y0FX3nfQnhioco|psychedelic rock
+OLAK5uy_mZNbD4iHK4tmwo_IzNPpsOJoavFqEvIJw|
+OLAK5uy_mZNbD4iHK4tmwo_IzNPpsOJoavFqEvIJw|heavy metal
+OLAK5uy_mZoIfsyoICrL6_wCYcnTKhp2vaZRRh7-g|1974
+OLAK5uy_mzSMoxjVij8fCZffYNg7UvFsmKWnjtqz4|
+OLAK5uy_mZTo-c1QZ2_bsoxK3eChP4FnGq0ECREIA|experimental
+OLAK5uy_mzY0u4h9ezBYnT5Zxzxe5foXqfKvYx3Xc|
+OLAK5uy_n0G_dg7mTxrWUFfRy2fFxQ3Y-8Jav9MH0|1969
+OLAK5uy_n0kzB8tjXv1dd-2hZmNkRUfd55kg9QR28|southern rock
+OLAK5uy_n16vdcK75ifiBD2ZOVGxAK4EuV28877Ak|
+OLAK5uy_n1cSDHB1XQeRQ7eDSGFrjL9C1G_8pmvXM|hard rock
+OLAK5uy_n1Kuc0es0T2OWzFnrBgmlHkGn1PB_nFGI|
+OLAK5uy_n1Kuc0es0T2OWzFnrBgmlHkGn1PB_nFGI|country
+OLAK5uy_n1puzrqoAW5xmKJ5Wp_N1srpQm8gryt8M|
+OLAK5uy_n1puzrqoAW5xmKJ5Wp_N1srpQm8gryt8M|grunge
+OLAK5uy_n-24Ww2oyL9FTfNcXEKPp3iHI_fkHPKPQ|
+OLAK5uy_n-24Ww2oyL9FTfNcXEKPp3iHI_fkHPKPQ|female vocalists
+OLAK5uy_n2PBA0lTbDxyrkDThY1L9pxLNMzLPv414|
+OLAK5uy_n2vYa4mhFwf-sz4OfG-iG57oi9l4WPQz0|blues rock
+OLAK5uy_n3yBCMpPuwZamZQIQuVft_FaABKuNsMEg|rock
+OLAK5uy_n4fmQJjqRnQaITTPP-2XLFLvgFlHgTvNs|progressive metal
+OLAK5uy_n4GsS_ICsnACE3vIGkU7dX5GDHavDWILM|
+OLAK5uy_n4peXtEyyPRAXiBaw92bnaNlmMSg_WF4k|
+OLAK5uy_n5tjXDn4LoSAUQJ4A1Z9d1jts7_CULNKI|punk rock
+OLAK5uy_n6a6ycEPnVjBwiYVj4NuuuC8sCqjYN5bc|
+OLAK5uy_n6a6ycEPnVjBwiYVj4NuuuC8sCqjYN5bc|classic rock
+OLAK5uy_n6baRkGdWILK0jQRA8-TVnSZbNiSvfsdY|hardcore punk
+OLAK5uy_n7JxvHG_VFsSj2jaJjtnhcPhjHfLCulU0|classic rock
+OLAK5uy_n85FiP1e6lxTds0-IqzCqBh49XEiXCJ7I|
+OLAK5uy_n_89SVjXDX5t8MaUZHDFtifNiO5ABFIqE|heavy metal
+OLAK5uy_n8bLpsKeuaCnpeyQIjLNzlqq-cQBRsOwA|
+OLAK5uy_n93jj0bdRbpuuHaUdKS0-FDUwm_ymPy60|singer-songwriter
+OLAK5uy_n9q2SvUasU-oXgwjMiH5NmoGWu0_IQEOw|1977
+OLAK5uy_n9WUTB_4OQrdWpYLJE6XEWZi9UswQjD7E|punk
+OLAK5uy_nA3edJlN6r4WdeS3nug2h1NNby7cRelvo|blues
+OLAK5uy_na4MzAClFFEttejQCqpFZRlKLQBzY-tBE|hard rock
+OLAK5uy_na9_BObnxUFZVc0z49S6OfCK6WCOgRiPg|classic rock
+OLAK5uy_nAj-BIp8wDSOORJ6Jt5Ng6XBl24m3Qebo|classic rock
+OLAK5uy_naLmM9BmGkvsHHSIYwqiZM_x75M6RRdio|hard rock
+OLAK5uy_nAo6PhA5P11RFsWbF3nj_MyyKbfKtVFwo|country
+OLAK5uy_nAqB5WAcQA8tgWv9CM7rt1jyaS1x3gJ2U|
+OLAK5uy_nA_rr6h17W03VjaCdozrVqUyS7tkn8bQI|hard rock
+OLAK5uy_naXh1w8DGiEW7pwoeQYaNIGUc-og2Uci4|funk
+OLAK5uy_nBeB5VCo7D3GHKXFSUkHLGTq78t1vEyZ8|1976
+OLAK5uy_nbenzcZWNgIp5c11SgfqLRh90Ef2lHFtA|rock
+OLAK5uy_nBHPxu_x10TYhO4vbP895bER4a70ru0aI|rock
+OLAK5uy_nBNehyT7Ka_d3e0PMBBpIJAtH4Nir_WeU|
+OLAK5uy_nBn-zVZHQ_5qKb_-vdjJ3AszoTvI9dlwk|country
+OLAK5uy_nbWu_ol7b_qBH07AVXMABk06H32sXfmUc|heavy metal
+OLAK5uy_nc3dHmM6xdsySO1SSxYLYzlm82rVZ1pfM|1970
+OLAK5uy_nCBf4OZxhktV5fD5m1MSPW-MT5Q5X1M3Y|progressive rock
+OLAK5uy_ncdOEu73BZOK8QYb_xGUK0hpQXdisdPLg|
+OLAK5uy_ncdOEu73BZOK8QYb_xGUK0hpQXdisdPLg|bryan adams
+OLAK5uy_nCgOPExk_WaDhRdaNUk-gGQYeZrXD5l0k|
+OLAK5uy_nCmmq03HsHVw9jrLUPm1SfKXIwuCQ1hXk|grunge
+OLAK5uy_nCr_RgI5zqHZe4xKMF_h__vrHZN-_Ebn0|electronic
+OLAK5uy_ncZyG7XAJeDMvCLXsLZaMq_ufCjQ9XZ7s|
+OLAK5uy_ncZyG7XAJeDMvCLXsLZaMq_ufCjQ9XZ7s|funk
+OLAK5uy_ndfSxYbwhD5eNvGI-WXYwx8Z_R4dTQSZ8|hard rock
+OLAK5uy_nDM_zUf4Mu7IF9LLjii2b6Gjg6Li3HXmM|soul
+OLAK5uy_nDRKpm1p4Q4CvBLtxtJQ1J-EZtt4fkIv0|
+OLAK5uy_nDRKpm1p4Q4CvBLtxtJQ1J-EZtt4fkIv0|psychedelic rock
+OLAK5uy_ndUE4Qs7Ef0ZcuhsfkD_LvrbFvp8ElUjU|ws2010 - 20
+OLAK5uy_neb5SwFCMWMYFHXcREm18G3fBAjaIzqj0|glam rock
+OLAK5uy_nEbMw9FToP5riZ-fOhZbRnG8NnFgZFBP8|
+OLAK5uy_nEbMw9FToP5riZ-fOhZbRnG8NnFgZFBP8|classic rock
+OLAK5uy_nEcSGRXq5GYSDxiBrekAwAapU_tueTYh4|
+OLAK5uy_nEcSGRXq5GYSDxiBrekAwAapU_tueTYh4|classic rock
+OLAK5uy_nEfB6Pdk2gmyNmtnqZ9vVVGfb13heBtfE|
+OLAK5uy_nejPGU7GjFc8IdQN4HQAIyu8FqyD49Ag8|classic rock
+OLAK5uy_nESHpF6slX75XhAkZvaSnWgStdVR-n8-0|progressive rock
+OLAK5uy_nevDDy7yyBtRGQMRKMhHTdbCSIcq4rh_s|rock
+OLAK5uy_nEwnIlyPLaExxC4804wr3m7pmh7LESFMo|alternative
+OLAK5uy_nexdS2oZVSF1a0kUJaYg3lHNkuENijmVs|1979
+OLAK5uy_nf6d4JBHVXTocEWoellwztN0Y9nVndffk|singer-songwriter
+OLAK5uy_nfd04cpVQ9Xv0UsOTBshL1TU6O2vz-rhg|
+OLAK5uy_nfGR4qQpyP_b5KxHWKYN1HJx1uaWGu7Mc|gospel
+OLAK5uy_nFIub2OLD7vijOwlF9anPRpB5movwRdyg|punk
+OLAK5uy_nfrHu3aJ-rueCk2EoMILFd0SkbRULRrFc|2002
+OLAK5uy_nfuEf9EQoHtYY0843SNSAakFW996PFDFU|
+OLAK5uy_nfUQQk_nM_uL7WZbtrLTMMEFEqbmwJ_yg|rock
+OLAK5uy_nFVCzKC33_pbXod8tkEAizslcGoDq5fRY|new wave
+OLAK5uy_nFVCzKC33_pbXod8tkEAizslcGoDq5fRY|rock
+OLAK5uy_n_fyQF2s8mD_vYN-7uQyvNgwXd5xZNrFY|progressive rock
+OLAK5uy_ngCWyaLkgWs5_SxW-M3DJnXrO2KmwlRDM|grunge
+OLAK5uy_ngFkZaiOccd84mOWCf4mZKbJrvsPzm8BE|rock
+OLAK5uy_nGfmB-byu_2jnN9DRnA5G-cwkq1MpzSo4|glam rock
+OLAK5uy_nghuCcaK-UarkqQvAOjUxFTzQe9yn6eYg|heavy metal
+OLAK5uy_ngjRhh6VCLrVhv5TizS5kzhVNZy728OkA|rock
+OLAK5uy_nGU-h1JJpwYZnNBNy04ayYC6X_ys0Qs50|punk
+OLAK5uy_nH1sruN0JXdPZvupgKbOMNO7ht-sW4y9M|progressive rock
+OLAK5uy_nHB9DSjQxYMXFKwFIZz1WXXoZuQ4AxYuQ|
+OLAK5uy_nhbc5zfiPX5pBd676rnSHuP7GUUBiyAGU|
+OLAK5uy_nHWCTvQI-G4uNRNvC0AjQr9hVXG54TeSU|folk
+OLAK5uy_ni2_CeutNY820QQnzZQVLVD1smUWAUpFE|
+OLAK5uy_nIDvA68GQU6dFSErUt5wnrNRt0d0jnMVk|folk
+OLAK5uy_niUQbP4XRyCQI8jL_oiEHhgD3kyEIFMSI|classic rock
+OLAK5uy_nJUSkHSwNQxoJvqcTqT9gKUcyPvFEW694|country
+OLAK5uy_njvhAtIk9DaVLT-tGcFIN2b2Pea8-tJ30|funk
+OLAK5uy_nK8u9Q4-Kl8gqK5tHMH0-_Zg-JjLsexkU|hardcore punk
+OLAK5uy_nkb1JLPJDGYlR1_AvMVRgFkipQHwMy3wo|country
+OLAK5uy_nkD6Zio3U9FFS8sBHX6ytnqUc_zEopOj8|
+OLAK5uy_nKpfkOZyL4-IKjk-PcXkCf3A_4lm0Y-A0|hard rock
+OLAK5uy_nkUkeXRFRK4HysGQuhsuUM-kywrlVaJy8|blues
+OLAK5uy_n-lE02j8pQkwGhsL5JLAPvbBAoAmxh9n8|progressive rock
+OLAK5uy_nLFs0lIXlN_2EdZLb8whNOi4K2fjGusyY|
+OLAK5uy_nLFs0lIXlN_2EdZLb8whNOi4K2fjGusyY|soul
+OLAK5uy_nLkgG4TQqe_7FWe7mTT5p_Cxps-kRfEGQ|rock
+OLAK5uy_nlKGiuSIRlQ6FG-uqLMlYk3rPC5HIt8yw|
+OLAK5uy_nlKGiuSIRlQ6FG-uqLMlYk3rPC5HIt8yw|70s
+OLAK5uy_nM21H5TlB6qhDvSPM0ojEwywI-Kwp79gU|new wave
+OLAK5uy_nm3C0nN-sovADKdh74Mgm5spUGFBzoO8Q|grunge
+OLAK5uy_nM82AUr-l5OxTITeZBbC6MqZpk9JxD_OE|progressive rock
+OLAK5uy_nMi553Un-V3VCacIvHuLPUgXfEdPmHaP8|thrash metal
+OLAK5uy_nmPk2SNLs3Yr4kPTCWzlx8uS2ua4aWr5g|rock
+OLAK5uy_nN2dwnkmHvgUw4ns3H2M_5KHJEVFOdI5s|1970
+OLAK5uy_nN7s2YbrVf-n8q-sNHiI0AgH46Zqyzl4U|blues rock
+OLAK5uy_nN7YtSXBt-g3KQAlMn-LV4wSdqfII5PwU|
+OLAK5uy_nnCYsn6_-pTPImZ_UqWiA3DxaaNczxEMA|hard rock
+OLAK5uy_nnN9DS-fyIfzCLTHvi9s5dGhvhFhmGYeo|psychedelic rock
+OLAK5uy_nnOwq7Kt8RYSdV45H-_RQC_CEge7zpQ1Q|90s
+OLAK5uy_nnpEqSSXskT3FlNQBeQBjzfC3BdWGMXSM|1971
+OLAK5uy_nNpWSAbcthQR3MiOdE7Z7zmM-yPsoEOBE|steely dan
+OLAK5uy_nNviG7A7YJM6hXKDYHSheEcy-G0ZY2-Tw|rock
+OLAK5uy_nOHurvpMmjqo5aYFCxC8E25zkQvliHEM8|classic rock
+OLAK5uy_noIcH0mBeZWrm6rU5jPW_Jya8ksytYcEg|rock
+OLAK5uy_nooo3JC0outjzVM0ApvBkpYiQ5wkRzBNo|funk
+OLAK5uy_no-vU9LxxJrL6bFY-xmQTHCxLcF-41y-A|classic rock
+OLAK5uy_noYlvmiTpl1yiZe77jpBiuIHdqVoEZuXo|country
+OLAK5uy_nPb6iug2QaD3yptHN4sCvSIqCUyR7pVKg|soul
+OLAK5uy_n-pdHwksMVR4C5B1H6_dmtNkJ-iKVgSKo|classic rock
+OLAK5uy_npsqlXDiCIU5J2Hvz6iHxTfFeZUf3tuH8|jazz
+OLAK5uy_nPUeM-5XX4WoMWkkzpnqVWZdMj0zKGAdo|progressive rock
+OLAK5uy_nq8TIfZ-S-rUV0seOM62g6Q0laHAni_VM|post-punk
+OLAK5uy_nqG96Z8zstHqd-PULzqLHakGadraYmEjI|progressive rock
+OLAK5uy_n_qg-cX94HK0ye9ARjsnOlbB32Jx2Vt4E|
+OLAK5uy_n_qg-cX94HK0ye9ARjsnOlbB32Jx2Vt4E|library
+OLAK5uy_n_qg-cX94HK0ye9ARjsnOlbB32Jx2Vt4E|rock
+OLAK5uy_nqIG2YEjCh4DEX7rj7nP3psr0WRSHDeH8|rock
+OLAK5uy_nQjwDAhgYABjZ9X1e5TunKwGvOkcHTb3s|soul
+OLAK5uy_nQU3QsLLg_l4dT8wNKtd0qOJ_0EwoDUIo|
+OLAK5uy_nQU3QsLLg_l4dT8wNKtd0qOJ_0EwoDUIo|80s
+OLAK5uy_nQZJkw-UdjOttfrJTIWo3Z3zeD9YkGYfs|alt-country
+OLAK5uy_nR58tkLDhg526MZrPiWFKvOmJr4XFeoKQ|progressive rock
+OLAK5uy_nr7ohxTFj02Z7O7eA_qlHzSmq83oSw8S0|southern rock
+OLAK5uy_nr8YnDrluwaR9wcLdR_mADsZAr3wMQrNc|1973
+OLAK5uy_nRCYWU0eoouz-p_SSkU2qD7XGRoeC9ztQ|classic rock
+OLAK5uy_nrEpf5AAIWuNyg6r-wLZCpVa0y6kfXfkA|hard rock
+OLAK5uy_nRHU8CpOy9HdclgOKop8rWO3m8HtCMqyI|blues
+OLAK5uy_nrTf4uK4d14vKnEk4dm0MBhS_nF2fAY0I|
+OLAK5uy_nrTf4uK4d14vKnEk4dm0MBhS_nF2fAY0I|pop
+OLAK5uy_nrukZ7g5IKTUEAygMuP2f4_TQ6Y3NpNbc|
+OLAK5uy_nSd6GJhWlAe8tiF02DFtYdIxGjEz7a_Ns|soul
+OLAK5uy_nSeoXsklJPX98VYBvZamZWomqOa08t76U|rock
+OLAK5uy_nsILyfm5bZ84Riyc1tmeFWwTkv64OcWS4|country
+OLAK5uy_nsJFFU4nNsAa7tW_MQITPT2faSufTVuGA|1977
+OLAK5uy_nSNWQFoy7C0TGYo63EH1R-WBxOrECV5mc|hard rock
+OLAK5uy_nSpdcZIperF5XmDth22lwwSPLwmWAQmTY|blues rock
+OLAK5uy_n-Sr2OC76SAe6oqg0uERdzoWZKrD2YMPk|
+OLAK5uy_nsWIaB744ISzHjaG7UNPW1OeGK1PE1Fho|alt-country
+OLAK5uy_nswo1jp2sgcPk7n2cCRlEiEMfA6xLEqHE|grunge
+OLAK5uy_ns_zqCLjZ6CXF0cji36OJNwTjH1YRYO_4|70s
+OLAK5uy_nT1dTnSx0PDBZQ6b0OKwypJWAobugeRWg|alt-country
+OLAK5uy_nt1EGRLs8dljkOjozHvbrbSy_QEzn316s|rock
+OLAK5uy_nTaZkl4XWgXm23DMuAVRmxetjvXCfvexw|classic rock
+OLAK5uy_ntjcypSvASYdFYdIopp6UPCoYiqV5aTiQ|1980
+OLAK5uy_ntJWsZuCtiYpMf2hA0crP4XVLi17eyTz0|singer-songwriter
+OLAK5uy_ntOvc5i945mgCJQQ1d8G4hbuYQ-czjMbU|grunge
+OLAK5uy_ntPPj4_x9NnIkT2ySBbOojRMuI4giHcZw|grunge
+OLAK5uy_nttS--VV4PWwOfKiK_21pM09b3oZZWSZ8|progressive rock
+OLAK5uy_nTY8Z2Yrq5vDuwGyNMlksPuBU6vOONhhI|rock
+OLAK5uy_nu7yA3Wy92xEvE0KVAbvr2ri07qszrWsw|00s
+OLAK5uy_nUDJoOUv9yLrBb2Ok4qSSihCSqk8B3dig|psychedelic rock
+OLAK5uy_nUN0Se9MxUILr7oxbyaFLW9j6rOcU8JxQ|classic rock
+OLAK5uy_nUW5pD1rcj8z7eTZgxkGnTPziEjB5mGMQ|
+OLAK5uy_nv8vd3O8DoowQMWp2K-ifou6lh7fseLrY|southern rock
+OLAK5uy_nVH40zVf3xneWh9HG1bmLuycuZPZoIE6A|
+OLAK5uy_nVH40zVf3xneWh9HG1bmLuycuZPZoIE6A|country
+OLAK5uy_nvlpZLPE7acPh4D5k2lvtdFCe68yEIqV4|jazz
+OLAK5uy_nvurVFXWLnwA3idjYmPGJdWNppPvF3yVY|heavy metal
+OLAK5uy_nVVQMBH7FJdzQIq9FMoHf60417YQKoONk|
+OLAK5uy_nVVQMBH7FJdzQIq9FMoHf60417YQKoONk|soundtrack
+OLAK5uy_nw6S0ePRCWdoP0IsrmoEzE2UHJ07PuhTY|punk
+OLAK5uy_nWrLKZO2HcTJnp7hwzeXOw8vZXG2TR7BU|classic rock
+OLAK5uy_nwXsZEiYU8LCqIVC0VJbtTMHEbjKUX7S8|blues rock
+OLAK5uy_nx4hPsA_kiH0KOqqY_rKSWt2v3jSMUsuA|classic rock
+OLAK5uy_nx4LqjNrBbNQF86kPPO2VMw_mGgg9oF9c|classic rock
+OLAK5uy_nXbjv25SY3_TzOWsqslQ1O8EB3MQzZ1_o|country
+OLAK5uy_nXBkfUrDF3y0NS6xdCm_fpGQgPaThkQKE|hard rock
+OLAK5uy_nXEs0NQCbTtTUHDjx6UXh2lwxODpPpXno|new wave
+OLAK5uy_nXJFT_0W_9S3VS_7clarTcz_nu16nKFmU|classic rock
+OLAK5uy_nXoczg_oafa8pniIiJoUW-uHyoRO_doew|jazz
+OLAK5uy_nXRGEGojgg78dY5pSB0zeH7c1wmZSg2uY|classic rock
+OLAK5uy_nxt5zR5rKu4azQk5aLEI8duv7u3_RuKYw|2006
+OLAK5uy_nYQveK4qDNsFjlxevk9y2cXTBdkxudnVA|horror punk
+OLAK5uy_nyS3OTRnDYFx3w_CKW9QTxbEyoKR0bwxk|classic rock
+OLAK5uy_nYspP4ppMZqQQ38qfoLJ9AwliD5rphJ6w|
+OLAK5uy_nYspP4ppMZqQQ38qfoLJ9AwliD5rphJ6w|country
+OLAK5uy_nzckiJGcgA8JYvv8Aj76rpk6-VuHBM1_Q|1975
+OLAK5uy_nzg4v05aNnFD-abBvioU-7_c-s48bNhF8|alternative rock
+OLAK5uy_nZkawnoZKcc_BaaSwEKtNdg5Qi6q4rfVQ|progressive rock
+OLAK5uy_nzLnF9XNOY8eLPgONX0HCR8iiKl8uWpGk|post-hardcore
+OLAK5uy_nzUiI00ZZ2n8s9NO20-QczPqJekPDj4go|soul
+PLAu_Y6V7IbIcZ-aQrckrjC67t77ekI--P|
+PLLIRtkuwE0TseYzsI4N-AEwNokkIx9jFy|
+PLLIRtkuwE0TseYzsI4N-AEwNokkIx9jFy|rock
+PLLqHvCY0wW0s34Ksj3fTwdwVzZFKovWZ8|
+PLuRfAMqRDX-a4i_gYKLPPScfhyW7E4ROC|
+PLuRfAMqRDX-ZQjRZ-r1gv2W58NLVetThF|
+PLvpYo_2ILJrwu5ccBynJ-umjVwgqi-Oqa|
+RDCLAK5uy_li40oRtkZfR06nf8rRzgRMraDx764TEN0|
+RDCLAK5uy_li40oRtkZfR06nf8rRzgRMraDx764TEN0|baroque
+RDCLAK5uy_li40oRtkZfR06nf8rRzgRMraDx764TEN0|cello
+RDCLAK5uy_li40oRtkZfR06nf8rRzgRMraDx764TEN0|classical
+RDCLAK5uy_li40oRtkZfR06nf8rRzgRMraDx764TEN0|instrumental
+```
+
+## File: data/plist.txt
+```
+
+```
+
+## File: data/spotify-api.txt
+```
+5faa90302f254fc7b4766f2bac1e5185
+```
+
+## File: lib/bkp/normalize-lib.sh.bkp
+```
+#!/usr/bin/env bash
+# DESC: Playlist normalization helpers for ytplm
+# TAGS: bash, sqlite, normalize, ytplm
+
+: <<'DOC'
+Normalization module for ytplm.
+
+Purpose:
+- identify playlists with inconsistent artist/album metadata
+- allow the user to choose or enter the correct values
+- sanitize custom values before showing the final confirmation
+- update all tracks in the chosen playlist to those values
+- save normalization rules for future rebuilds
+DOC
+
+list_inconsistent_playlists() {
+    local norm_log="${LOG_DIR:-$PROJECT_ROOT/logs}/inconsistent-playlists.log"
+
+    mkdir -p "$(dirname "$norm_log")" || return 1
+
+    sqlite3 -readonly "$DB" "
+        SELECT
+            playlist_id,
+            GROUP_CONCAT(DISTINCT COALESCE(NULLIF(TRIM(artist), ''), '[blank artist]')),
+            GROUP_CONCAT(DISTINCT COALESCE(NULLIF(TRIM(album), ''), '[blank album]')),
+            SUM(
+                CASE
+                    WHEN COALESCE(TRIM(artist), '') = ''
+                      OR COALESCE(TRIM(album), '') = ''
+                    THEN 1
+                    ELSE 0
+                END
+            ) AS blank_rows
+        FROM tracks
+        GROUP BY playlist_id
+        HAVING COUNT(
+                   DISTINCT COALESCE(NULLIF(TRIM(artist), ''), '[blank artist]')
+                         || ' - ' ||
+                         COALESCE(NULLIF(TRIM(album), ''), '[blank album]')
+               ) > 1
+            OR SUM(
+                   CASE
+                       WHEN COALESCE(TRIM(artist), '') = ''
+                         OR COALESCE(TRIM(album), '') = ''
+                       THEN 1
+                       ELSE 0
+                   END
+               ) > 0;
+    " | while IFS='|' read -r id artists albums blank_rows; do
+        local first_artist
+        local first_album
+        local suffix=""
+
+        first_artist=$(echo "$artists" | cut -d',' -f1)
+        first_album=$(echo "$albums" | cut -d',' -f1)
+
+        if [[ "${blank_rows:-0}" -gt 0 ]]; then
+            suffix=" [blank rows: $blank_rows]"
+        fi
+
+        echo "$id|$first_artist - $first_album$suffix"
+    done | tee "$norm_log"
+}
+
+normalize_playlist_id() {
+    local pid="$1"
+    local artist
+    local album
+    local combo
+    local selection
+    local confirm
+    local sel_artist=""
+    local sel_album=""
+    local raw_input_artist=""
+    local raw_input_album=""
+    local escaped_artist
+    local escaped_album
+    local raw_title=""
+    local display_artist
+    local display_album
+    local -a combos
+    local raw_db=""
+    local norm_rules_file="${DATA_DIR:-$PROJECT_ROOT/data}/normalization-rules.tsv"
+
+    if [[ -n "${RAW_DB:-}" ]]; then
+        raw_db="$RAW_DB"
+    elif [[ -n "${DATA_DIR:-}" ]]; then
+        raw_db="$DATA_DIR/raw-metadata.db"
+    else
+        raw_db="$PROJECT_ROOT/data/raw-metadata.db"
+    fi
+
+    if [[ -f "$raw_db" ]]; then
+        raw_title="$(sqlite3 -readonly "$raw_db" "
+            SELECT title
+            FROM raw_playlists
+            WHERE playlist_id = '$(sqlite_escape "$pid")'
+            LIMIT 1;
+        " 2>/dev/null)"
+    fi
+
+    echo -e "\nUnique artist/album combinations for playlist $pid:\n" >&2
+    [[ -n "${raw_title:-}" ]] && echo -e "Raw playlist title: ${CYAN}$raw_title${RESET}\n" >&2
+
+    mapfile -t combos < <(sqlite3 -readonly "$DB" "
+        SELECT DISTINCT
+            COALESCE(artist, '') || '|' || COALESCE(album, '')
+        FROM tracks
+        WHERE playlist_id = '$(sqlite_escape "$pid")';
+    ")
+
+    if [[ "${#combos[@]}" -eq 0 ]]; then
+        echo -e "${YELLOW}No track rows found for playlist ${pid}.${RESET}"
+        return 1
+    fi
+
+    for i in "${!combos[@]}"; do
+        artist="$(cut -d'|' -f1 <<< "${combos[$i]}")"
+        album="$(cut -d'|' -f2 <<< "${combos[$i]}")"
+
+        display_artist="$artist"
+        display_album="$album"
+
+        [[ -n "${display_artist//[[:space:]]/}" ]] || display_artist="[blank artist]"
+        [[ -n "${display_album//[[:space:]]/}" ]] || display_album="[blank album]"
+
+        printf "%2d) %s — %s\n" "$((i + 1))" "$display_artist" "$display_album"
+    done
+
+    echo " C) Enter custom artist and album"
+    echo " 0) Cancel"
+
+    while true; do
+        echo -ne "\nChoose correct combination (number, C for custom, or 0 to cancel): "
+        read -r selection
+
+        if [[ "$selection" == "0" ]]; then
+            echo -e "${YELLOW}Cancelled. Returning to playlist selection.${RESET}"
+            return 0
+
+        elif [[ "$selection" =~ ^[0-9]+$ ]] && (( selection >= 1 && selection <= ${#combos[@]} )); then
+            combo="${combos[$((selection - 1))]}"
+            sel_artist="$(cut -d'|' -f1 <<< "$combo")"
+            sel_album="$(cut -d'|' -f2 <<< "$combo")"
+
+            if [[ -z "${sel_artist//[[:space:]]/}" || -z "${sel_album//[[:space:]]/}" ]]; then
+                echo -e "${YELLOW}That selection contains a blank artist or album. Use C to enter custom values.${RESET}"
+                continue
+            fi
+
+            break
+
+        elif [[ "$selection" =~ ^[Cc]$ ]]; then
+            while true; do
+                echo -ne "Enter custom artist: "
+                read -r raw_input_artist
+                echo -ne "Enter custom album: "
+                read -r raw_input_album
+
+                sel_artist="$(sanitize_db_entry "$raw_input_artist")"
+                sel_album="$(sanitize_db_entry "$raw_input_album")"
+
+                if [[ -z "$sel_artist" || -z "$sel_album" ]]; then
+                    echo -e "${RED}Both artist and album must be non-empty after sanitizing.${RESET}"
+                    continue
+                fi
+
+                echo -e "\nYou entered:"
+                echo -e "  Artist: ${CYAN}$raw_input_artist${RESET}"
+                echo -e "  Album:  ${CYAN}$raw_input_album${RESET}"
+
+                echo -e "\nThis will be written to metadata.db:"
+                echo -e "  Artist: ${YELLOW}$sel_artist${RESET}"
+                echo -e "  Album:  ${YELLOW}$sel_album${RESET}"
+
+                echo -ne "\nIs this correct? (y/n): "
+                read -r confirm
+
+                if [[ "$confirm" =~ ^[Yy]$ ]]; then
+                    break 2
+                else
+                    echo -e "${YELLOW}Let's try again...${RESET}"
+                fi
+            done
+
+        else
+            echo -e "${RED}Invalid selection. Please enter a valid number, C for custom, or 0 to cancel.${RESET}"
+        fi
+    done
+
+    escaped_artist="$(sqlite_escape "$sel_artist")"
+    escaped_album="$(sqlite_escape "$sel_album")"
+
+    echo -e "\nUpdating tracks in playlist $pid to artist='${YELLOW}$sel_artist${RESET}', album='${YELLOW}$sel_album${RESET}'..."
+
+    sqlite3 "$DB" "
+        UPDATE tracks
+        SET artist = '$escaped_artist',
+            album  = '$escaped_album'
+        WHERE playlist_id = '$(sqlite_escape "$pid")';
+    " || {
+        echo -e "${RED}Failed to update playlist ${pid}.${RESET}"
+        return 1
+    }
+
+    mkdir -p "$(dirname "$norm_rules_file")" || {
+        echo -e "${RED}Failed to create rules directory.${RESET}"
+        return 1
+    }
+
+    if [[ ! -f "$norm_rules_file" ]]; then
+        printf 'playlist_id|artist|album\n' > "$norm_rules_file"
+    fi
+
+    printf '%s|%s|%s\n' "$pid" "$sel_artist" "$sel_album" >> "$norm_rules_file"
+
+    echo -e "${GREEN}Done.${RESET}"
+    echo -e "${CYAN}Saved rule:${RESET} $pid | $sel_artist | $sel_album"
+}
+
+normalize_main() {
+    local pick
+    local chosen_id
+    local id
+    local info
+    local -a entries
+
+    ensure_environment || return $?
+
+    echo -e "${CYAN}=== Normalize Playlist Artist/Album ===${RESET}"
+    echo
+
+    mapfile -t entries < <(list_inconsistent_playlists)
+
+    if [[ "${#entries[@]}" -eq 0 ]]; then
+        echo -e "${GREEN}All playlists appear to be normalized.${RESET}"
+        return 0
+    fi
+
+    echo "Playlists needing normalization:"
+    echo
+
+    for i in "${!entries[@]}"; do
+        id="${entries[$i]%%|*}"
+        info="${entries[$i]#*|}"
+        printf "%2d) %s • %s\n" "$((i + 1))" "$id" "$info"
+    done
+
+    while true; do
+        echo -ne "\nChoose playlist to normalize (number, or 0 to return): "
+        read -r pick
+
+        if [[ "$pick" == "0" ]]; then
+            return 0
+        elif [[ "$pick" =~ ^[0-9]+$ ]] && (( pick >= 1 && pick <= ${#entries[@]} )); then
+            chosen_id="${entries[$((pick - 1))]%%|*}"
+            normalize_playlist_id "$chosen_id"
+            return $?
+        else
+            echo -e "${RED}Invalid selection. Please enter a number between 1 and ${#entries[@]}, or 0 to return.${RESET}"
+        fi
+    done
+}
+```
+
+## File: lib/bootstrap.sh
+```bash
+#!/usr/bin/env bash
+# DESC: Bootstrap ytplm runtime environment
+# TAGS: bash, sqlite3, setup, bootstrap, ytplm
+
+: <<'DOC'
+Ensures the ytplm runtime environment exists and is usable.
+
+What it does:
+- Loads config.sh if needed
+- Verifies required dependencies for bootstrap
+- Creates required directories/files
+- Initializes the SQLite database schema if missing
+
+Primary function:
+- ensure_environment
+
+Compatibility alias:
+- initialize_environment
+
+Intended use:
+source "lib/config.sh"
+source "lib/bootstrap.sh"
+ensure_environment
+DOC
+
+# Load config if this file is sourced standalone and the caller has not done so.
+if [[ -z "${YTPLM_CONFIG_LOADED:-}" ]]; then
+    _BOOTSTRAP_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+    source "${_BOOTSTRAP_DIR}/config.sh"
+fi
+
+bootstrap_info() {
+    echo -e "${CYAN}[INFO] $*${RESET}"
+}
+
+bootstrap_warn() {
+    echo -e "${YELLOW}[WARN] $*${RESET}"
+}
+
+bootstrap_error() {
+    echo -e "${RED}Error:${RESET} $*" >&2
+}
+
+require_command() {
+    local cmd="$1"
+
+    if ! command -v "$cmd" >/dev/null 2>&1; then
+        bootstrap_error "Required command not found: $cmd"
+        return 1
+    fi
+}
+
+ensure_directories() {
+    mkdir -p "$BASE_DIR" || {
+        bootstrap_error "Failed to create base directory: $BASE_DIR"
+        return 1
+    }
+}
+
+ensure_files() {
+    local playlist_file="${PLAYLIST_FILE:-$BASE_DIR/plist.txt}"
+
+    if [[ ! -f "$playlist_file" ]]; then
+        : > "$playlist_file" || {
+            bootstrap_error "Failed to create playlist file: $playlist_file"
+            return 1
+        }
+    fi
+
+    if [[ ! -f "$LOG_FILE" ]]; then
+        : > "$LOG_FILE" || {
+            bootstrap_error "Failed to create log file: $LOG_FILE"
+            return 1
+        }
+    fi
+}
+
+initialize_database() {
+    if ! sqlite3 "$DB_FULL_PATH" <<'EOF'
+PRAGMA foreign_keys = ON;
+
+CREATE TABLE IF NOT EXISTS tracks (
+    id TEXT PRIMARY KEY,
+    playlist_id TEXT NOT NULL,
+    downloaded INTEGER DEFAULT 0,
+    tagged INTEGER DEFAULT 0,
+    genre TEXT,
+    track_number INTEGER NOT NULL,
+    artist TEXT NOT NULL,
+    album TEXT NOT NULL,
+    title TEXT NOT NULL,
+    thumbnail_url TEXT
+);
+
+CREATE INDEX IF NOT EXISTS idx_playlist_id ON tracks(playlist_id);
+CREATE INDEX IF NOT EXISTS idx_track_number ON tracks(track_number);
+CREATE INDEX IF NOT EXISTS idx_downloaded ON tracks(downloaded);
+EOF
+    then
+        bootstrap_error "Failed to initialize database: $DB_FULL_PATH"
+        return "${EXIT_DB_ERROR:-4}"
+    fi
+}
+
+ensure_environment() {
+    require_command sqlite3 || return "${EXIT_DEPENDENCY_MISSING:-3}"
+
+    ensure_directories || return $?
+    ensure_files || return $?
+    initialize_database || return $?
+
+    return "${EXIT_SUCCESS:-0}"
+}
+
+# Compatibility alias for older scripts that may call this name.
+initialize_environment() {
+    ensure_environment
+}
+```
+
+## File: lib/common.sh
+```bash
+#!/usr/bin/env bash
+# DESC: Common shared helpers for ytplm
+# TAGS: bash, logging, sqlite, helpers, ytplm
+
+: <<'DOC'
+Common shared helpers used across ytplm modules.
+
+Provides:
+- log_info
+- log_error
+- log_debug
+- sqlite_escape
+- sanitize_db_entry
+- sanitize_filename
+DOC
+
+log_info() {
+    local color="$1"
+    shift
+    echo -e "${color}[INFO] $*${RESET}"
+}
+
+log_error() {
+    echo "[ERROR] $*" >&2
+    echo "[ERROR] $*" >> "$LOG_FILE"
+}
+
+log_debug() {
+    echo "[DEBUG] $*" >> "$LOG_FILE"
+}
+
+sqlite_escape() {
+    local input="$1"
+    printf '%s\n' "$input" | sed "s/'/''/g" | tr -d '\0'
+}
+
+sanitize_db_entry() {
+    local input="$1"
+    printf '%s' "$input" |
+        tr -d '\000' |
+        sed 's/[[:space:]]\+/ /g; s/^ //; s/ $//'
+}
+
+sanitize_filename() {
+    local input="$1"
+
+    printf '%s' "$input" |
+        tr -d '\000' |
+        sed '
+            s#[/\\:*?"<>|]# #g
+            s/[[:cntrl:]]//g
+            s/[[:space:]]\+/ /g
+            s/^ *//
+            s/ *$//
+            s/[ .-]*$//
+            s/^[ .-]*//
+        '
+}
+```
+
+## File: lib/config.sh
+```bash
+#!/usr/bin/env bash
+
+[[ -n "${YTPLM_CONFIG_LOADED:-}" ]] && return 0
+readonly YTPLM_CONFIG_LOADED=1
+
+# DESC: Shared configuration for ytplm
+# TAGS: bash, config, sqlite, ytplm
+
+_CONFIG_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+readonly CONFIG_DIR="$_CONFIG_DIR"
+readonly PROJECT_ROOT="$(cd -- "$CONFIG_DIR/.." && pwd)"
+
+# --- Path Configuration ---
+readonly BASE_DIR="$PROJECT_ROOT/data"
+readonly DB_FILE="metadata.db"
+readonly DB_FULL_PATH="$BASE_DIR/$DB_FILE"
+readonly DB="$DB_FULL_PATH"
+readonly RAW_DB_PATH="${BASE_DIR}/raw-metadata.db"
+
+readonly PLAYLIST_FILE="$BASE_DIR/plist.txt"
+readonly LOG_FILE="$BASE_DIR/logfile"
+readonly NORMALIZE_RULES="$BASE_DIR/normalization-rules.tsv"
+
+# Script and Asset Paths
+readonly SANITY_AWK="${CONFIG_DIR}/ytplm_sanitize.awk"
+readonly APPLY_NORM_SCRIPT="${PROJECT_ROOT}/tools/apply-normalization-rules.sh"
+
+# --- Environment & API ---
+readonly DOWNLOAD_DIR="$HOME/Music"
+readonly LASTFM_API_KEY="b4dae3460a85d9b4b646216a02562bd0"
+export SPOTIFY_CLIENT_ID='5faa90302f254fc7b4766f2bac1e5185'
+export SPOTIFY_CLIENT_SECRET='12039fb4b6be454f9dce84b637b3b0ed'
+
+# --- UI & Formatting ---
+readonly RED="\e[31m"
+readonly GREEN="\e[32m"
+readonly YELLOW="\e[33m"
+readonly BLUE="\e[34m"
+readonly CYAN="\e[36m"
+readonly RESET="\e[0m"
+
+readonly SCRIPT_NAME="$(basename "$0")"
+readonly TRACK_NUMBER_FORMAT="%02d"
+
+# --- Defaults & Exit Codes ---
+readonly DEFAULT_PLAYLIST_TITLE="Untitled Playlist"
+readonly DEFAULT_TRACK_TITLE="Untitled Track"
+readonly DEFAULT_ARTIST="Unknown Artist"
+readonly DEFAULT_ALBUM="Unknown Album"
+
+readonly EXIT_SUCCESS=0
+readonly EXIT_INVALID_ARGS=1
+readonly EXIT_FILE_NOT_FOUND=2
+readonly EXIT_DEPENDENCY_MISSING=3
+readonly EXIT_DB_ERROR=4
+```
+
+## File: lib/download-db.sh
+```bash
+#!/usr/bin/env bash
+# DESC: Download database helpers for ytplm
+# TAGS: bash, sqlite, download, db, ytplm
+
+: <<'DOC'
+Download database helpers for ytplm.
+
+Responsibilities:
+- read playlist/track metadata needed by downloads
+- list playlists eligible for download
+- read/write cached genre values
+- update downloaded/tagged state in SQLite
+DOC
+
+get_playlist_info() {
+    local playlist_id="$1"
+
+    sqlite3 -separator '|' "$DB" "
+        SELECT artist, album
+        FROM tracks
+        WHERE playlist_id = '$(sqlite_escape "$playlist_id")'
+        LIMIT 1;
+    "
+}
+
+get_playlist_thumbnail() {
+    local playlist_id="$1"
+
+    sqlite3 "$DB" "
+        SELECT thumbnail_url
+        FROM tracks
+        WHERE playlist_id = '$(sqlite_escape "$playlist_id")'
+        LIMIT 1;
+    "
+}
+
+get_playlist_first_track() {
+    local playlist_id="$1"
+
+    sqlite3 "$DB" "
+        SELECT id
+        FROM tracks
+        WHERE playlist_id = '$(sqlite_escape "$playlist_id")'
+        ORDER BY track_number
+        LIMIT 1;
+    "
+}
+
+get_playlist_track_count() {
+    local playlist_id="$1"
+
+    sqlite3 "$DB" "
+        SELECT COUNT(*)
+        FROM tracks
+        WHERE playlist_id = '$(sqlite_escape "$playlist_id")';
+    "
+}
+
+get_playlist_genre() {
+    local playlist_id="$1"
+
+    sqlite3 "$DB" "
+        SELECT genre
+        FROM tracks
+        WHERE playlist_id = '$(sqlite_escape "$playlist_id")'
+          AND genre IS NOT NULL
+          AND TRIM(genre) != ''
+        LIMIT 1;
+    "
+}
+
+update_playlist_genre() {
+    local playlist_id="$1"
+    local genre="$2"
+
+    sqlite3 "$DB" "
+        UPDATE tracks
+        SET genre = '$(sqlite_escape "$genre")'
+        WHERE playlist_id = '$(sqlite_escape "$playlist_id")';
+    "
+}
+
+list_downloadable_playlists() {
+    sqlite3 -separator '|' "$DB" "
+        SELECT
+            playlist_id,
+            artist,
+            album,
+            COUNT(*) AS total_tracks,
+            SUM(CASE WHEN downloaded = 0 THEN 1 ELSE 0 END) AS remaining
+        FROM tracks
+        WHERE artist IS NOT NULL
+          AND TRIM(artist) != ''
+          AND album IS NOT NULL
+          AND TRIM(album) != ''
+        GROUP BY playlist_id
+        HAVING remaining > 0
+           AND COUNT(DISTINCT artist || '|' || album) = 1
+        ORDER BY artist COLLATE NOCASE, album COLLATE NOCASE;
+    "
+}
+
+get_playlist_track_rows() {
+    local playlist_id="$1"
+
+    sqlite3 -separator '|' "$DB" "
+        SELECT track_number, title, id
+        FROM tracks
+        WHERE playlist_id = '$(sqlite_escape "$playlist_id")'
+          AND downloaded = 0
+        ORDER BY track_number;
+    "
+}
+
+mark_track_downloaded() {
+    local track_id="$1"
+
+    sqlite3 "$DB" "
+        UPDATE tracks
+        SET downloaded = 1
+        WHERE id = '$(sqlite_escape "$track_id")';
+    "
+}
+
+mark_track_tagged() {
+    local track_id="$1"
+
+    sqlite3 "$DB" "
+        UPDATE tracks
+        SET tagged = 1
+        WHERE id = '$(sqlite_escape "$track_id")';
+    "
+}
+```
+
+## File: lib/download-genre.sh
+```bash
+#!/usr/bin/env bash
+# DESC: Download genre helpers for ytplm
+# TAGS: bash, curl, jq, genre, lastfm, ytplm
+
+: <<'DOC'
+Genre helpers for ytplm downloads.
+
+Responsibilities:
+- fetch album genre from Last.fm
+- sanitize returned genre data
+- cache genre once per playlist in SQLite
+- reuse cached genre on later downloads
+DOC
+
+fetch_lastfm_genre() {
+    local artist="$1"
+    local album="$2"
+    local response
+    local genre
+
+    [[ -n "${LASTFM_API_KEY:-}" ]] || {
+        log_debug "LASTFM_API_KEY is empty; skipping genre lookup"
+        return 1
+    }
+
+    response="$(
+        curl -fsS --get 'https://ws.audioscrobbler.com/2.0/' \
+            --data-urlencode "method=album.getinfo" \
+            --data-urlencode "api_key=$LASTFM_API_KEY" \
+            --data-urlencode "artist=$artist" \
+            --data-urlencode "album=$album" \
+            --data-urlencode "format=json" \
+            2>>"$LOG_FILE"
+    )" || {
+        log_error "Last.fm genre lookup failed for: $artist - $album"
+        return 1
+    }
+
+    genre="$(
+        jq -r '
+            .album.tags.tag
+            | if type == "array" and length > 0 then .[0].name
+              elif type == "object" then .name
+              else empty end
+        ' <<< "$response" 2>>"$LOG_FILE"
+    )"
+
+    genre="$(sanitize_db_entry "${genre:-}")"
+
+    [[ -n "$genre" ]] || return 1
+
+    printf '%s\n' "$genre"
+    return 0
+}
+
+ensure_playlist_genre() {
+    local playlist_id="$1"
+    local artist="$2"
+    local album="$3"
+    local cached_genre
+    local fetched_genre
+
+    cached_genre="$(get_playlist_genre "$playlist_id")"
+    if [[ -n "$cached_genre" ]]; then
+        printf '%s\n' "$cached_genre"
+        return 0
+    fi
+
+    fetched_genre="$(fetch_lastfm_genre "$artist" "$album")" || {
+        log_debug "No genre fetched for playlist $playlist_id ($artist - $album)"
+        return 1
+    }
+
+    update_playlist_genre "$playlist_id" "$fetched_genre" || {
+        log_error "Failed to cache genre for playlist: $playlist_id"
+        return 1
+    }
+
+    printf '%s\n' "$fetched_genre"
+    return 0
+}
+```
+
+## File: lib/download-lib.sh
+```bash
+#!/usr/bin/env bash
+# DESC: Download orchestration for ytplm
+# TAGS: bash, download, orchestration, ytplm
+
+: <<'DOC'
+Download orchestration module for ytplm.
+
+Responsibilities:
+- coordinate playlist download flow
+- rely on specialized helpers for DB, genre, tagging, and UI
+- expose download_main and download_playlist_by_id
+DOC
+
+download_playlist_by_id() {
+    local playlist_id="$1"
+    local artist
+    local album
+    local genre=""
+    local safe_artist
+    local safe_album
+    local cover_dir
+    local total_tracks
+
+    IFS='|' read -r artist album <<< "$(get_playlist_info "$playlist_id")"
+
+    if [[ -z "${artist:-}" || -z "${album:-}" ]]; then
+        log_error "Could not resolve artist/album for playlist: $playlist_id"
+        return 1
+    fi
+
+    safe_artist="$(sanitize_filename "$artist")"
+    safe_album="$(sanitize_filename "$album")"
+
+    ensure_download_dirs "$artist" "$album" "$safe_artist" "$safe_album" || return 1
+
+    cover_dir="$DOWNLOAD_DIR/$safe_artist/$safe_album"
+
+    log_info "$YELLOW" "
+Downloading:
+$artist
+$album"
+
+    if genre="$(ensure_playlist_genre "$playlist_id" "$artist" "$album")"; then
+        echo "✓ Genre: $genre"
+    else
+        echo "• Genre: unavailable"
+        genre=""
+    fi
+
+    ensure_album_art "$playlist_id" "$cover_dir"
+
+    total_tracks="$(get_playlist_track_count "$playlist_id")"
+
+    while IFS='|' read -r track_number title track_id; do
+        local safe_title
+        local filename
+
+        printf "${GREEN}[%02d/%s]${RESET} %s\n" "$track_number" "$total_tracks" "$title"
+
+        safe_title="$(sanitize_filename "$title")"
+        filename="$DOWNLOAD_DIR/$safe_artist/$safe_album/$(printf "%02d - %s.opus" "$track_number" "$safe_title")"
+
+        if reconcile_existing_file "$filename" "$track_id" "$title" "$artist" "$album" "$genre" "$playlist_id"; then
+            continue
+        fi
+
+        if ! download_track_file "$track_id" "$filename"; then
+            log_error "Download failed for track: $title ($track_id)"
+            echo "An error occurred. Check $LOG_FILE for details."
+            continue
+        fi
+
+        if [[ -s "$filename" ]]; then
+            mark_track_downloaded "$track_id"
+
+            if ! tag_opus_file "$filename" "$title" "$artist" "$album" "$genre" "$track_id" "$playlist_id"; then
+                log_error "Tagging failed for track: $title ($track_id)"
+            fi
+        else
+            [[ -f "$filename" ]] && rm -f "$filename"
+            log_error "Downloaded file missing or empty: $filename"
+        fi
+    done < <(get_playlist_track_rows "$playlist_id")
+
+    return 0
+}
+
+download_main() {
+    local download_all=false
+    local -a selected_ids=()
+
+    ensure_environment || return $?
+    validate_download_dependencies || return $?
+
+    case "${1:-}" in
+        --all|-a)
+            download_all=true
+            shift
+            ;;
+    esac
+
+    if [[ "$download_all" == true ]]; then
+        local playlists
+        local pid
+        local artist
+        local album
+        local total
+        local remaining
+
+        playlists="$(list_downloadable_playlists)"
+
+        if [[ -z "$playlists" ]]; then
+            echo -e "${RED}No playlists available for download.${RESET}"
+            return 0
+        fi
+
+        while IFS='|' read -r pid artist album total remaining; do
+            selected_ids+=("$pid")
+        done <<< "$playlists"
+
+        echo
+        echo "Auto mode: downloading ALL available playlists"
+    else
+        prompt_for_playlist_selection selected_ids || return 0
+    fi
+
+    for playlist_id in "${selected_ids[@]}"; do
+        download_playlist_by_id "$playlist_id"
+    done
+
+    return "${EXIT_SUCCESS:-0}"
+}
+```
+
+## File: lib/download-tagging.sh
+```bash
+#!/usr/bin/env bash
+# DESC: Download file and tagging helpers for ytplm
+# TAGS: bash, ffmpeg, yt-dlp, download, tagging, ytplm
+
+: <<'DOC'
+Download file/tagging helpers for ytplm.
+
+Responsibilities:
+- ensure target download directories exist
+- tag downloaded or existing opus files
+- download album art
+- reconcile DB state with existing canonical files
+- download track audio files
+DOC
+
+ensure_download_dirs() {
+    local artist="$1"
+    local album="$2"
+    local safe_artist="$3"
+    local safe_album="$4"
+
+    mkdir -p "$DOWNLOAD_DIR" || {
+        log_error "Failed to create download root: $DOWNLOAD_DIR"
+        return 1
+    }
+
+    mkdir -p "$DOWNLOAD_DIR/$safe_artist/$safe_album" || {
+        log_error "Failed to create album directory for: $artist - $album"
+        return 1
+    }
+
+    return 0
+}
+
+tag_opus_file() {
+    local infile="$1"
+    local title="$2"
+    local artist="$3"
+    local album="$4"
+    local genre="$5"
+    local track_id="$6"
+    local playlist_id="$7"
+    local tmpfile
+    local basename_only
+    local track_number
+    local -a ffmpeg_cmd
+
+    tmpfile="$(mktemp --suffix=".opus")"
+    basename_only="$(basename "$infile" .opus)"
+    track_number="${basename_only%% -*}"
+
+    ffmpeg_cmd=(
+        ffmpeg -nostdin -loglevel error -y
+        -i "$infile"
+        -c copy
+        -metadata "artist=$artist"
+        -metadata "album=$album"
+        -metadata "title=$title"
+        -metadata "track=$track_number"
+        -metadata "track_id=$track_id"
+        -metadata "playlist_id=$playlist_id"
+    )
+
+    if [[ -n "$genre" ]]; then
+        ffmpeg_cmd+=(-metadata "genre=$genre")
+    fi
+
+    ffmpeg_cmd+=("$tmpfile")
+
+    if "${ffmpeg_cmd[@]}"; then
+        if [[ -s "$tmpfile" ]]; then
+            mv "$tmpfile" "$infile"
+            mark_track_tagged "$track_id"
+            return 0
+        fi
+    fi
+
+    rm -f "$tmpfile"
+    return 1
+}
+
+ensure_album_art() {
+    local playlist_id="$1"
+    local cover_dir="$2"
+    local thumb_url
+    local track_id
+
+    if [[ -f "$cover_dir/folder.jpg" ]]; then
+        echo "✓ Album art already exists"
+        return 0
+    fi
+
+    thumb_url="$(get_playlist_thumbnail "$playlist_id")"
+    if [[ -z "$thumb_url" ]]; then
+        echo "  ✗ No thumbnail URL available"
+        return 0
+    fi
+
+    track_id="$(get_playlist_first_track "$playlist_id")"
+    if [[ -z "$track_id" ]]; then
+        echo "  ✗ No track ID found for album art download"
+        return 0
+    fi
+
+    echo "⬇ Downloading album art..."
+
+    if yt-dlp --cookies-from-browser chrome --write-thumbnail --skip-download --convert-thumbnails jpg \
+        --output "$cover_dir/cover" \
+        "https://www.youtube.com/watch?v=$track_id" >>"$LOG_FILE" 2>&1; then
+        if [[ -f "$cover_dir/cover.jpg" ]]; then
+            mv "$cover_dir/cover.jpg" "$cover_dir/folder.jpg"
+            echo "  ✓ Downloaded album art"
+            return 0
+        fi
+    fi
+
+    echo "  ✗ Failed to download album art"
+    rm -f "$cover_dir/cover.jpg"
+    return 0
+}
+
+reconcile_existing_file() {
+    local filename="$1"
+    local track_id="$2"
+    local title="$3"
+    local artist="$4"
+    local album="$5"
+    local genre="$6"
+    local playlist_id="$7"
+
+    if [[ ! -f "$filename" ]]; then
+        return 1
+    fi
+
+    mark_track_downloaded "$track_id"
+
+    if ! tag_opus_file "$filename" "$title" "$artist" "$album" "$genre" "$track_id" "$playlist_id"; then
+        log_error "Failed to retag existing file: $filename"
+        return 1
+    fi
+
+    return 0
+}
+
+download_track_file() {
+    local track_id="$1"
+    local filename="$2"
+
+    if yt-dlp --cookies-from-browser chrome -f bestaudio --extract-audio --audio-format opus \
+        --output "$filename" \
+        --force-overwrites \
+        "https://music.youtube.com/watch?v=$track_id" \
+        --no-warnings >>"$LOG_FILE" 2>&1; then
+        return 0
+    fi
+
+    return 1
+}
+```
+
+## File: lib/download-ui.sh
+```bash
+#!/usr/bin/env bash
+# DESC: Download UI and selection helpers for ytplm
+# TAGS: bash, ui, prompts, download, ytplm
+
+: <<'DOC'
+Download UI helpers for ytplm.
+
+Responsibilities:
+- validate download-time dependencies
+- prompt for playlist selection
+- present available playlists to the user
+DOC
+
+validate_download_dependencies() {
+    local missing=0
+
+    if ! command -v sqlite3 >/dev/null 2>&1; then
+        log_error "Required command not found: sqlite3"
+        missing=1
+    fi
+
+    if ! command -v yt-dlp >/dev/null 2>&1; then
+        log_error "Required command not found: yt-dlp"
+        missing=1
+    fi
+
+    if ! command -v ffmpeg >/dev/null 2>&1; then
+        log_error "Required command not found: ffmpeg"
+        missing=1
+    fi
+
+    if ! command -v jq >/dev/null 2>&1; then
+        log_error "Required command not found: jq"
+        missing=1
+    fi
+
+    if ! command -v curl >/dev/null 2>&1; then
+        log_error "Required command not found: curl"
+        missing=1
+    fi
+
+    if [[ "$missing" -ne 0 ]]; then
+        return "${EXIT_DEPENDENCY_MISSING:-3}"
+    fi
+
+    return 0
+}
+
+prompt_for_playlist_selection() {
+    local -n _selected_ids_ref=$1
+    local playlists
+    local i=1
+    local -A idx_to_id=()
+    local -a playlist_ids=()
+    local pid
+    local artist
+    local album
+    local total
+    local remaining
+    local idx
+
+    playlists="$(list_downloadable_playlists)"
+
+    if [[ -z "$playlists" ]]; then
+        echo -e "${RED}No playlists available for download.${RESET}"
+        return 1
+    fi
+
+    echo -e "Available playlists:\n"
+    while IFS='|' read -r pid artist album total remaining; do
+        echo "$i) $artist - $album"
+        idx_to_id[$i]="$pid"
+        playlist_ids+=("$pid")
+        ((i++))
+    done <<< "$playlists"
+
+    echo "0) Download ALL playlists"
+
+    while true; do
+        echo -ne "\nChoose playlist to download (number or press Enter to cancel): "
+        read -r idx
+
+        if [[ -z "$idx" ]]; then
+            return 1
+        elif [[ "$idx" == "0" ]]; then
+            _selected_ids_ref=("${playlist_ids[@]}")
+            return 0
+        elif [[ -n "${idx_to_id[$idx]:-}" ]]; then
+            _selected_ids_ref=("${idx_to_id[$idx]}")
+            return 0
+        else
+            echo "Invalid choice."
+        fi
+    done
+}
+```
+
+## File: lib/functions.sh
+```bash
+#!/usr/bin/env bash
+# DESC: Compatibility shim for shared ytplm helpers
+# TAGS: bash, helpers, compatibility, ytplm
+
+: <<'DOC'
+Compatibility wrapper for older code that still sources functions.sh.
+
+Source of truth:
+- shared helpers now live in lib/common.sh
+
+This file should stay minimal and should not grow new logic.
+DOC
+
+_FUNCTIONS_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+source "${_FUNCTIONS_DIR}/common.sh"
+```
+
+## File: lib/metadata-old.sh
+```bash
+#!/usr/bin/env bash
+# DESC: Metadata fetching and database update logic for ytplm
+# TAGS: bash, yt-dlp, jq, sqlite, metadata, ytplm
+
+: <<'DOC'
+Metadata feature module for ytplm.
+
+Responsibilities:
+- parse URL/file inputs
+- detect playlist vs single-track URLs
+- fetch metadata with yt-dlp
+- parse metadata with jq
+- insert/update track rows in SQLite
+
+Expected callers:
+- source config.sh
+- source bootstrap.sh
+- source common.sh
+- source metadata.sh
+- call get_metadata_main "$@"
+DOC
+
+is_playlist_url() {
+    local url="$1"
+
+    if [[ "$url" == *"list="* ]]; then
+        return 0
+    fi
+
+    if [[ "$url" =~ ^[A-Za-z0-9_-]{20,}$ ]]; then
+        return 0
+    fi
+
+    return 1
+}
+
+normalize_playlist_url() {
+    local input="$1"
+    local playlist_id
+
+    if [[ "$input" == *"music.youtube.com"* ]] && [[ "$input" == *"list="* ]]; then
+        echo "$input"
+        return 0
+    fi
+
+    if [[ "$input" =~ ^[A-Za-z0-9_-]{20,}$ ]]; then
+        echo "https://music.youtube.com/playlist?list=$input"
+        return 0
+    fi
+
+    if [[ "$input" == *"youtube.com"* ]] && [[ "$input" == *"list="* ]]; then
+        playlist_id=$(echo "$input" | grep -oP 'list=\K[^&]+')
+        if [[ -n "$playlist_id" ]]; then
+            echo "https://music.youtube.com/playlist?list=$playlist_id"
+            return 0
+        fi
+    fi
+
+    log_error "Invalid playlist URL or ID format: $input"
+    return 1
+}
+
+extract_playlist_id() {
+    local input="$1"
+    local playlist_id
+
+    if [[ "$input" =~ ^[A-Za-z0-9_-]{20,}$ ]]; then
+        echo "$input"
+        return 0
+    fi
+
+    if [[ "$input" == *"list="* ]]; then
+        playlist_id=$(echo "$input" | grep -oP 'list=\K[^&]+') || {
+            log_error "Invalid playlist URL format: $input"
+            return 1
+        }
+
+        [[ -n "$playlist_id" ]] || {
+            log_error "Could not extract playlist ID from: $input"
+            return 1
+        }
+
+        echo "$playlist_id"
+        return 0
+    fi
+
+    log_error "Invalid playlist URL or ID format: $input"
+    return 1
+}
+
+validate_metadata_dependencies() {
+    local missing=0
+
+    if ! command -v yt-dlp >/dev/null 2>&1; then
+        log_error "Required command not found: yt-dlp"
+        missing=1
+    fi
+
+    if ! command -v jq >/dev/null 2>&1; then
+        log_error "Required command not found: jq"
+        missing=1
+    fi
+
+    if [[ "$missing" -ne 0 ]]; then
+        return "${EXIT_DEPENDENCY_MISSING:-3}"
+    fi
+
+    return 0
+}
+
+fetch_playlist_metadata() {
+    local url="$1"
+    local metadata
+
+    log_debug "Fetching playlist metadata for: $url"
+
+    metadata=$(yt-dlp --flat-playlist --dump-single-json "$url" 2>>"$LOG_FILE") || {
+        log_error "Failed to fetch playlist metadata for: $url"
+        return 1
+    }
+
+    echo "$metadata"
+}
+
+fetch_track_metadata() {
+    local track_id="$1"
+    local metadata
+
+    log_debug "Fetching track metadata for: $track_id"
+
+    metadata=$(yt-dlp --dump-json "https://www.youtube.com/watch?v=${track_id}" 2>>"$LOG_FILE") || {
+        log_error "Failed to fetch track metadata for: $track_id"
+        return 1
+    }
+
+    if ! echo "$metadata" | jq empty 2>/dev/null; then
+        log_error "Invalid JSON response for track: $track_id"
+        return 1
+    fi
+
+    echo "$metadata"
+}
+
+extract_json_field() {
+    local json="$1"
+    local field="$2"
+    local default="$3"
+    local value
+
+    value=$(jq -r ".$field // \"$default\"" <<< "$json" 2>>"$LOG_FILE") || {
+        log_error "Failed to parse JSON field: $field"
+        echo "$default"
+        return 1
+    }
+
+    echo "$value"
+}
+
+track_exists() {
+    local track_id="$1"
+    local count
+
+    count=$(sqlite3 "$DB" "SELECT COUNT(*) FROM tracks WHERE id = '$(sqlite_escape "$track_id")';")
+    [[ "$count" -gt 0 ]]
+}
+
+insert_track() {
+    local track_id="$1"
+    local playlist_id="$2"
+    local track_number="$3"
+    local title="$4"
+    local artist="$5"
+    local album="$6"
+    local thumbnail_url="$7"
+
+    if ! sqlite3 "$DB" <<EOF
+INSERT OR REPLACE INTO tracks (
+    id,
+    playlist_id,
+    track_number,
+    title,
+    artist,
+    album,
+    thumbnail_url
+) VALUES (
+    '$(sqlite_escape "$track_id")',
+    '$(sqlite_escape "$playlist_id")',
+    $track_number,
+    '$(sqlite_escape "$title")',
+    '$(sqlite_escape "$artist")',
+    '$(sqlite_escape "$album")',
+    '$(sqlite_escape "$thumbnail_url")'
+);
+EOF
+    then
+        log_error "Failed to insert track: $track_id"
+        return 1
+    fi
+}
+
+get_playlist_track_count() {
+    local playlist_id="$1"
+    sqlite3 "$DB" "SELECT COUNT(*) FROM tracks WHERE playlist_id = '$(sqlite_escape "$playlist_id")';"
+}
+
+process_track() {
+    local track_id="$1"
+    local playlist_id="$2"
+    local track_number="$3"
+    local index_display="$4"
+    local total_tracks="$5"
+
+    if track_exists "$track_id"; then
+        local existing_title
+        existing_title=$(sqlite3 "$DB" "SELECT title FROM tracks WHERE id = '$(sqlite_escape "$track_id")';")
+        echo -e "${RED}[$index_display/$total_tracks] Exists:${RESET} $existing_title"
+        return 0
+    fi
+
+    local metadata title artist album thumbnail_url
+    metadata=$(fetch_track_metadata "$track_id") || return 1
+    title=$(sanitize_db_entry "$(extract_json_field "$metadata" "title" "$DEFAULT_TRACK_TITLE")")
+    artist=$(sanitize_db_entry "$(extract_json_field "$metadata" "artist" "$DEFAULT_ARTIST")")
+    album=$(sanitize_db_entry "$(extract_json_field "$metadata" "album" "$DEFAULT_ALBUM")")
+    thumbnail_url=$(extract_json_field "$metadata" "thumbnail" "")
+
+    echo -e "${GREEN}[$index_display/$total_tracks] ${RESET}$title"
+
+    insert_track "$track_id" "$playlist_id" "$track_number" "$title" "$artist" "$album" "$thumbnail_url" || {
+        log_error "Failed to insert track: $track_id"
+        return 1
+    }
+
+    return 0
+}
+
+process_playlist() {
+    local input="$1"
+    local url playlist_id playlist_metadata playlist_title
+    local -a track_ids
+    local total_tracks new_count
+
+    playlist_id=$(extract_playlist_id "$input") || return 1
+    url="https://music.youtube.com/playlist?list=$playlist_id"
+
+    playlist_metadata=$(fetch_playlist_metadata "$url") || return 1
+    playlist_title=$(extract_json_field "$playlist_metadata" "title" "$DEFAULT_PLAYLIST_TITLE")
+
+    log_info "$YELLOW" "$playlist_title"
+
+    mapfile -t track_ids < <(jq -r '.entries[].id' <<< "$playlist_metadata" 2>>"$LOG_FILE")
+    total_tracks=${#track_ids[@]}
+
+    if [[ $total_tracks -eq 0 ]]; then
+        log_error "No tracks found in playlist: $playlist_title"
+        return 1
+    fi
+
+    log_info "$YELLOW" "Processing $total_tracks tracks"
+    echo ""
+
+    for i in "${!track_ids[@]}"; do
+        local track_number=$((i + 1))
+        local index_display
+        local track_id="${track_ids[i]}"
+
+        printf -v index_display "$TRACK_NUMBER_FORMAT" "$track_number"
+
+        process_track "$track_id" "$playlist_id" "$track_number" "$index_display" "$total_tracks" || {
+            log_error "Failed to process track $track_number: $track_id"
+            continue
+        }
+    done
+
+    new_count=$(get_playlist_track_count "$playlist_id")
+    log_debug "Playlist $playlist_id now has $new_count tracks in database"
+
+    return 0
+}
+
+process_url() {
+    local url="$1"
+
+    if is_playlist_url "$url"; then
+        process_playlist "$url"
+    else
+        local track_id
+        track_id=$(echo "$url" | grep -oP '(?<=v=)[^&]+') || {
+            log_error "Invalid track URL: $url"
+            return 1
+        }
+
+        if [[ -z "$track_id" ]]; then
+            log_error "Could not extract track ID from URL: $url"
+            return 1
+        fi
+
+        echo ""
+
+        local dummy_playlist_id="single_track_$track_id"
+        process_track "$track_id" "$dummy_playlist_id" 1 1 1
+    fi
+}
+
+process_url_file() {
+    local url_file="$1"
+
+    [[ -f "$url_file" ]] || {
+        log_error "Playlist file not found: $url_file"
+        return "$EXIT_FILE_NOT_FOUND"
+    }
+
+    local total=0
+    local processed=0
+    local failed=0
+    local line
+    local tmp_file
+
+    tmp_file="$(mktemp)" || {
+        log_error "Failed to create temporary file"
+        return 1
+    }
+
+    while IFS= read -r line || [[ -n "$line" ]]; do
+        [[ -n "${line//[[:space:]]/}" ]] || continue
+        [[ "$line" =~ ^[[:space:]]*# ]] && continue
+        total=$((total + 1))
+    done < "$url_file"
+
+    if [[ "$total" -eq 0 ]]; then
+        rm -f "$tmp_file"
+        log_error "No playlist URLs found in $url_file"
+        return 1
+    fi
+
+    while IFS= read -r line || [[ -n "$line" ]]; do
+        local url
+        url="$(echo "$line" | sed 's/^[[:space:]]*//; s/[[:space:]]*$//')"
+
+        # Preserve blank lines and comments as-is
+        if [[ -z "$url" || "$url" =~ ^# ]]; then
+            printf '%s\n' "$line" >> "$tmp_file"
+            continue
+        fi
+
+        processed=$((processed + 1))
+        echo -e "${CYAN}=== [$processed/$total] Processing source ===${RESET}"
+
+        if process_url "$url"; then
+            echo -e "${GREEN}Processed and removed from plist.txt:${RESET} $url"
+        else
+            failed=$((failed + 1))
+            log_error "Failed to process: $url"
+            printf '%s\n' "$line" >> "$tmp_file"
+        fi
+
+        echo ""
+    done < "$url_file"
+
+    if ! mv "$tmp_file" "$url_file"; then
+        rm -f "$tmp_file"
+        log_error "Failed to update playlist file: $url_file"
+        return 1
+    fi
+
+    if [[ "$failed" -gt 0 ]]; then
+        log_error "$failed source(s) failed during metadata fetch"
+        return 1
+    fi
+
+    return 0
+}
+
+get_metadata_main() {
+    local url=""
+    local url_file="$PLAYLIST_FILE"
+
+    ensure_environment || return $?
+    validate_metadata_dependencies || return $?
+
+    while [[ $# -gt 0 ]]; do
+        case "$1" in
+            -f|--file)
+                [[ $# -ge 2 ]] || {
+                    log_error "Missing argument for $1"
+                    return "$EXIT_INVALID_ARGS"
+                }
+                url_file="$2"
+                shift 2
+                ;;
+            -u|--url)
+                [[ $# -ge 2 ]] || {
+                    log_error "Missing argument for $1"
+                    return "$EXIT_INVALID_ARGS"
+                }
+                url="$2"
+                shift 2
+                ;;
+            -h|--help)
+                cat <<EOF
+Usage: get-metadata.sh [options]
+
+Options:
+  -f, --file FILE   Read playlist/track URLs from FILE
+  -u, --url URL     Process a single playlist or track URL
+  -h, --help        Show this help
+EOF
+                return 0
+                ;;
+            *)
+                log_error "Unknown option: $1"
+                return "$EXIT_INVALID_ARGS"
+                ;;
+        esac
+    done
+
+    if [[ -n "$url" ]]; then
+        process_url "$url"
+    else
+        process_url_file "$url_file"
+    fi
+
+    return "$EXIT_SUCCESS"
+}
+```
+
+## File: lib/metadata.sh
+```bash
+#!/usr/bin/env bash
+# DESC: Metadata fetching and database update logic for ytplm
+# TAGS: bash, yt-dlp, jq, sqlite, metadata, ytplm
+
+: <<'DOC'
+Metadata feature module for ytplm.
+
+Responsibilities:
+- parse URL/file inputs
+- detect playlist vs single-track URLs
+- fetch metadata with yt-dlp
+- cache raw playlist/track JSON in a separate SQLite DB
+- parse metadata with jq
+- insert/update track rows in SQLite
+
+Expected callers:
+- source config.sh
+- source bootstrap.sh
+- source common.sh
+- source metadata.sh
+- call get_metadata_main "$@"
+DOC
+
+RAW_DB_DEFAULT_SUFFIX="raw-metadata.db"
+FORCE_REFRESH=0
+
+get_raw_db_path() {
+    if [[ -n "${RAW_DB:-}" ]]; then
+        printf '%s\n' "$RAW_DB"
+        return 0
+    fi
+
+    if [[ -n "${DATA_DIR:-}" ]]; then
+        printf '%s\n' "$DATA_DIR/$RAW_DB_DEFAULT_SUFFIX"
+        return 0
+    fi
+
+    if [[ -n "${PROJECT_ROOT:-}" ]]; then
+        printf '%s\n' "$PROJECT_ROOT/data/$RAW_DB_DEFAULT_SUFFIX"
+        return 0
+    fi
+
+    printf '%s\n' "$HOME/.local/share/ytplm/$RAW_DB_DEFAULT_SUFFIX"
+}
+
+init_raw_metadata_db() {
+    local raw_db
+    raw_db="$(get_raw_db_path)"
+
+    mkdir -p "$(dirname "$raw_db")" || {
+        log_error "Failed to create raw metadata DB directory: $(dirname "$raw_db")"
+        return 1
+    }
+
+    if ! sqlite3 "$raw_db" <<'SQL'
+PRAGMA journal_mode=WAL;
+PRAGMA synchronous=NORMAL;
+
+CREATE TABLE IF NOT EXISTS raw_playlists (
+    playlist_id TEXT PRIMARY KEY,
+    fetched_at TEXT NOT NULL,
+    source_url TEXT NOT NULL,
+    title TEXT,
+    track_count INTEGER,
+    yt_dlp_version TEXT,
+    json TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS raw_tracks (
+    track_id TEXT PRIMARY KEY,
+    fetched_at TEXT NOT NULL,
+    source_url TEXT NOT NULL,
+    playlist_id TEXT,
+    track_number INTEGER,
+    title TEXT,
+    artist TEXT,
+    album TEXT,
+    release_date TEXT,
+    duration INTEGER,
+    thumbnail TEXT,
+    yt_dlp_version TEXT,
+    json TEXT NOT NULL
+);
+
+CREATE INDEX IF NOT EXISTS idx_raw_tracks_playlist_id ON raw_tracks(playlist_id);
+CREATE INDEX IF NOT EXISTS idx_raw_tracks_artist ON raw_tracks(artist);
+CREATE INDEX IF NOT EXISTS idx_raw_tracks_album ON raw_tracks(album);
+CREATE INDEX IF NOT EXISTS idx_raw_tracks_release_date ON raw_tracks(release_date);
+SQL
+    then
+        log_error "Failed to initialize raw metadata DB: $raw_db"
+        return 1
+    fi
+
+    RAW_DB="$raw_db"
+}
+
+get_cached_playlist_json() {
+    local playlist_id="$1"
+    local raw_db
+    raw_db="$(get_raw_db_path)"
+
+    [[ -f "$raw_db" ]] || return 1
+
+    sqlite3 "$raw_db" "
+        SELECT json
+        FROM raw_playlists
+        WHERE playlist_id = '$(sqlite_escape "$playlist_id")';
+    "
+}
+
+get_cached_track_json() {
+    local track_id="$1"
+    local raw_db
+    raw_db="$(get_raw_db_path)"
+
+    [[ -f "$raw_db" ]] || return 1
+
+    sqlite3 "$raw_db" "
+        SELECT json
+        FROM raw_tracks
+        WHERE track_id = '$(sqlite_escape "$track_id")';
+    "
+}
+
+save_playlist_json() {
+    local playlist_id="$1"
+    local source_url="$2"
+    local json="$3"
+    local fetched_at title track_count yt_dlp_version
+    local raw_db
+
+    raw_db="$(get_raw_db_path)"
+    fetched_at="$(date -u +'%Y-%m-%dT%H:%M:%SZ')"
+    title="$(extract_json_field "$json" "title" "")"
+    track_count="$(jq -r '(.entries | length) // 0' <<< "$json" 2>>"$LOG_FILE")"
+    yt_dlp_version="$(jq -r '._version.version // ""' <<< "$json" 2>>"$LOG_FILE")"
+
+    if ! sqlite3 "$raw_db" <<EOF_SQL
+INSERT OR REPLACE INTO raw_playlists (
+    playlist_id,
+    fetched_at,
+    source_url,
+    title,
+    track_count,
+    yt_dlp_version,
+    json
+) VALUES (
+    '$(sqlite_escape "$playlist_id")',
+    '$(sqlite_escape "$fetched_at")',
+    '$(sqlite_escape "$source_url")',
+    '$(sqlite_escape "$title")',
+    ${track_count:-0},
+    '$(sqlite_escape "$yt_dlp_version")',
+    '$(sqlite_escape "$json")'
+);
+EOF_SQL
+    then
+        log_error "Failed to save raw playlist JSON: $playlist_id"
+        return 1
+    fi
+}
+
+save_track_json() {
+    local track_id="$1"
+    local source_url="$2"
+    local playlist_id="$3"
+    local track_number="$4"
+    local json="$5"
+    local fetched_at title artist album release_date duration thumbnail yt_dlp_version
+    local raw_db
+
+    raw_db="$(get_raw_db_path)"
+    fetched_at="$(date -u +'%Y-%m-%dT%H:%M:%SZ')"
+    title="$(extract_json_field "$json" "title" "")"
+    artist="$(extract_json_field "$json" "artist" "")"
+    album="$(extract_json_field "$json" "album" "")"
+    release_date="$(extract_json_field "$json" "release_date" "")"
+    duration="$(jq -r '.duration // 0' <<< "$json" 2>>"$LOG_FILE")"
+    thumbnail="$(extract_json_field "$json" "thumbnail" "")"
+    yt_dlp_version="$(jq -r '._version.version // ""' <<< "$json" 2>>"$LOG_FILE")"
+
+    if ! sqlite3 "$raw_db" <<EOF_SQL
+INSERT OR REPLACE INTO raw_tracks (
+    track_id,
+    fetched_at,
+    source_url,
+    playlist_id,
+    track_number,
+    title,
+    artist,
+    album,
+    release_date,
+    duration,
+    thumbnail,
+    yt_dlp_version,
+    json
+) VALUES (
+    '$(sqlite_escape "$track_id")',
+    '$(sqlite_escape "$fetched_at")',
+    '$(sqlite_escape "$source_url")',
+    '$(sqlite_escape "$playlist_id")',
+    ${track_number:-0},
+    '$(sqlite_escape "$title")',
+    '$(sqlite_escape "$artist")',
+    '$(sqlite_escape "$album")',
+    '$(sqlite_escape "$release_date")',
+    ${duration:-0},
+    '$(sqlite_escape "$thumbnail")',
+    '$(sqlite_escape "$yt_dlp_version")',
+    '$(sqlite_escape "$json")'
+);
+EOF_SQL
+    then
+        log_error "Failed to save raw track JSON: $track_id"
+        return 1
+    fi
+}
+
+is_playlist_url() {
+    local url="$1"
+
+    if [[ "$url" == *"list="* ]]; then
+        return 0
+    fi
+
+    if [[ "$url" =~ ^[A-Za-z0-9_-]{20,}$ ]]; then
+        return 0
+    fi
+
+    return 1
+}
+
+normalize_playlist_url() {
+    local input="$1"
+    local playlist_id
+
+    if [[ "$input" == *"music.youtube.com"* ]] && [[ "$input" == *"list="* ]]; then
+        echo "$input"
+        return 0
+    fi
+
+    if [[ "$input" =~ ^[A-Za-z0-9_-]{20,}$ ]]; then
+        echo "https://music.youtube.com/playlist?list=$input"
+        return 0
+    fi
+
+    if [[ "$input" == *"youtube.com"* ]] && [[ "$input" == *"list="* ]]; then
+        playlist_id=$(echo "$input" | grep -oP 'list=\K[^&]+')
+        if [[ -n "$playlist_id" ]]; then
+            echo "https://music.youtube.com/playlist?list=$playlist_id"
+            return 0
+        fi
+    fi
+
+    log_error "Invalid playlist URL or ID format: $input"
+    return 1
+}
+
+extract_playlist_id() {
+    local input="$1"
+    local playlist_id
+
+    if [[ "$input" =~ ^[A-Za-z0-9_-]{20,}$ ]]; then
+        echo "$input"
+        return 0
+    fi
+
+    if [[ "$input" == *"list="* ]]; then
+        playlist_id=$(echo "$input" | grep -oP 'list=\K[^&]+') || {
+            log_error "Invalid playlist URL format: $input"
+            return 1
+        }
+
+        [[ -n "$playlist_id" ]] || {
+            log_error "Could not extract playlist ID from: $input"
+            return 1
+        }
+
+        echo "$playlist_id"
+        return 0
+    fi
+
+    log_error "Invalid playlist URL or ID format: $input"
+    return 1
+}
+
+validate_metadata_dependencies() {
+    local missing=0
+
+    if ! command -v yt-dlp >/dev/null 2>&1; then
+        log_error "Required command not found: yt-dlp"
+        missing=1
+    fi
+
+    if ! command -v jq >/dev/null 2>&1; then
+        log_error "Required command not found: jq"
+        missing=1
+    fi
+
+    if [[ "$missing" -ne 0 ]]; then
+        return "${EXIT_DEPENDENCY_MISSING:-3}"
+    fi
+
+    return 0
+}
+
+fetch_playlist_metadata() {
+    local url="$1"
+    local playlist_id="$2"
+    local metadata
+
+    if [[ "${FORCE_REFRESH:-0}" -eq 0 ]]; then
+        metadata="$(get_cached_playlist_json "$playlist_id")"
+        if [[ -n "$metadata" ]]; then
+            log_debug "Using cached playlist metadata for: $playlist_id"
+            echo "$metadata"
+            return 0
+        fi
+    fi
+
+    log_debug "Fetching playlist metadata for: $url"
+
+    metadata=$(yt-dlp --cookies-from-browser chrome --flat-playlist --dump-single-json "$url" 2>>"$LOG_FILE") || {
+        log_error "Failed to fetch playlist metadata for: $url"
+        return 1
+    }
+
+    save_playlist_json "$playlist_id" "$url" "$metadata" || return 1
+    echo "$metadata"
+}
+
+fetch_track_metadata() {
+    local track_id="$1"
+    local playlist_id="$2"
+    local track_number="$3"
+    local metadata
+    local source_url="https://www.youtube.com/watch?v=${track_id}"
+
+    if [[ "${FORCE_REFRESH:-0}" -eq 0 ]]; then
+        metadata="$(get_cached_track_json "$track_id")"
+        if [[ -n "$metadata" ]]; then
+            log_debug "Using cached track metadata for: $track_id"
+            echo "$metadata"
+            return 0
+        fi
+    fi
+
+    log_debug "Fetching track metadata for: $track_id"
+
+    metadata=$(yt-dlp --cookies-from-browser chrome --dump-json "$source_url" 2>>"$LOG_FILE") || {
+        log_error "Failed to fetch track metadata for: $track_id"
+        return 1
+    }
+
+    if ! echo "$metadata" | jq empty 2>/dev/null; then
+        log_error "Invalid JSON response for track: $track_id"
+        return 1
+    fi
+
+    save_track_json "$track_id" "$source_url" "$playlist_id" "$track_number" "$metadata" || return 1
+    echo "$metadata"
+}
+
+extract_json_field() {
+    local json="$1"
+    local field="$2"
+    local default="$3"
+    local value
+
+    value=$(jq -r ".$field // \"$default\"" <<< "$json" 2>>"$LOG_FILE") || {
+        log_error "Failed to parse JSON field: $field"
+        echo "$default"
+        return 1
+    }
+
+    echo "$value"
+}
+
+track_exists() {
+    local track_id="$1"
+    local count
+
+    count=$(sqlite3 "$DB" "SELECT COUNT(*) FROM tracks WHERE id = '$(sqlite_escape "$track_id")';")
+    [[ "$count" -gt 0 ]]
+}
+
+insert_track() {
+    local track_id="$1"
+    local playlist_id="$2"
+    local track_number="$3"
+    local title="$4"
+    local artist="$5"
+    local album="$6"
+    local thumbnail_url="$7"
+
+    if ! sqlite3 "$DB" <<EOF_SQL
+INSERT OR REPLACE INTO tracks (
+    id,
+    playlist_id,
+    track_number,
+    title,
+    artist,
+    album,
+    thumbnail_url
+) VALUES (
+    '$(sqlite_escape "$track_id")',
+    '$(sqlite_escape "$playlist_id")',
+    $track_number,
+    '$(sqlite_escape "$title")',
+    '$(sqlite_escape "$artist")',
+    '$(sqlite_escape "$album")',
+    '$(sqlite_escape "$thumbnail_url")'
+);
+EOF_SQL
+    then
+        log_error "Failed to insert track: $track_id"
+        return 1
+    fi
+}
+
+get_playlist_track_count() {
+    local playlist_id="$1"
+    sqlite3 "$DB" "SELECT COUNT(*) FROM tracks WHERE playlist_id = '$(sqlite_escape "$playlist_id")';"
+}
+
+process_track() {
+    local track_id="$1"
+    local playlist_id="$2"
+    local track_number="$3"
+    local index_display="$4"
+    local total_tracks="$5"
+
+    if track_exists "$track_id"; then
+        local existing_title
+        existing_title=$(sqlite3 "$DB" "SELECT title FROM tracks WHERE id = '$(sqlite_escape "$track_id")';")
+#        echo -e "${RED}[$index_display/$total_tracks] Exists:${RESET} $existing_title"
+#        return 0
+    fi
+
+    local metadata title artist album thumbnail_url
+    metadata=$(fetch_track_metadata "$track_id" "$playlist_id" "$track_number") || return 1
+    title=$(sanitize_db_entry "$(extract_json_field "$metadata" "title" "$DEFAULT_TRACK_TITLE")")
+    artist=$(sanitize_db_entry "$(extract_json_field "$metadata" "artist" "$DEFAULT_ARTIST")")
+    album=$(sanitize_db_entry "$(extract_json_field "$metadata" "album" "$DEFAULT_ALBUM")")
+    thumbnail_url=$(extract_json_field "$metadata" "thumbnail" "")
+
+    echo -e "${GREEN}[$index_display/$total_tracks] ${RESET}$title"
+
+    insert_track "$track_id" "$playlist_id" "$track_number" "$title" "$artist" "$album" "$thumbnail_url" || {
+        log_error "Failed to insert track: $track_id"
+        return 1
+    }
+
+    return 0
+}
+
+process_playlist() {
+    local input="$1"
+    local url playlist_id playlist_metadata playlist_title
+    local -a track_ids
+    local total_tracks new_count
+
+    playlist_id=$(extract_playlist_id "$input") || return 1
+    url="https://music.youtube.com/playlist?list=$playlist_id"
+
+    playlist_metadata=$(fetch_playlist_metadata "$url" "$playlist_id") || return 1
+    playlist_title=$(extract_json_field "$playlist_metadata" "title" "$DEFAULT_PLAYLIST_TITLE")
+
+    log_info "$YELLOW" "$playlist_title"
+
+    mapfile -t track_ids < <(jq -r '.entries[].id' <<< "$playlist_metadata" 2>>"$LOG_FILE")
+    total_tracks=${#track_ids[@]}
+
+    if [[ $total_tracks -eq 0 ]]; then
+        log_error "No tracks found in playlist: $playlist_title"
+        return 1
+    fi
+
+    log_info "$YELLOW" "Processing $total_tracks tracks"
+    echo ""
+
+    for i in "${!track_ids[@]}"; do
+        local track_number=$((i + 1))
+        local index_display
+        local track_id="${track_ids[i]}"
+
+        printf -v index_display "$TRACK_NUMBER_FORMAT" "$track_number"
+
+        process_track "$track_id" "$playlist_id" "$track_number" "$index_display" "$total_tracks" || {
+            log_error "Failed to process track $track_number: $track_id"
+            continue
+        }
+    done
+
+    new_count=$(get_playlist_track_count "$playlist_id")
+    log_debug "Playlist $playlist_id now has $new_count tracks in database"
+
+    return 0
+}
+
+process_url() {
+    local url="$1"
+
+    if is_playlist_url "$url"; then
+        process_playlist "$url"
+    else
+        local track_id
+        track_id=$(echo "$url" | grep -oP '(?<=v=)[^&]+') || {
+            log_error "Invalid track URL: $url"
+            return 1
+        }
+
+        if [[ -z "$track_id" ]]; then
+            log_error "Could not extract track ID from URL: $url"
+            return 1
+        fi
+
+        echo ""
+
+        local dummy_playlist_id="single_track_$track_id"
+        process_track "$track_id" "$dummy_playlist_id" 1 1 1
+    fi
+}
+
+process_url_file() {
+    local url_file="$1"
+
+    [[ -f "$url_file" ]] || {
+        log_error "Playlist file not found: $url_file"
+        return "$EXIT_FILE_NOT_FOUND"
+    }
+
+    local total=0
+    local processed=0
+    local failed=0
+    local line
+    local tmp_file
+
+    tmp_file="$(mktemp)" || {
+        log_error "Failed to create temporary file"
+        return 1
+    }
+
+    while IFS= read -r line || [[ -n "$line" ]]; do
+        [[ -n "${line//[[:space:]]/}" ]] || continue
+        [[ "$line" =~ ^[[:space:]]*# ]] && continue
+        total=$((total + 1))
+    done < "$url_file"
+
+    if [[ "$total" -eq 0 ]]; then
+        rm -f "$tmp_file"
+        log_error "No playlist URLs found in $url_file"
+        return 1
+    fi
+
+    while IFS= read -r line || [[ -n "$line" ]]; do
+        local url
+        url="$(echo "$line" | sed 's/^[[:space:]]*//; s/[[:space:]]*$//')"
+
+        if [[ -z "$url" || "$url" =~ ^# ]]; then
+            printf '%s\n' "$line" >> "$tmp_file"
+            continue
+        fi
+
+        processed=$((processed + 1))
+        echo -e "${CYAN}=== [$processed/$total] Processing source ===${RESET}"
+
+        if process_url "$url"; then
+            echo -e "${GREEN}Processed and removed from plist.txt:${RESET} $url"
+        else
+            failed=$((failed + 1))
+            log_error "Failed to process: $url"
+            printf '%s\n' "$line" >> "$tmp_file"
+        fi
+
+        echo ""
+    done < "$url_file"
+
+    if ! mv "$tmp_file" "$url_file"; then
+        rm -f "$tmp_file"
+        log_error "Failed to update playlist file: $url_file"
+        return 1
+    fi
+
+    if [[ "$failed" -gt 0 ]]; then
+        log_error "$failed source(s) failed during metadata fetch"
+        return 1
+    fi
+
+    return 0
+}
+
+get_metadata_main() {
+    local url=""
+    local url_file="$PLAYLIST_FILE"
+
+    ensure_environment || return $?
+    validate_metadata_dependencies || return $?
+    init_raw_metadata_db || return $?
+
+    while [[ $# -gt 0 ]]; do
+        case "$1" in
+            -f|--file)
+                [[ $# -ge 2 ]] || {
+                    log_error "Missing argument for $1"
+                    return "$EXIT_INVALID_ARGS"
+                }
+                url_file="$2"
+                shift 2
+                ;;
+            -u|--url)
+                [[ $# -ge 2 ]] || {
+                    log_error "Missing argument for $1"
+                    return "$EXIT_INVALID_ARGS"
+                }
+                url="$2"
+                shift 2
+                ;;
+            -F|--force)
+                FORCE_REFRESH=1
+                shift
+                ;;
+            -h|--help)
+                cat <<EOF_HELP
+Usage: get-metadata.sh [options]
+
+Options:
+  -f, --file FILE   Read playlist/track URLs from FILE
+  -u, --url URL     Process a single playlist or track URL
+  -F, --force       Re-download playlist/track JSON and overwrite raw cache
+  -h, --help        Show this help
+EOF_HELP
+                return 0
+                ;;
+            *)
+                log_error "Unknown option: $1"
+                return "$EXIT_INVALID_ARGS"
+                ;;
+        esac
+    done
+
+    if [[ -n "$url" ]]; then
+        process_url "$url"
+    else
+        process_url_file "$url_file"
+    fi
+
+    return "$EXIT_SUCCESS"
+}
+```
+
+## File: lib/normalize-lib.sh
+```bash
+#!/usr/bin/env bash
+# DESC: Playlist normalization helpers for ytplm
+# TAGS: bash, sqlite, normalize, ytplm
+
+: <<'DOC'
+Normalization module for ytplm.
+
+Purpose:
+- Identify playlists with inconsistent artist/album metadata.
+- Allow the user to choose or enter correct values.
+- Update all tracks in the chosen playlist in metadata.db.
+- Save unique normalization rules for future rebuilds.
+DOC
+
+source "$HOME/.bin/ytplm/lib/functions.sh"
+## # Get the absolute path of the directory where this script lives
+## # Since this is in lib/, the project root is one level up
+## _LIB_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+## _PROJ_ROOT="$(dirname "$_LIB_DIR")"
+## 
+## # Define paths relative to that root
+## # These will now work regardless of where you install the project
+## _DB_PATH="${_PROJ_ROOT}/data/metadata.db"
+## _RAW_DB_PATH="${_PROJ_ROOT}/data/raw-metadata.db"
+## _RULES_FILE="${_PROJ_ROOT}/data/normalization-rules.tsv"
+## _LOG_DIR="${_PROJ_ROOT}/logs"
+
+list_inconsistent_playlists() {
+    sqlite3 -readonly "$DB_FULL_PATH" "
+        SELECT
+            playlist_id,
+            GROUP_CONCAT(DISTINCT artist),
+            GROUP_CONCAT(DISTINCT album),
+            MAX(CASE WHEN artist = '[unknown]' OR album = '[unknown]' THEN 1 ELSE 0 END) as has_unknown
+        FROM tracks
+        GROUP BY playlist_id
+        HAVING COUNT(DISTINCT (artist || '|' || album)) > 1 
+           OR has_unknown = 1;
+    " | while IFS='|' read -r id artists albums has_unknown; do
+        local display_artist=$(echo "$artists" | tr ',' '\n' | grep -v '\[unknown\]' | head -n 1)
+        local display_album=$(echo "$albums" | tr ',' '\n' | grep -v '\[unknown\]' | head -n 1)
+
+        [[ -z "$display_artist" ]] && display_artist="[unknown]"
+        [[ -z "$display_album" ]] && display_album="[unknown]"
+
+        local label="$display_artist - $display_album"
+        [[ "$has_unknown" -eq 1 ]] && label="$label (!)"
+
+        echo "$id|$label"
+    done 
+    # REMOVED: | tee "$NORMALIZE_RULES"
+}
+
+normalize_playlist_id() {
+    local pid="$1"
+    local artist album combo selection confirm
+    local sel_artist="" sel_album=""
+    local raw_input_artist="" raw_input_album=""
+    local escaped_artist escaped_album
+    local raw_title="" display_artist display_album
+    local -a combos
+    local raw_db=""
+    local norm_rules_file="${DATA_DIR:-$PROJECT_ROOT/data}/normalization-rules.tsv"
+
+    # Identify Raw DB for context
+    raw_db="${RAW_DB:-${DATA_DIR:-$PROJECT_ROOT/data}/raw-metadata.db}"
+
+    if [[ -f "$raw_db" ]]; then
+        raw_title="$(sqlite3 -readonly "$raw_db" "
+            SELECT title FROM raw_playlists WHERE playlist_id = '$(sqlite_escape "$pid")' LIMIT 1;
+        " 2>/dev/null)"
+    fi
+
+    echo -e "\nUnique artist/album combinations for playlist $pid:\n" >&2
+    [[ -n "${raw_title:-}" ]] && echo -e "Raw playlist title: ${CYAN}$raw_title${RESET}\n" >&2
+
+    mapfile -t combos < <(sqlite3 -readonly "$DB" "
+        SELECT DISTINCT COALESCE(artist, '') || '|' || COALESCE(album, '')
+        FROM tracks WHERE playlist_id = '$(sqlite_escape "$pid")';
+    ")
+
+    if [[ "${#combos[@]}" -eq 0 ]]; then
+        echo -e "${YELLOW}No track rows found for playlist ${pid}.${RESET}"
+        return 1
+    fi
+
+    for i in "${!combos[@]}"; do
+        artist="$(cut -d'|' -f1 <<< "${combos[$i]}")"
+        album="$(cut -d'|' -f2 <<< "${combos[$i]}")"
+        display_artist="${artist:-[blank artist]}"
+        display_album="${album:-[blank album]}"
+        printf "%2d) %s — %s\n" "$((i + 1))" "$display_artist" "$display_album"
+    done
+
+    echo " C) Enter custom artist and album"
+    echo " 0) Cancel"
+
+    while true; do
+        echo -ne "\nChoose correct combination (number, C for custom, or 0 to cancel): "
+        read -r selection
+
+        if [[ "$selection" == "0" ]]; then
+            echo -e "${YELLOW}Cancelled.${RESET}"
+            return 0
+        elif [[ "$selection" =~ ^[0-9]+$ ]] && (( selection >= 1 && selection <= ${#combos[@]} )); then
+            combo="${combos[$((selection - 1))]}"
+            sel_artist="$(cut -d'|' -f1 <<< "$combo")"
+            sel_album="$(cut -d'|' -f2 <<< "$combo")"
+            [[ -z "${sel_artist//[[:space:]]/}" || -z "${sel_album//[[:space:]]/}" ]] && { echo "Blanks detected. Use C."; continue; }
+            break
+	elif [[ "$selection" =~ ^[Cc]$ ]]; then
+            echo -ne "Enter custom artist: "; read -r raw_input_artist
+            echo -ne "Enter custom album: "; read -r raw_input_album
+            
+            # Check if function exists, otherwise fallback to raw input
+            if declare -f sanitize_db_entry > /dev/null; then
+                sel_artist="$(sanitize_db_entry "$raw_input_artist")"
+                sel_album="$(sanitize_db_entry "$raw_input_album")"
+            else
+                echo -e "${RED}Warning: sanitize_db_entry not found. Using raw input.${RESET}"
+                sel_artist="$raw_input_artist"
+                sel_album="$raw_input_album"
+            fi
+            
+            echo -e "\n${CYAN}Sanitized version for review:${RESET}"
+            echo -e "  Artist: ${YELLOW}$sel_artist${RESET}"
+            echo -e "  Album:  ${YELLOW}$sel_album${RESET}"
+            
+            echo -ne "\nIs this correct? (y/n): "
+            read -r confirm
+            [[ "$confirm" =~ ^[Yy]$ ]] && break || echo "Retrying..."
+
+        else
+            echo -e "${RED}Invalid selection.${RESET}"
+        fi
+    done
+
+    # 1. Update active database immediately
+    escaped_artist="$(sqlite_escape "$sel_artist")"
+    escaped_album="$(sqlite_escape "$sel_album")"
+    sqlite3 "$DB" "UPDATE tracks SET artist='$escaped_artist', album='$escaped_album' WHERE playlist_id='$(sqlite_escape "$pid")';"
+
+    # 2. Update persistent rules file (Deduplicate)
+    local tmp_rules=$(mktemp)
+    if [[ -f "$norm_rules_file" ]]; then
+        grep -v "^${pid}|" "$norm_rules_file" > "$tmp_rules"
+    else
+        echo "playlist_id|artist|album" > "$tmp_rules"
+    fi
+    printf '%s|%s|%s\n' "$pid" "$sel_artist" "$sel_album" >> "$tmp_rules"
+    mv "$tmp_rules" "$norm_rules_file"
+
+    echo -e "${GREEN}Done. Rule saved and applied.${RESET}"
+}
+
+normalize_main() {
+    local pick chosen_id entries
+    ensure_environment || return $?
+    echo -e "${CYAN}=== Normalize Playlist Artist/Album ===${RESET}\n"
+
+    mapfile -t entries < <(list_inconsistent_playlists)
+    [[ "${#entries[@]}" -eq 0 ]] && { echo -e "${GREEN}All playlists normalized.${RESET}"; return 0; }
+
+    for i in "${!entries[@]}"; do
+        printf "%2d) %s • %s\n" "$((i + 1))" "${entries[$i]%%|*}" "${entries[$i]#*|}"
+    done
+
+    while true; do
+        echo -ne "\nChoose playlist (0 to return): "; read -r pick
+        if [[ "$pick" == "0" ]]; then return 0
+        elif [[ "$pick" =~ ^[0-9]+$ ]] && (( pick >= 1 && pick <= ${#entries[@]} )); then
+            chosen_id="${entries[$((pick - 1))]%%|*}"
+            normalize_playlist_id "$chosen_id"
+            return $?
+        fi
+    done
+}
+```
+
+## File: lib/ytplm_sanitize.awk
+```awk
+function clean(s) {
+    s = tolower(s)
+    
+    # Transliteration
+    gsub(/á|à|â|ä|ã|å/, "a", s); gsub(/é|è|ê|ë/, "e", s); gsub(/í|ì|î|ï/, "i", s)
+    gsub(/ó|ò|ô|ö|õ|ø/, "o", s); gsub(/ú|ù|û|ü/, "u", s); gsub(/ñ/, "n", s); gsub(/ç/, "c", s)
+
+    gsub(/&/, "and", s)
+    gsub(/\.\.\./, "", s)                         
+    gsub(/#[^[:space:]]+/, "", s)                 
+    gsub(/[\000\047,!]/, "", s)                   
+    gsub(/[^[:alpha:][:digit:][:punct:][:space:]]/, "", s) 
+    gsub(/\//, "-", s)                            # Replace forward slash with hyphen
+    gsub(/[\\\\:*?"<>|]/, " ", s)                 # Replace remaining bad chars with space
+#    gsub(/[\/\\\\:*?"<>|]/, " ", s)               
+    gsub(/[[:cntrl:]]/, "", s)                    
+    
+    # Spacing cleanup
+    gsub(/[[:space:]]+/, " ", s)
+    gsub(/\( /, "(", s); gsub(/ \)/, ")", s)
+    sub(/^ /, "", s); sub(/ $/, "", s)
+    
+    return s ? s : "[unknown]"
+}
+
+function esc(s) { 
+    gsub(/\047/, "''", s); return "\047" s "\047" 
+}
+
+{
+    printf "INSERT OR REPLACE INTO tracks VALUES (%s, %s, %d, %s, %s, %s, %s, 0, 0, NULL);\n",
+        esc($1), esc($2), $3, esc(clean($4)), esc(clean($5)), esc(clean($6)), esc($7)
+}
+```
+
+## File: tools/bkp/apply-normalization-rules.sh.bkp
+```
+#!/bin/bash
+set -euo pipefail
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+PROJECT_ROOT="$(cd -- "$SCRIPT_DIR/.." && pwd)"
+
+DB="${DB:-$PROJECT_ROOT/metadata.db}"
+RULES_FILE="${DATA_DIR:-$PROJECT_ROOT}/normalization-rules.tsv"
+
+sqlite_escape() {
+    printf '%s' "$1" | sed "s/'/''/g"
+}
+
+[[ -f "$RULES_FILE" ]] || exit 0
+
+tail -n +2 "$RULES_FILE" | while IFS='|' read -r playlist_id artist album; do
+    [[ -n "${playlist_id:-}" ]] || continue
+
+    sqlite3 "$DB" "
+        UPDATE tracks
+        SET artist = '$(sqlite_escape "$artist")',
+            album  = '$(sqlite_escape "$album")'
+        WHERE playlist_id = '$(sqlite_escape "$playlist_id")';
+    "
+done
+```
+
+## File: tools/bkp/rebuild-metadata.db.sh.bkp
+```
+#!/bin/bash
+# DESC: Rebuild metadata.db from raw-metadata.db
+# TAGS: bash, sqlite, ytplm, metadata, rebuild
+
+set -euo pipefail
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+RAW_DB="${RAW_DB:-raw-metadata.db}"
+OUT_DB="${DB:-metadata.db}"
+
+sanitize_db_entry() {
+    local input="$1"
+
+    LC_ALL=C printf '%s' "$input" |
+        tr '[:upper:]' '[:lower:]' |
+        sed '
+            s/[^a-z0-9]/ /g
+            s/[[:space:]]\+/ /g
+            s/^ *//
+            s/ *$//
+        '
+}
+
+sqlite_escape() {
+    printf '%s' "$1" | sed "s/'/''/g"
+}
+
+[[ -f "$RAW_DB" ]] || {
+    echo "Missing raw metadata database: $RAW_DB" >&2
+    exit 1
+}
+
+tmp_sql="$(mktemp)"
+trap 'rm -f "$tmp_sql"' EXIT
+
+cat > "$tmp_sql" <<'SQL'
+PRAGMA journal_mode=WAL;
+PRAGMA synchronous=NORMAL;
+BEGIN;
+
+DROP TABLE IF EXISTS tracks;
+
+CREATE TABLE tracks (
+    id TEXT PRIMARY KEY,
+    playlist_id TEXT NOT NULL,
+    track_number INTEGER NOT NULL,
+    title TEXT NOT NULL,
+    artist TEXT NOT NULL,
+    album TEXT NOT NULL,
+    thumbnail_url TEXT,
+    downloaded INTEGER DEFAULT 0,
+    tagged INTEGER DEFAULT 0,
+    genre TEXT
+);
+
+CREATE INDEX idx_playlist_id ON tracks(playlist_id);
+CREATE INDEX idx_track_number ON tracks(track_number);
+CREATE INDEX idx_downloaded ON tracks(downloaded);
+SQL
+
+sqlite3 -readonly -separator $'\x1f' "$RAW_DB" "
+    SELECT
+        COALESCE(track_id, ''),
+        COALESCE(playlist_id, ''),
+        COALESCE(track_number, 0),
+        REPLACE(REPLACE(COALESCE(title, ''), char(10), ' '), char(13), ' '),
+        REPLACE(REPLACE(COALESCE(artist, ''), char(10), ' '), char(13), ' '),
+        REPLACE(REPLACE(COALESCE(album, ''), char(10), ' '), char(13), ' '),
+        REPLACE(REPLACE(COALESCE(thumbnail, ''), char(10), ' '), char(13), ' ')
+    FROM raw_tracks
+    WHERE TRIM(COALESCE(track_id, '')) != '';
+" | while IFS=$'\x1f' read -r id playlist_id track_number title artist album thumbnail_url; do
+    title="$(sanitize_db_entry "$title")"
+    artist="$(sanitize_db_entry "$artist")"
+    album="$(sanitize_db_entry "$album")"
+
+    [[ -n "$title" ]] || title="unknown title"
+    [[ -n "$artist" ]] || artist="unknown artist"
+    [[ -n "$album" ]] || album="unknown album"
+    [[ -n "$track_number" ]] || track_number=0
+
+    printf "INSERT INTO tracks (id, playlist_id, track_number, title, artist, album, thumbnail_url) VALUES ('%s','%s',%s,'%s','%s','%s',%s);\n" \
+        "$(sqlite_escape "$id")" \
+        "$(sqlite_escape "$playlist_id")" \
+        "$track_number" \
+        "$(sqlite_escape "$title")" \
+        "$(sqlite_escape "$artist")" \
+        "$(sqlite_escape "$album")" \
+        "$(if [[ -n "$thumbnail_url" ]]; then printf "'%s'" "$(sqlite_escape "$thumbnail_url")"; else printf "NULL"; fi)" \
+        >> "$tmp_sql"
+done
+
+echo "COMMIT;" >> "$tmp_sql"
+
+sqlite3 "$OUT_DB" < "$tmp_sql"
+
+if [[ -x "$SCRIPT_DIR/apply-normalization-rules.sh" ]]; then
+    "$SCRIPT_DIR/apply-normalization-rules.sh"
+fi
+```
+
+## File: tools/apply-normalization-rules.sh
+```bash
+#!/bin/bash
+# DESC: Applies TSV rules to metadata.db via SQL Join
+source "$HOME/.bin/ytplm/lib/config.sh"
+
+# Use the existing variable from config, but store it locally to avoid readonly conflicts
+_RULES_FILE="$NORMALIZE_RULES"
+_TARGET_DB="$DB_FULL_PATH"
+
+[[ -f "$_RULES_FILE" ]] || exit 0
+
+sqlite3 "$_TARGET_DB" <<SQL
+-- Temporary table for rules
+CREATE TEMP TABLE norm_rules (pid TEXT, n_artist TEXT, n_album TEXT);
+
+-- Import using the pipe separator
+.mode csv
+.separator "|"
+.import "$_RULES_FILE" norm_rules
+
+-- Remove header row if it exists
+DELETE FROM norm_rules WHERE pid = 'playlist_id';
+
+-- Perform the update
+UPDATE tracks
+SET 
+    artist = norm_rules.n_artist,
+    album  = norm_rules.n_album
+FROM norm_rules
+WHERE tracks.playlist_id = norm_rules.pid;
+SQL
+```
+
+## File: tools/backfill-genres.sh
+```bash
+#!/usr/bin/env bash
+# DESC: Backfill missing genres in ytplm from Last.fm
+# TAGS: bash, sqlite, ytplm, lastfm, genre
+
+: <<'DOC'
+Backfill missing album genres in the ytplm metadata database using Last.fm.
+
+Behavior:
+- Finds distinct artist/album pairs where genre is empty
+- Calls Last.fm album.getinfo for each pair
+- Extracts the first tag name, if present
+- Updates all matching rows in tracks
+- Sleeps briefly between requests to avoid rate limiting
+
+Usage:
+  backfill-genres.sh
+
+Dependencies:
+- sqlite3
+- curl
+- jq
+DOC
+
+set -euo pipefail
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+PROJECT_ROOT="$(cd -- "$SCRIPT_DIR/.." && pwd)"
+DB="$PROJECT_ROOT/data/metadata.db"
+
+source "$PROJECT_ROOT/lib/config.sh"
+source "$PROJECT_ROOT/lib/common.sh"
+
+die() {
+    echo "[ERROR] $*" >&2
+    exit 1
+}
+
+info() {
+    echo "[INFO] $*"
+}
+
+require_command() {
+    command -v "$1" >/dev/null 2>&1 || die "Required command not found: $1"
+}
+
+fetch_lastfm_genre() {
+    local artist="$1"
+    local album="$2"
+    local response
+    local genre
+
+    response="$(
+        curl -fsS --get 'https://ws.audioscrobbler.com/2.0/' \
+            --data-urlencode "method=album.getinfo" \
+            --data-urlencode "api_key=$LASTFM_API_KEY" \
+            --data-urlencode "artist=$artist" \
+            --data-urlencode "album=$album" \
+            --data-urlencode "format=json"
+    )" || return 1
+
+    genre="$(
+        jq -r '
+            if (.album? | type) != "object" then
+                empty
+            elif (.album.tags? | type) != "object" then
+                empty
+            elif (.album.tags.tag? | type) == "array" then
+                .album.tags.tag[0].name // empty
+            elif (.album.tags.tag? | type) == "object" then
+                .album.tags.tag.name // empty
+            else
+                empty
+            end
+        ' <<< "$response" 2>/dev/null
+    )"
+
+    genre="$(sanitize_db_entry "${genre:-}")"
+    [[ -n "$genre" ]] || return 1
+
+    printf '%s\n' "$genre"
+}
+
+main() {
+    require_command sqlite3
+    require_command curl
+    require_command jq
+
+    [[ -f "$DB" ]] || die "Database not found: $DB"
+    [[ -n "${LASTFM_API_KEY:-}" ]] || die "LASTFM_API_KEY is empty"
+
+    local total
+    total="$(
+        sqlite3 "$DB" "
+            SELECT COUNT(*)
+            FROM (
+                SELECT DISTINCT artist, album
+                FROM tracks
+                WHERE (genre IS NULL OR TRIM(genre) = '')
+                  AND artist IS NOT NULL AND TRIM(artist) != ''
+                  AND album  IS NOT NULL AND TRIM(album)  != ''
+            );
+        "
+    )"
+
+    info "Artist/album pairs needing genre lookup: $total"
+    [[ "$total" -gt 0 ]] || exit 0
+
+    local n=0
+    local found=0
+    local not_found=0
+    local artist
+    local album
+    local genre
+
+    while IFS='|' read -r artist album; do
+        n=$((n + 1))
+        printf '[%d/%d] %s - %s\n' "$n" "$total" "$artist" "$album"
+
+        if genre="$(fetch_lastfm_genre "$artist" "$album")"; then
+            sqlite3 "$DB" "
+                UPDATE tracks
+                SET genre = '$(sqlite_escape "$genre")'
+                WHERE artist = '$(sqlite_escape "$artist")'
+                  AND album  = '$(sqlite_escape "$album")'
+                  AND (genre IS NULL OR TRIM(genre) = '');
+            "
+            echo "  -> $genre"
+            found=$((found + 1))
+        else
+            echo "  -> no usable genre returned"
+            not_found=$((not_found + 1))
+        fi
+
+        sleep 0.25
+    done < <(
+        sqlite3 -separator '|' "$DB" "
+            SELECT DISTINCT artist, album
+            FROM tracks
+            WHERE (genre IS NULL OR TRIM(genre) = '')
+              AND artist IS NOT NULL AND TRIM(artist) != ''
+              AND album  IS NOT NULL AND TRIM(album)  != ''
+            ORDER BY artist COLLATE NOCASE, album COLLATE NOCASE;
+        "
+    )
+
+    info "Done"
+    info "Found genres: $found"
+    info "No usable genre returned: $not_found"
+
+    sqlite3 "$DB" "
+        SELECT COUNT(*)
+        FROM tracks
+        WHERE genre IS NOT NULL AND TRIM(genre) != '';
+    " | xargs -I{} echo "[INFO] Tracks with genre populated: {}"
+}
+
+main "$@"
+```
+
+## File: tools/build-tracksOnDisk-db.sh
+```bash
+#!/bin/bash
+# DESC: Build a SQLite DB of opus files found on disk
+# TAGS: bash, sqlite, opustags, opus, ytplm
+
+: << 'DOC'
+Scans ~/Music for .opus files, reads id/playlist_id tags with opustags,
+and stores them in a SQLite database.
+
+Schema:
+  tracks_on_disk(
+    id TEXT,
+    playlist_id TEXT,
+    file_path TEXT UNIQUE
+  )
+
+Usage:
+  build-tracksOnDisk-db.sh
+  build-tracksOnDisk-db.sh ~/Music ~/tmp/tracksOnDisk.db
+DOC
+
+set -euo pipefail
+
+ROOT="${1:-$HOME/Music}"
+DB_PATH="${2:-tracksOnDisk.db}"
+
+tmpfile="$(mktemp)"
+trap 'rm -f "$tmpfile"' EXIT
+
+find "$ROOT" -type f -name '*.opus' -print0 |
+while IFS= read -r -d '' f; do
+    rel="${f#"$ROOT"/}"
+    opustags "$f" 2>/dev/null |
+    awk -F= -v path="$rel" '
+        BEGIN { IGNORECASE=1; id=""; pid="" }
+        $1=="track_id"    { id=$2 }
+        $1=="id"          { if (id=="") id=$2 }
+        $1=="playlist_id" { pid=$2 }
+        END {
+            if (id != "" || pid != "")
+                printf "%s|%s|%s\n", id, pid, path
+        }
+    '
+done > "$tmpfile"
+
+sqlite3 "$DB_PATH" <<SQL
+PRAGMA journal_mode=WAL;
+PRAGMA synchronous=NORMAL;
+
+DROP TABLE IF EXISTS tracks_on_disk;
+
+CREATE TABLE tracks_on_disk (
+    id TEXT,
+    playlist_id TEXT,
+    file_path TEXT UNIQUE
+);
+
+.mode list
+.separator |
+
+.import $tmpfile tracks_on_disk
+
+CREATE INDEX IF NOT EXISTS idx_tracks_on_disk_id
+    ON tracks_on_disk(id);
+
+CREATE INDEX IF NOT EXISTS idx_tracks_on_disk_playlist_id
+    ON tracks_on_disk(playlist_id);
+SQL
+
+echo "Built: $DB_PATH"
+echo "Rows:  $(sqlite3 "$DB_PATH" 'SELECT COUNT(*) FROM tracks_on_disk;')"
+```
+
+## File: tools/check-album-paths.sh
+```bash
+#!/usr/bin/env bash
+# DESC: Check expected album paths from the ytplm database against disk
+# TAGS: bash, sqlite, filesystem, audit, ytplm
+
+set -euo pipefail
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+PROJECT_ROOT="$(cd -- "$SCRIPT_DIR/.." && pwd)"
+
+source "$PROJECT_ROOT/lib/config.sh"
+source "$PROJECT_ROOT/lib/bootstrap.sh"
+source "$PROJECT_ROOT/lib/common.sh"
+
+usage() {
+    cat <<EOF
+Usage: check-album-paths.sh [options]
+
+Options:
+  -m, --missing-only   Show only missing album paths
+  -h, --help           Show this help
+EOF
+}
+
+main() {
+    local missing_only=0
+    local artist
+    local album
+    local safe_artist
+    local safe_album
+    local album_path
+    local total=0
+    local found=0
+    local missing=0
+
+    while [[ $# -gt 0 ]]; do
+        case "$1" in
+            -m|--missing-only)
+                missing_only=1
+                shift
+                ;;
+            -h|--help)
+                usage
+                return 0
+                ;;
+            *)
+                echo "Unknown option: $1" >&2
+                usage >&2
+                return 1
+                ;;
+        esac
+    done
+
+    ensure_environment || return $?
+
+    while IFS='|' read -r artist album; do
+        [[ -n "${artist:-}" && -n "${album:-}" ]] || continue
+
+        safe_artist="$(sanitize_filename "$artist")"
+        safe_album="$(sanitize_filename "$album")"
+        album_path="$DOWNLOAD_DIR/$safe_artist/$safe_album"
+
+        total=$((total + 1))
+
+        if [[ -d "$album_path" ]]; then
+            found=$((found + 1))
+            #### [[ "$missing_only" -eq 0 ]] && printf '[FOUND] %s\n' "$album_path"
+        else
+            missing=$((missing + 1))
+            printf '[MISSING] %s\n' "$album_path"
+        fi
+    done < <(
+        sqlite3 -separator '|' "$DB" "
+            SELECT artist, album
+            FROM tracks
+            WHERE artist IS NOT NULL
+              AND TRIM(artist) != ''
+              AND album IS NOT NULL
+              AND TRIM(album) != ''
+            GROUP BY playlist_id
+            ORDER BY artist COLLATE NOCASE, album COLLATE NOCASE;
+        "
+    )
+
+    echo
+    echo "Checked: $total album path(s)"
+    echo "Found:   $found"
+    echo "Missing: $missing"
+}
+
+main "$@"
+```
+
+## File: tools/check-artist-paths-v2.sh
+```bash
+#!/usr/bin/env bash
+# DESC: Check expected artist directories from the ytplm database against disk
+# TAGS: bash, sqlite, filesystem, audit, ytplm
+
+set -euo pipefail
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+PROJECT_ROOT="$(cd -- "$SCRIPT_DIR/.." && pwd)"
+
+source "$PROJECT_ROOT/lib/config.sh"
+source "$PROJECT_ROOT/lib/bootstrap.sh"
+source "$PROJECT_ROOT/lib/common.sh"
+
+# Top-level directories under $DOWNLOAD_DIR to ignore during artist audit.
+# Add names exactly as they appear on disk.
+IGNORED_ARTIST_DIRS=(
+    ".thumbnails"
+    "Seagate"
+)
+
+# Logs written when using filtered modes.
+MISSING_LOG="$PROJECT_ROOT/logs/missing-artist-paths.log"
+UNEXPECTED_LOG="$PROJECT_ROOT/logs/unexpected-artist-paths.log"
+
+usage() {
+    cat <<EOF
+Usage: check-artist-paths.sh [options]
+
+Options:
+  -m, --missing-only      Show only missing artist directories and write log
+  -u, --unexpected-only   Show only unexpected artist directories and write log
+  -q, --quiet-ok          Suppress [OK] lines
+  -h, --help              Show this help
+EOF
+}
+
+is_ignored_artist_dir() {
+    local name="${1:-}"
+    local ignored
+
+    for ignored in "${IGNORED_ARTIST_DIRS[@]}"; do
+        [[ "$name" == "$ignored" ]] && return 0
+    done
+
+    return 1
+}
+
+setup_mode_log() {
+    local log_path="${1:-}"
+
+    [[ -n "$log_path" ]] || return 0
+
+    mkdir -p "$(dirname "$log_path")"
+    : > "$log_path"
+    exec > >(tee "$log_path")
+}
+
+main() {
+    local missing_only=0
+    local unexpected_only=0
+    local quiet_ok=0
+    local active_log=""
+
+    while [[ $# -gt 0 ]]; do
+        case "$1" in
+            -m|--missing-only)
+                missing_only=1
+                shift
+                ;;
+            -u|--unexpected-only)
+                unexpected_only=1
+                shift
+                ;;
+            -q|--quiet-ok)
+                quiet_ok=1
+                shift
+                ;;
+            -h|--help)
+                usage
+                return 0
+                ;;
+            *)
+                echo "Unknown option: $1" >&2
+                usage >&2
+                return 1
+                ;;
+        esac
+    done
+
+    if [[ "$missing_only" -eq 1 && "$unexpected_only" -eq 1 ]]; then
+        echo "Use either -m or -u, not both." >&2
+        return 1
+    fi
+
+    ensure_environment || return $?
+
+    declare -A expected_artists=()
+    declare -A actual_artists=()
+    declare -a ok_list=()
+    declare -a missing_list=()
+    declare -a unexpected_list=()
+
+    local artist
+    local safe_artist
+    local artist_path
+
+    while IFS= read -r artist; do
+        [[ -n "${artist:-}" ]] || continue
+        safe_artist="$(sanitize_filename "$artist")"
+        [[ -n "${safe_artist:-}" ]] || continue
+        expected_artists["$safe_artist"]=1
+    done < <(
+        sqlite3 -noheader "$DB" "
+            SELECT DISTINCT artist
+            FROM tracks
+            WHERE artist IS NOT NULL
+              AND TRIM(artist) != ''
+            ORDER BY artist COLLATE NOCASE;
+        "
+    )
+
+    while IFS= read -r -d '' artist_path; do
+        artist="${artist_path##*/}"
+        [[ -n "${artist:-}" ]] || continue
+        is_ignored_artist_dir "$artist" && continue
+        actual_artists["$artist"]=1
+    done < <(
+        find "$DOWNLOAD_DIR" -mindepth 1 -maxdepth 1 -type d -print0 | sort -z
+    )
+
+    while IFS= read -r safe_artist; do
+        [[ -n "${safe_artist:-}" ]] || continue
+        if [[ -n "${actual_artists[$safe_artist]+x}" ]]; then
+            ok_list+=("$safe_artist")
+        else
+            missing_list+=("$safe_artist")
+        fi
+    done < <(printf '%s\n' "${!expected_artists[@]}" | sort -f)
+
+    while IFS= read -r artist; do
+        [[ -n "${artist:-}" ]] || continue
+        if [[ -z "${expected_artists[$artist]+x}" ]]; then
+            unexpected_list+=("$artist")
+        fi
+    done < <(printf '%s\n' "${!actual_artists[@]}" | sort -f)
+
+    if [[ "$missing_only" -eq 1 ]]; then
+        active_log="$MISSING_LOG"
+    elif [[ "$unexpected_only" -eq 1 ]]; then
+        active_log="$UNEXPECTED_LOG"
+    fi
+
+    setup_mode_log "$active_log"
+
+    if [[ "$unexpected_only" -eq 0 ]]; then
+        if [[ "$missing_only" -eq 0 && "$quiet_ok" -eq 0 ]]; then
+            for artist in "${ok_list[@]}"; do
+                printf '[OK] %s/%s\n' "$DOWNLOAD_DIR" "$artist"
+            done
+        fi
+
+        for artist in "${missing_list[@]}"; do
+            printf '[MISSING] %s/%s\n' "$DOWNLOAD_DIR" "$artist"
+        done
+    fi
+
+    if [[ "$missing_only" -eq 0 ]]; then
+        for artist in "${unexpected_list[@]}"; do
+            printf '[UNEXPECTED] %s/%s\n' "$DOWNLOAD_DIR" "$artist"
+        done
+    fi
+
+    echo
+    echo "Expected artist dirs: ${#expected_artists[@]}"
+    echo "Actual artist dirs:   ${#actual_artists[@]}"
+    echo "OK:                  ${#ok_list[@]}"
+    echo "Missing:             ${#missing_list[@]}"
+    echo "Unexpected:          ${#unexpected_list[@]}"
+
+    if [[ -n "$active_log" ]]; then
+        echo
+        echo "Log written to: $active_log"
+    fi
+}
+
+main "$@"
+```
+
+## File: tools/check-artist-paths.sh
+```bash
+#!/usr/bin/env bash
+# DESC: Check expected artist directories from the ytplm database against disk
+# TAGS: bash, sqlite, filesystem, audit, ytplm
+
+set -euo pipefail
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+PROJECT_ROOT="$(cd -- "$SCRIPT_DIR/.." && pwd)"
+
+source "$PROJECT_ROOT/lib/config.sh"
+source "$PROJECT_ROOT/lib/bootstrap.sh"
+source "$PROJECT_ROOT/lib/common.sh"
+
+# Top-level directories under $DOWNLOAD_DIR to ignore during artist audit.
+# Add names exactly as they appear on disk.
+IGNORED_ARTIST_DIRS=(
+    ".thumbnails"
+    "Seagate"
+)
+
+usage() {
+    cat <<EOF
+Usage: check-artist-paths.sh [options]
+
+Options:
+  -m, --missing-only      Show only missing artist directories
+  -u, --unexpected-only   Show only unexpected artist directories
+  -q, --quiet-ok          Suppress [OK] lines
+  -h, --help              Show this help
+EOF
+}
+
+is_ignored_artist_dir() {
+    local name="${1:-}"
+    local ignored
+
+    for ignored in "${IGNORED_ARTIST_DIRS[@]}"; do
+        [[ "$name" == "$ignored" ]] && return 0
+    done
+
+    return 1
+}
+
+main() {
+    local missing_only=0
+    local unexpected_only=0
+    local quiet_ok=0
+
+    while [[ $# -gt 0 ]]; do
+        case "$1" in
+            -m|--missing-only)
+                missing_only=1
+                shift
+                ;;
+            -u|--unexpected-only)
+                unexpected_only=1
+                shift
+                ;;
+            -q|--quiet-ok)
+                quiet_ok=1
+                shift
+                ;;
+            -h|--help)
+                usage
+                return 0
+                ;;
+            *)
+                echo "Unknown option: $1" >&2
+                usage >&2
+                return 1
+                ;;
+        esac
+    done
+
+    ensure_environment || return $?
+
+    declare -A expected_artists=()
+    declare -A actual_artists=()
+    declare -a ok_list=()
+    declare -a missing_list=()
+    declare -a unexpected_list=()
+
+    local artist
+    local safe_artist
+    local artist_path
+
+    while IFS= read -r artist; do
+        [[ -n "${artist:-}" ]] || continue
+        safe_artist="$(sanitize_filename "$artist")"
+        [[ -n "${safe_artist:-}" ]] || continue
+        expected_artists["$safe_artist"]=1
+    done < <(
+        sqlite3 -noheader "$DB" "
+            SELECT DISTINCT artist
+            FROM tracks
+            WHERE artist IS NOT NULL
+              AND TRIM(artist) != ''
+            ORDER BY artist COLLATE NOCASE;
+        "
+    )
+
+    while IFS= read -r -d '' artist_path; do
+        artist="${artist_path##*/}"
+        [[ -n "${artist:-}" ]] || continue
+        is_ignored_artist_dir "$artist" && continue
+        actual_artists["$artist"]=1
+    done < <(
+        find "$DOWNLOAD_DIR" -mindepth 1 -maxdepth 1 -type d -print0 | sort -z
+    )
+
+    while IFS= read -r safe_artist; do
+        [[ -n "${safe_artist:-}" ]] || continue
+        if [[ -n "${actual_artists[$safe_artist]+x}" ]]; then
+            ok_list+=("$safe_artist")
+        else
+            missing_list+=("$safe_artist")
+        fi
+    done < <(printf '%s\n' "${!expected_artists[@]}" | sort -f)
+
+    while IFS= read -r artist; do
+        [[ -n "${artist:-}" ]] || continue
+        if [[ -z "${expected_artists[$artist]+x}" ]]; then
+            unexpected_list+=("$artist")
+        fi
+    done < <(printf '%s\n' "${!actual_artists[@]}" | sort -f)
+
+    if [[ "$unexpected_only" -eq 0 ]]; then
+        if [[ "$missing_only" -eq 0 && "$quiet_ok" -eq 0 ]]; then
+            for artist in "${ok_list[@]}"; do
+                printf '[OK] %s/%s\n' "$DOWNLOAD_DIR" "$artist"
+            done
+        fi
+
+        for artist in "${missing_list[@]}"; do
+            printf '[MISSING] %s/%s\n' "$DOWNLOAD_DIR" "$artist"
+        done
+    fi
+
+    if [[ "$missing_only" -eq 0 ]]; then
+        for artist in "${unexpected_list[@]}"; do
+            printf '[UNEXPECTED] %s/%s\n' "$DOWNLOAD_DIR" "$artist"
+        done
+    fi
+
+    echo
+    echo "Expected artist dirs: ${#expected_artists[@]}"
+    echo "Actual artist dirs:   ${#actual_artists[@]}"
+    echo "OK:                  ${#ok_list[@]}"
+    echo "Missing:             ${#missing_list[@]}"
+    echo "Unexpected:          ${#unexpected_list[@]}"
+}
+
+main "$@"
+```
+
+## File: tools/check-track-paths.sh
+```bash
+#!/usr/bin/env bash
+# DESC: Check expected track paths from the ytplm database against disk
+# TAGS: bash, sqlite, filesystem, audit, ytplm
+
+set -euo pipefail
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+PROJECT_ROOT="$(cd -- "$SCRIPT_DIR/.." && pwd)"
+
+source "$PROJECT_ROOT/lib/config.sh"
+source "$PROJECT_ROOT/lib/bootstrap.sh"
+source "$PROJECT_ROOT/lib/common.sh"
+
+usage() {
+    cat <<EOF
+Usage: check-track-paths.sh [options]
+
+Options:
+  -m, --missing-only   Show only missing track paths
+  -h, --help           Show this help
+EOF
+}
+
+main() {
+    local missing_only=0
+    local track_number
+    local artist
+    local album
+    local title
+    local safe_artist
+    local safe_album
+    local safe_title
+    local track_path
+    local total=0
+    local found=0
+    local missing=0
+
+    while [[ $# -gt 0 ]]; do
+        case "$1" in
+            -m|--missing-only)
+                missing_only=1
+                shift
+                ;;
+            -h|--help)
+                usage
+                return 0
+                ;;
+            *)
+                echo "Unknown option: $1" >&2
+                usage >&2
+                return 1
+                ;;
+        esac
+    done
+
+    ensure_environment || return $?
+
+    while IFS='|' read -r track_number artist album title; do
+        [[ -n "${track_number:-}" && -n "${artist:-}" && -n "${album:-}" && -n "${title:-}" ]] || continue
+
+        safe_artist="$(sanitize_filename "$artist")"
+        safe_album="$(sanitize_filename "$album")"
+        safe_title="$(sanitize_filename "$title")"
+
+        track_path="$DOWNLOAD_DIR/$safe_artist/$safe_album/$(printf "%02d - %s.opus" "$track_number" "$safe_title")"
+
+        ((total+=1))
+
+        if [[ -f "$track_path" ]]; then
+            ((found+=1))
+            if [[ "$missing_only" -eq 0 ]]; then
+                printf '[FOUND] %s\n' "$track_path"
+            fi
+        else
+            ((missing+=1))
+            printf '[MISSING] %s\n' "$track_path"
+        fi
+    done < <(
+        sqlite3 -separator '|' "$DB" "
+            SELECT track_number, artist, album, title
+            FROM tracks
+            WHERE artist IS NOT NULL
+              AND TRIM(artist) != ''
+              AND album IS NOT NULL
+              AND TRIM(album) != ''
+              AND title IS NOT NULL
+              AND TRIM(title) != ''
+            ORDER BY artist COLLATE NOCASE, album COLLATE NOCASE, track_number;
+        "
+    )
+
+    echo
+    echo "Checked: $total track path(s)"
+    echo "Found:   $found"
+    echo "Missing: $missing"
+}
+
+main "$@"
+```
+
+## File: tools/harvest-unexpected-playlist-urls.sh
+```bash
+#!/usr/bin/env bash
+# DESC: Harvest YouTube Music playlist URLs from unexpected artist directories
+# TAGS: bash, ytplm, ffprobe, jq, sqlite, recovery
+
+set -euo pipefail
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+PROJECT_ROOT="$(cd -- "$SCRIPT_DIR/.." && pwd)"
+
+source "$PROJECT_ROOT/lib/config.sh"
+source "$PROJECT_ROOT/lib/bootstrap.sh"
+source "$PROJECT_ROOT/lib/common.sh"
+
+INPUT_LOG="$PROJECT_ROOT/logs/unexpected-artist-paths.log"
+OUTPUT_LOG="$PROJECT_ROOT/logs/unexpected-playlist-urls.log"
+VERBOSE=0
+
+usage() {
+    cat <<EOF
+Usage: harvest-unexpected-playlist-urls.sh [options]
+
+Reads logs/unexpected-artist-paths.log, scans .opus files in each unexpected
+artist directory, extracts playlist_id tags, and writes unique YouTube Music
+playlist URLs to logs/unexpected-playlist-urls.log.
+
+Options:
+  -v, --verbose   Print discovered playlist IDs and paths while scanning
+  -h, --help      Show this help
+EOF
+}
+
+require_cmd() {
+    command -v "$1" >/dev/null 2>&1 || {
+        echo "Missing required command: $1" >&2
+        exit 1
+    }
+}
+
+extract_playlist_id() {
+    local file="$1"
+
+    ffprobe -v quiet -print_format json -show_streams "$file" 2>/dev/null |
+    jq -r '
+        first(.streams[] | select(.codec_type=="audio") | .tags // {}) as $t
+        | ($t.playlist_id // "")
+    ' 2>/dev/null
+}
+
+main() {
+    local dir
+    local file
+    local playlist_id
+    local dir_count=0
+    local file_count=0
+    local found_count=0
+
+    while [[ $# -gt 0 ]]; do
+        case "$1" in
+            -v|--verbose)
+                VERBOSE=1
+                shift
+                ;;
+            -h|--help)
+                usage
+                exit 0
+                ;;
+            *)
+                echo "Unknown option: $1" >&2
+                usage >&2
+                exit 1
+                ;;
+        esac
+    done
+
+    ensure_environment || exit $?
+
+    require_cmd ffprobe
+    require_cmd jq
+    require_cmd sort
+    require_cmd awk
+    require_cmd find
+    require_cmd mktemp
+
+    [[ -f "$INPUT_LOG" ]] || {
+        echo "Input log not found: $INPUT_LOG" >&2
+        exit 1
+    }
+
+    mkdir -p "$(dirname "$OUTPUT_LOG")"
+
+    local tmp_ids
+    tmp_ids="$(mktemp)"
+    trap 'rm -f "$tmp_ids"' EXIT
+
+    while IFS= read -r dir; do
+        [[ -n "${dir:-}" ]] || continue
+        [[ -d "$dir" ]] || continue
+
+        ((dir_count+=1))
+
+        [[ "$VERBOSE" -eq 1 ]] && printf '[SCAN] %s\n' "$dir"
+
+        while IFS= read -r -d '' file; do
+            ((file_count+=1))
+
+            playlist_id="$(extract_playlist_id "$file" || true)"
+            playlist_id="${playlist_id:-}"
+
+            if [[ -n "$playlist_id" && "$playlist_id" != "null" ]]; then
+                printf '%s\n' "$playlist_id" >> "$tmp_ids"
+                ((found_count+=1))
+                [[ "$VERBOSE" -eq 1 ]] && printf '  [FOUND] %s -> %s\n' "$playlist_id" "$file"
+            else
+                [[ "$VERBOSE" -eq 1 ]] && printf '  [NO_PLAYLIST_ID] %s\n' "$file"
+            fi
+        done < <(find "$dir" -type f -name '*.opus' -print0)
+    done < <(
+        awk '
+            /^\[UNEXPECTED\][[:space:]]+/ {
+                sub(/^\[UNEXPECTED\][[:space:]]+/, "")
+                print
+            }
+        ' "$INPUT_LOG"
+    )
+
+    sort -u "$tmp_ids" | awk 'NF { print "https://music.youtube.com/playlist?list=" $0 }' > "$OUTPUT_LOG"
+
+    echo "Wrote: $OUTPUT_LOG"
+    echo
+    echo "Unexpected directories scanned: $dir_count"
+    echo "Opus files scanned:            $file_count"
+    echo "Playlist IDs found:            $found_count"
+    echo "Unique playlist URLs written:  $(wc -l < "$OUTPUT_LOG")"
+}
+
+main "$@"
+```
+
+## File: tools/missing-tracks.txt
+```
+[MISSING] /home/mrthingfish/Music/Bonnie Raitt/Road Tested/20 - Rock Steady (Live At Paramount Theatre, Oakland 1995).opus
+[MISSING] /home/mrthingfish/Music/Bonnie Raitt/Takin' My Time/09 - Write Me a Few of Your Lines Kokomo Blues (2008 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Bryan Adams/Anthology/22 - Rock Steady (Live At Paramount Theatre, Oakland 1995).opus
+[MISSING] /home/mrthingfish/Music/Bryan Adams/Anthology/34 - 18 Til I Die (Live At Pavilhoa Atlantico, Lisboa 2005).opus
+[MISSING] /home/mrthingfish/Music/Bryan Adams/Classic Pt. II/05 - Have You Ever Really Loved A Woman (Classic Version).opus
+[MISSING] /home/mrthingfish/Music/Counting Crows/Films About Ghosts The Best Of/17 - Accidentally In Love (From Shrek 2 Soundtrack).opus
+[MISSING] /home/mrthingfish/Music/David Lee Roth/Eat 'Em and Smile/04 - Ladies' Nite in Buffalo (Noche de Ronda en la Ciudad).opus
+[MISSING] /home/mrthingfish/Music/Dead Kennedys/Bedtime For Democracy/20 - D.M.S.O.opus
+[MISSING] /home/mrthingfish/Music/Edie Brickell/Shooting Rubberbands At The Stars/02 - Little Miss S.opus
+[MISSING] /home/mrthingfish/Music/Elvis Costello/Imperial Bedroom/07 - And In Every Home.opus
+[MISSING] /home/mrthingfish/Music/Elvis Costello/Spike/01 - This Town.opus
+[MISSING] /home/mrthingfish/Music/Elvis Costello/When I Was Cruel/08 - Dust 2.opus
+[MISSING] /home/mrthingfish/Music/Elvis Costello/When I Was Cruel/11 - Dust.opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/Cruising With Ruben & The Jets/11 - No. No. No.opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/Fillmore East - June 1971/01 - Little House I Used To Live In (Live At Fillmore East 1971).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/Fillmore East - June 1971/03 - What Kind Of Girl Do You Think We Are (Live At Fillmore East 1971).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/Fillmore East - June 1971/04 - Bwana Dik (Live At Fillmore East 1971).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/Fillmore East - June 1971/05 - Latex Solar Beef (Live At Fillmore East 1971).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/Fillmore East - June 1971/06 - Willie The Pimp, Pt. 1 (Live At Fillmore East 1971).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/Fillmore East - June 1971/07 - Willie The Pimp, Pt. 2 (Live At Fillmore East 1971).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/Fillmore East - June 1971/08 - Do You Like My New Car (Live At Fillmore East 1971).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/Guitar/24 - Swans What Swans.opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/Thing-Fish/05 - The Torchum Never Stops.opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/Uncle Meat/01 - Uncle Meat Main Title Theme.opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/Uncle Meat/07 - Louie Louie (Live At The Royal Albert Hall, London 1967).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/Uncle Meat/14 - God Bless America (Live At The Whisky A Go Go 1968).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/Uncle Meat/16 - Ian Underwood Whips It Out (Live At The Falkoner Theater, Copenhagen 1967).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/Uncle Meat/31 - King Kong (Live On A Flat Bed Diesel In The Middle Of A Race Track At A Miami Pop Festival.opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/Waka Jawaka/04 - Waka Jawaka.opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/We're Only In It For The Money/17 - What's The Ugliest Part Of Your Body (Reprise).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 1/08 - Let's Make The Water Turn Black Harry, You're A Beast The Orange County Lumber Truck (Live).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 1/14 - Don't Eat the Yellow Snow Nanook Rubs It St. Alphonzo's Pancake Breakfast Father.opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/01 - Tush Tush Tush (A Token Of My Extreme) (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/02 - Stinkfoot (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/03 - Inca Roads (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/04 - RDNZL (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/05 - Village Of The Sun (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/06 - Echidna's Arf (Of You) (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/07 - Don't You Ever Wash That Thing (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/08 - Pygmy Twylyte (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/09 - Room Service (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/10 - The Idiot Bastard Son (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/11 - Cheepnis (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/12 - Approximate (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/13 - Dupree's Paradise (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/14 - Satumaa (Finnish Tango) (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/15 - T'Mershi Duween (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/16 - The Dog Breath Variations (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/17 - Uncle Meat (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/18 - Building A Girl (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert/20 - Big Swifty (Live Helsinki, Finland 1974).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 3/02 - Bamboozled By Love Owner Of A Lonely Heart (Live).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 3/07 - Honey, Don't You Want A Man Like Me (Live).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 3/14 - Why Does It Hurt When I Pee (Live).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 4/28 - Are You Upset (Original Version).opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 5/04 - Piano Drum Duet.opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 5/08 - Run Home Slow Main Title Theme.opus
+[MISSING] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 5/20 - FZ JCB Drum Duet.opus
+[MISSING] /home/mrthingfish/Music/Genesis/Abacab/05 - Dodo Lurker (2007 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Genesis/Abacab/06 - Who Dunnit (2007 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grand Funk Railroad/Mark, Don & Mel (1969-1971)/08 - Are You Ready (Live At Jacksonville Coliseum, FL, 1970 Remastered 2002).opus
+[MISSING] /home/mrthingfish/Music/Grand Funk Railroad/Mark, Don & Mel (1969-1971)/09 - Mean Mistreater (Live At Jacksonville Coliseum, FL, 1970 Remastered 2002).opus
+[MISSING] /home/mrthingfish/Music/Grand Funk Railroad/Mark, Don & Mel (1969-1971)/10 - T.N.U.C. (Live At Jacksonville Coliseum, FL, 1970 Remastered 2002).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Anthem of the Sun/01 - That's It for the Other One Cryptical Envelopment Quadlibet for Tender Feet The Faster We.opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Blues For Allah The Angel's Share/01 - Distorto (Instrumental) [2 28 75 Rehearsal].opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Blues For Allah The Angel's Share/02 - Proto 18 Proper (Instrumental) [2 28 75 Rehearsal].opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Blues For Allah The Angel's Share/03 - Stronger Than Dirt (Instrumental) [2 28 75 Rehearsal].opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Blues For Allah The Angel's Share/04 - The Music Never Stopped (Instrumental) [2 28 75 Rehearsal].opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Blues For Allah The Angel's Share/05 - Sand Castles and Glass Camels (Instrumental) [3 5 75 Rehearsal].opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Blues For Allah The Angel's Share/06 - Jam Blues for Allah (Instrumental) [3 5 75 Rehearsal].opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Blues For Allah The Angel's Share/07 - Surf Jam (Instrumental) [3 26 75 Rehearsal].opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Blues For Allah The Angel's Share/08 - Crazy Fingers (Instrumental) [4 2 75 Rehearsal].opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Blues For Allah The Angel's Share/09 - Help on the Way Slipknot! (Instrumental) [4 2 75 Rehearsal].opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Blues For Allah The Angel's Share/10 - Franklin's Tower (Instrumental) [6 5 75 Rehearsal].opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Blues For Allah The Angel's Share/11 - Help on the Way Slipknot! (Instrumental) [6 5 75 Rehearsal] [Version 1].opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Blues For Allah The Angel's Share/12 - Help on the Way Slipknot! (Instrumental) [6 5 75 Rehearsal] [Version 2].opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Blues For Allah The Angel's Share/13 - King Solomon's Marbles (Instrumental) [7 7 75 Rehearsal].opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Blues For Allah The Angel's Share/14 - They Love Each Other (Instrumental) [7 7 75 Rehearsal].opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Blues For Allah The Angel's Share/15 - Lazy Lightning Supplication (Instrumental) [7 7 75 Rehearsal].opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Live Albums Collection/18 - Not Fade Away Goin' down the Road Feeling Bad (Live at Manhattan Center, New York, NY, April.opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Live Albums Collection/28 - Ramble on Rose (Live at the Strand Lyceum, London, England, 5 26 72) (2001 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Live Albums Collection/31 - Tennessee Jed (Live at L'Olympia, Paris, 5 3 72) (2001 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Live Albums Collection/38 - I've Been All Around This World (Live at Fillmore East, New York City, NY February 14, 1970).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Live Albums Collection/39 - Wake up Little Susie (Live at the Fillmore East in New York City, NY February 13, 1970) (2001.opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Live Albums Collection/41 - Smokestack Lightnin' (Live at the Fillmore East in New York City, NY February 13, 1970) (2001.opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Live Albums Collection/81 - China Cat Sunflower I Know You Rider (Live October 1989 - April 1990).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Live Albums Collection/85 - Help on the Way Slipknot! Franklin's Tower (Live October 1989 - April 1990).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Spring 1990 The Other One Sampler/01 - Never Trust a Woman (Live at Capital Centre, Landover, MD 3 14 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Spring 1990 The Other One Sampler/02 - Playing in the Band (Live at Capital Centre, Landover, MD 3 14 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Spring 1990 The Other One Sampler/03 - The Music Never Stopped (Live at Hartford Civic Center, Hartford, CT 3 18 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Spring 1990 The Other One Sampler/04 - U.S. Blues (Live at Hartford Civic Center, Hartford, CT 3 18 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Spring 1990 The Other One Sampler/05 - Cumberland Blues (Live at Copps Coliseum, Hamilton, Ontario 3 21 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Spring 1990 The Other One Sampler/06 - He's Gone (Live at Copps Coliseum, Hamilton, Ontario 3 21 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Spring 1990 The Other One Sampler/07 - Eyes of the World (Live at Knickerbocker Arena, Albany, NY 3 25 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Spring 1990 The Other One Sampler/08 - Black Peter (Live at Knickerbocker Arena, Albany, NY 3 25 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Spring 1990 The Other One Sampler/09 - High Time (Live at Nassau Coliseum, Uniondale, New York 3 28 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Spring 1990 The Other One Sampler/10 - Easy to Love You (Live at Nassau Coliseum, Uniondale, New York 3 28 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Spring 1990 The Other One Sampler/11 - Throwing Stones (Live at Nassau Coliseum, Uniondale, New York 3 29 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Spring 1990 The Other One Sampler/12 - Ramble on Rose (Live at Nassau Coliseum, Uniondale, New York 3 29 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Spring 1990 The Other One Sampler/13 - Stella Blue (Live at the Omni, Atlanta , GA 4 1 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Spring 1990 The Other One Sampler/14 - Picasso Moon (Live at the Omni, Atlanta, GA 4 3 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Spring 1990 The Other One Sampler/15 - Row Jimmy (Live at the Omni, Atlanta, GA 4 3 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Spring 1990 The Other One Sampler/16 - Crazy Fingers (Live at the Omni, Atlanta, GA 4 3 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/01 - St. Stephen (Live at the Fillmore West, San Francisco, CA 2 27 69) (2018 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/02 - Bertha (Live at the Fillmore East, New York, NY 4 27 71) (2018 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/03 - Wharf Rat (Live at the Fillmore East, New York, NY 4 26 71) (2018 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/04 - Sugar Magnolia (Live at the Olympia Theatre, Paris France 5 4 72) (2018 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/05 - Jack Straw (Live at the Olympia Theatre, Paris France 5 3 72) (2018 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/06 - Truckin' (Live at Lyceum Theatre, London, England 5 26 72) (2018 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/07 - Morning Dew (Live at Lyceum Theatre, London, England 5 26 72) (2018 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/08 - Brown-Eyed Women (Live at the Tivoli Concert Hall, Copenhagen, Denmark 4 14 72) (2018 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/09 - The Music Never Stopped (Live at the Great American Music Hall, San Francisco, CA 8 13 75).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/10 - Estimated Prophet (Live at Barton Hall, Cornell University, Ithaca, NY 5 8 77) (2018 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/11 - Friend of the Devil (Live at Radio City Music Hall, New York, NY 10 27 80) (2018 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/12 - Feel like a Stranger (Live at the Warfield Theatre, San Francisco, CA 10 4 80) (2018 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/13 - Fire on the Mountain (Live at Radio City Music Hall, New York, NY 10 31 80) (2018 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/15 - Ripple (Live at the Warfield Theatre, San Francisco, CA 10 4 80) (2018 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/16 - Eyes of the World (Live at Nassau Coliseum, Uniondale, NY 3 29 90) (2018 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/17 - Touch of Grey (Live at Rich Stadium, Orchard Park, NY 7 4 89) (2018 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/18 - Blow Away (Live at John F. Kennedy Stadium, Philadelphia, PA 7 7 89) (2018 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/19 - So Many Roads (Live at Soldier Field, Chicago, IL 7 9 95) (2018 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood/07 - Weather Report Suite Prelude Pt. I Pt. II (Let It Grow) (2013 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/01 - Mississippi Half-Step Uptown Toodeloo (Take 9) (Not Slated) (8 6 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/02 - Mississippi Half-Step Uptown Toodeloo (Take 10) (Slated) (8 6 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/03 - Mississippi Half-Step Uptown Toodeloo (Take 11) (Slated) (8 6 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/04 - Mississippi Half-Step Uptown Toodeloo (Take 16) (Slated) (8 6 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/05 - Stella Blue (Take 1) (Not Slated) (8 7 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/06 - Stella Blue (Take 2) (Not Slated) (8 7 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/07 - Stella Blue (Take 4) (Slated) (8 7 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/08 - Stella Blue (Take 5) (Not Slated) (8 7 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/09 - I Am the Rain (Weather Report Suite) (Take 2) (Slated) (8 7 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/10 - I Am the Rain (Weather Report Suite) (Take 23) (Slated) (8 7 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/11 - I Am the Rain (Weather Report Suite) (Take 4) (Slated) (8 7 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/12 - Pistol Shot (China Doll) (Take 1) (Slated) (8 8 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/13 - Pistol Shot (China Doll) (Take 2) (Slated) (8 8 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/14 - Pistol Shot (China Doll) (Take 3) (Slated) (8 8 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/15 - Pistol Shot (China Doll) (Take 4) (Slated) (8 8 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/16 - Row Jimmy (Take 1) (Not Slated) (8 10 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/17 - Eyes of the World (Run-Through) (Not Slated) (8 10 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/18 - Eyes of the World (Take 1) (Slated) (8 10 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/19 - Eyes of the World (Take 6) (Not Slated) (8 10 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/20 - Eyes of the World (Take 15) (Not Slated) (8 10 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/21 - Eyes of the World (Take 16) (Not Slated) (8 10 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/22 - Let Me Sing Your Blues Away (Take 1) (Not Slated) (8 15 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/23 - Let Me Sing Your Blues Away (Take 2) (Slated) (8 15 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/24 - Let Me Sing Your Blues Away (Take 3) (Slated) (8 15 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/25 - Let Me Sing Your Blues Away (Take 4) (Slated) (8 15 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/26 - Let Me Sing Your Blues Away (Take 13) (Not Slated) (8 15 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/27 - Phil's Song (Unbroken Chain) (Take 1) (Not Slated) (8 16 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/28 - Phil's Song (Unbroken Chain) (Take 2) (Not Slated) (8 16 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/29 - Phil's Song (Unbroken Chain) (Take 3) (Slated) (8 16 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/30 - Phil's Song (Unbroken Chain) (Take 4) (Not Slated) (8 16 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/31 - Phil's Song (Unbroken Chain) (Take 5) (Not Slated) (8 16 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/32 - Phil's Song (Unbroken Chain) (Take 6) (Not Slated) (8 16 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/33 - Phil's Song (Unbroken Chain) (Take 7) (Slated) (8 16 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/34 - Phil's Song (Unbroken Chain) (Take 8) (Slated) (8 16 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/35 - Weather Report Suite (Take 10) (Not Slated) (8 16 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/36 - Weather Report Suite (Take 11) (Not Slated) (8 16 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/37 - Weather Report Suite (Take 16) (Not Slated) (8 16 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share/38 - Weather Report Suite (Take 8) (Slated) (8 17 73).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990/01 - Jack Straw (Live at Nassau Coliseum, Uniondale, New York 3 29 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990/02 - Bertha (Live at Nassau Coliseum, Uniondale, New York 3 29 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990/03 - We Can Run (Nassau Coliseum, Uniondale, New York 3 29 90) (Live).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990/04 - Ramble on Rose (Live at Nassau Coliseum, Uniondale, New York 3 29 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990/05 - When I Paint My Masterpiece (Live at Nassau Coliseum, Uniondale, New York 3 29 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990/06 - Bird Song (Live at Nassau Coliseum, Uniondale, New York 3 29 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990/07 - Promised Land (Live at Nassau Coliseum, Uniondale, New York 3 29 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990/08 - Eyes of the World (Live at Nassau Coliseum, Uniondale, New York 3 29 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990/09 - Estimated Prophet (Live at Nassau Coliseum, Uniondale, New York 3 29 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990/10 - Dark Star (Live at Nassau Coliseum, Uniondale, New York 3 29 90) (Live).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990/11 - Drums (Live at Nassau Coliseum, Uniondale, New York 3 29 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990/12 - Space (Live at Nassau Coliseum, Uniondale, New York 3 29 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990/13 - Dark Star (Live at Nassau Coliseum, Uniondale, New York 3 29 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990/14 - The Wheel (Live at Nassau Coliseum, Uniondale, New York 3 29 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990/15 - Throwing Stones (Live at Nassau Coliseum, Uniondale, New York 3 29 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990/16 - Turn on Your Lovelight (Live at Nassau Coliseum, Uniondale, New York 3 29 90).opus
+[MISSING] /home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990/17 - Knockin' on Heaven's Door (Live at Nassau Coliseum, Uniondale, New York 3 29 90).opus
+[MISSING] /home/mrthingfish/Music/Hitsville USA/The Motown Singles Collection Vol. 1/14 - Fingertips (Pt. 2 Live At The Regal Theater, 1963).opus
+[MISSING] /home/mrthingfish/Music/Jane's Addiction/Ritual De Lo Habitual/07 - Then She Did.opus
+[MISSING] /home/mrthingfish/Music/Jeff Buckley/Sketches for My Sweetheart The Drunk (Expanded Edition)/16 - Back In N.Y.C.opus
+[MISSING] /home/mrthingfish/Music/John Coltrane/A Love Supreme/02 - A Love Supreme, Pt. II - Resolution.opus
+[MISSING] /home/mrthingfish/Music/Kansas/Leftoverture/08 - Magnum Opus Father Padilla Meets the Perfect Gnat Howling at the Moon Man Overboard.opus
+[MISSING] /home/mrthingfish/Music/Lou Reed/Rock 'n' Roll Animal (Live)/01 - Intro Sweet Jane (Live [1973 Version]).opus
+[MISSING] /home/mrthingfish/Music/Lou Reed/Rock 'n' Roll Animal (Live)/03 - White Light White Heat (Live).opus
+[MISSING] /home/mrthingfish/Music/Megadeth/Peace Sells... But Who's Buying/05 - Good Mourning Black Friday (Remastered).opus
+[MISSING] /home/mrthingfish/Music/Megadeth/Peace Sells... But Who's Buying/12 - Good Mourning Black Friday (Randy Burns Mix).opus
+[MISSING] /home/mrthingfish/Music/Megadeth/So Far, So Good... So What!/09 - Into The Lungs Of Hell (Paul Lani Mix Remastered).opus
+[MISSING] /home/mrthingfish/Music/Megadeth/So Far, So Good... So What!/10 - Set The World Afire (Paul Lani Mix Remastered).opus
+[MISSING] /home/mrthingfish/Music/Megadeth/So Far, So Good... So What!/11 - Mary Jane (Paul Lani Mix Remastered).opus
+[MISSING] /home/mrthingfish/Music/Megadeth/So Far, So Good... So What!/12 - In My Darkest Hour (Paul Lani Mix Remastered).opus
+[MISSING] /home/mrthingfish/Music/Merle Haggard/20th Century Masters/10 - Misery And Gin (From The Clint Eastwood's Bronco Billy Soundtrack).opus
+[MISSING] /home/mrthingfish/Music/Merle Haggard/Down Every Road 1962-1994/90 - Rainbow Stew (Live At Anaheim Stadium 1981).opus
+[MISSING] /home/mrthingfish/Music/Merle Haggard/Rainbow Stew/05 - Medley The Running Kind I'm A Lonesome Fugitive (Live).opus
+[MISSING] /home/mrthingfish/Music/Metallica/And Justice for All (Remastered)/02 - And Justice for All (Remastered).opus
+[MISSING] /home/mrthingfish/Music/Misfits/Collection/16 - Earth A.D.opus
+[MISSING] /home/mrthingfish/Music/Misfits/Collection 2/03 - Cough Cool.opus
+[MISSING] /home/mrthingfish/Music/Misfits/Earth A.D. Die, Die My Darling/01 - Earth A.D.opus
+[MISSING] /home/mrthingfish/Music/Motley Crue/Girls, Girls, Girls/07 - All In The Name Of.opus
+[MISSING] /home/mrthingfish/Music/Motorhead/Ace of Spades/27 - Bite the Bullet The Chase Is Better Than the Catch (BBC Radio 1 David Jensen Session).opus
+[MISSING] /home/mrthingfish/Music/Motorhead/Motorhead/04 - Iron Horse Born to Lose.opus
+[MISSING] /home/mrthingfish/Music/Neil Young/Harvest/05 - Are You Ready for the Country (2009 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Ozzy Osbourne/Diary Of A Madman/07 - S.A.T.O.opus
+[MISSING] /home/mrthingfish/Music/Ozzy Osbourne/No More Tears (30th Anniversary Expanded Edition)/10 - A.V.H.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/A Momentary Lapse of Reason/08 - A New Machine Part 1.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/A Momentary Lapse of Reason/10 - A New Machine Part 2.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/Animals/01 - Pigs On The Wing (Part One).opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/Animals/05 - Pigs On The Wing (Part Two).opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/Obscured by Clouds/01 - Obscured By Clouds.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/Obscured by Clouds/04 - 04 The Gold It's In The.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/Obscured by Clouds/05 - Wots... Uh The Deal.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Dark Side of the Moon/01 - Speak To Me.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Dark Side of the Moon/02 - Breathe (In The Air).opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Dark Side of the Moon/03 - On The Run.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Dark Side of the Moon/05 - The Great Gig In The Sky.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Dark Side of the Moon/07 - Us And Them.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/01 - Side 1, Pt. 1 Things Left Unsaid.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/02 - Side 1, Pt. 2 It's What We Do.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/03 - Side 1, Pt. 3 Ebb And Flow.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/04 - Side 2, Pt. 1 Sum.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/05 - Side 2, Pt. 2 Skins.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/06 - Side 2, Pt. 3 Unsung.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/07 - Side 2, Pt. 4 Anisina.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/08 - Side 3, Pt. 1 The Lost Art Of Conversation.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/09 - Side 3, Pt. 2 On Noodle Street.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/10 - Side 3, Pt. 3 Night Light.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/11 - Side 3, Pt. 4 Allons-y (1).opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/12 - Side 3, Pt. 5 Autumn '68.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/13 - Side 3, Pt. 6 Allons-y (2).opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/14 - Side 3, Pt. 7 Talkin' Hawkin'.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/15 - Side 4, Pt. 1 Calling.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/16 - Side 4, Pt. 2 Eyes To Pearls.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/17 - Side 4, Pt. 3 Surfacing.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Endless River/18 - Side 4, Pt. 4 Louder Than Words.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Piper at the Gates of Dawn/05 - Pow R. Toc. H.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Wall/01 - In The Flesh.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Wall/03 - Another Brick In The Wall (Part 1).opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Wall/04 - The Happiest Days Of Our Lives.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Wall/05 - Another Brick In The Wall (Part 2).opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Wall/10 - One Of My Turns.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Wall/12 - Another Brick In The Wall (Part 3).opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Wall/18 - Bring The Boys Back Home.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Wall/21 - In The Flesh.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Wall/23 - Waiting For The Worms.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/The Wall/26 - Outside The Wall.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/Ummagumma/10 - Several Species Of Small Furry Animals Gathered Together In A Cave And Grooving With A Pict.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/Wish You Were Here/01 - Shine On You Crazy Diamond (Parts I-V).opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/Wish You Were Here/02 - Welcome To The Machine.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/Wish You Were Here/03 - Have A Cigar.opus
+[MISSING] /home/mrthingfish/Music/Pink Floyd/Wish You Were Here/05 - Shine On You Crazy Diamond (Parts Vi-Ix).opus
+[MISSING] /home/mrthingfish/Music/Pixies/Surfer Rosa/01 - Bone Machine (2007 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Pixies/Surfer Rosa/03 - Something Against You (2007 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Pixies/Surfer Rosa/06 - River Euphrates (2007 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Pixies/Surfer Rosa/07 - Where Is My Mind (2007 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Pixies/Surfer Rosa/08 - Cactus (2007 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Pixies/Surfer Rosa/11 - Vamos (2007 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Pixies/Surfer Rosa/13 - Brick Is Red (2007 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Prince/The Hits 2/14 - Sexy M.F.opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/44 - I Don't Wanna Be Learned I Don't Wanna Be Tamed (Demo) (2016 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/47 - Loudmouth (Live at the Roxy, Hollywood, CA 8 12 76) (Set 1) (2016 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/48 - Beat on the Brat (Live at the Roxy, Hollywood, CA, 8 12 76) (Set 1) (2016 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/49 - Blitzkrieg Bop (Live at the Roxy, Hollywood, CA, 8 12 76) (Set 1) (2016 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/50 - I Remember You (Live at the Roxy, Hollywood, CA 8 12 76) (Set 1) (2016 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/51 - Glad to See You Go (Live at the Roxy, Hollywood, CA, 8 12 76) (Set 1) (2016 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/52 - Chain Saw (Live at the Roxy, Hollywood, CA, 8 12 76) (Set 1) (2016 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/53 - 53rd & 3rd (Live at the Roxy, Hollywood, CA, 8 12 76) (Set 1) (2016 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/54 - I Wanna Be Your Boyfriend (Live at the Roxy, Hollywood, CA 8 12 76) (Set 1) (2016 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/55 - Havana Affair (Live at the Roxy, Hollywood, CA 8 12 76) (Set 1) (2016 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/56 - Listen to My Heart (Live at the Roxy, Hollywood, CA, 8 12 76) (Set 1) (2016 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/57 - California Sun (Live at the Roxy, Hollywood, CA, 8 12 76) (Set 1) (2016 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/58 - Judy Is a Punk (Live at the Roxy, Hollywood, CA 8 12 76) (Set 1) (2016 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/59 - I Don't Wanna Walk Around with You (Live at the Roxy, Hollywood, CA, 8 12 76) (Set 1) (2016.opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/60 - Today Your Love, Tomorrow the World (Live at the Roxy, Hollywood, CA 8 12 76) (Set 1) (2016.opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/61 - Now I Wanna Sniff Some Glue (Live at the Roxy, Hollywood, CA 8 12 76) (Set 1) (2016 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/62 - Let's Dance (Live at the Roxy, Hollywood, CA 8 11 76) (2016 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/63 - Loudmouth (Live at the Roxy, Hollywood, CA 8 12 76) (Set 2).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/64 - Beat on the Brat (Live at the Roxy, Hollywood, CA, 8 12 76) (Set 2).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/65 - Blitzkrieg Bop (Live at the Roxy, Hollywood, CA, 8 12 76) (Set 2).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/66 - I Remember You (Live at the Roxy, Hollywood, CA 8 12 76) (Set 2).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/67 - Glad to See You Go (Live at the Roxy, Hollywood, CA, 8 12 76) (Set 2).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/68 - Chain Saw (Live at the Roxy, Hollywood, CA, 8 12 76) (Set 2).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/69 - 53rd & 3rd (Live at the Roxy, Hollywood, CA, 8 12 76) (Set 2).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/70 - I Wanna Be Your Boyfriend (Live at the Roxy, Hollywood, CA 8 12 76) (Set 2).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/71 - Havana Affair (Live at the Roxy, Hollywood, CA 8 12 76) (Set 2).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/72 - Listen to My Heart (Live at the Roxy, Hollywood, CA, 8 12 76) (Set 2).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/73 - California Sun (Live at the Roxy, Hollywood, CA 8 12 76) (Set 2).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/74 - Judy Is a Punk (Live at the Roxy, Hollywood, CA, 8 12 76) (Set 2).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/75 - I Don't Wanna Walk Around with You (Live at the Roxy, Hollywood, CA, 8 12 76) (Set 2).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/76 - Today Your Love, Tomorrow the World (Live at the Roxy, Hollywood, CA, 8 12 76) (Set 2).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/77 - Now I Wanna Sniff Some Glue (Live at the Roxy, Hollywood, CA 8 12 76) (Set 2).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Ramones/78 - Let's Dance (Live at the Roxy, Hollywood, CA 8 12 76) (Set 2).opus
+[MISSING] /home/mrthingfish/Music/Ramones/Rocket to Russia/09 - Do You Wanna Dance (2001 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Robert Palmer/The Very Best Of The Island Years/08 - You're Gonna Get What's Coming (7 Mix).opus
+[MISSING] /home/mrthingfish/Music/Robert Palmer/The Very Best Of The Island Years/18 - Hyperactive (7 Mix).opus
+[MISSING] /home/mrthingfish/Music/Robert Palmer/The Very Best Of The Island Years/20 - Discipline Of Love (7 Mix).opus
+[MISSING] /home/mrthingfish/Music/Robert Palmer/The Very Best Of The Island Years/22 - Sweet Lies (From Sweet Lies Soundtrack).opus
+[MISSING] /home/mrthingfish/Music/Rory Gallagher/Irish Tour ‘74/08 - Who's That Coming (Live).opus
+[MISSING] /home/mrthingfish/Music/Rush/2112/01 - 2112 Overture The Temples Of Syrinx Discovery.opus
+[MISSING] /home/mrthingfish/Music/Rush/A Farewell To Kings/06 - Cygnus X-1 Book I The Voyage.opus
+[MISSING] /home/mrthingfish/Music/Rush/Hemispheres/01 - Cygnus X-1 Book II Hemispheres.opus
+[MISSING] /home/mrthingfish/Music/Rush/Moving Pictures/12 - Cygnus X-1 Book II Hemispheres - Prelude (Live In YYZ 1981).opus
+[MISSING] /home/mrthingfish/Music/Rush/Moving Pictures/25 - Working Man Cygnus X-1 Book II Hemispheres - Armageddon The Battle Of Heart And Mind.opus
+[MISSING] /home/mrthingfish/Music/Sex Pistols/Never Mind The Bollocks, Here's The Sex Pistols/08 - Anarchy in the U.K.opus
+[MISSING] /home/mrthingfish/Music/Suicidal Tendencies/Suicidal Tendencies/09 - I Saw Your Mommy.opus
+[MISSING] /home/mrthingfish/Music/Talking Heads/Talking Heads '77/09 - First Week Last Week... Carefree.opus
+[MISSING] /home/mrthingfish/Music/Talking Heads/Talking Heads 77 (Super Deluxe Edition)/05 - Who is It (2024 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Talking Heads/Talking Heads 77 (Super Deluxe Edition)/09 - First Week Last Week... Carefree (2024 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Talking Heads/Talking Heads 77 (Super Deluxe Edition)/21 - First Week Last Week... Carefree (Acoustic Version) (2024 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Talking Heads/Talking Heads 77 (Super Deluxe Edition)/24 - Love Goes to a Building on Fire (Live at CBGB, New York, NY, 10 10 1977) (2024 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Talking Heads/Talking Heads 77 (Super Deluxe Edition)/25 - Uh-Oh, Love Come to Town (Live at CBGB, New York, NY, 10 10 1977) (2024 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Talking Heads/Talking Heads 77 (Super Deluxe Edition)/26 - Don't Worry About the Government (Live at CBGB, New York, NY, 10 10 1977) (2024 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Talking Heads/Talking Heads 77 (Super Deluxe Edition)/27 - Take Me to the River (Live at CBGB, New York, NY, 10 10 1977) (2024 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Talking Heads/Talking Heads 77 (Super Deluxe Edition)/28 - The Book I Read (Live at CBGB, New York, NY, 10 10 1977) (2024 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Talking Heads/Talking Heads 77 (Super Deluxe Edition)/29 - New Feeling (Live at CBGB, New York, NY, 10 10 1977) (2024 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Talking Heads/Talking Heads 77 (Super Deluxe Edition)/30 - A Clean Break (Let's Work) (Live at CBGB, New York, NY, 10 10 1977) (2024 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Talking Heads/Talking Heads 77 (Super Deluxe Edition)/31 - No Compassion (Live at CBGB, New York, NY, 10 10 1977) (2024 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Talking Heads/Talking Heads 77 (Super Deluxe Edition)/32 - Thank You for Sending Me an Angel (Live at CBGB, New York, NY, 10 10 1977) (2024 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Talking Heads/Talking Heads 77 (Super Deluxe Edition)/33 - Who Is It (Live at CBGB, New York, NY, 10 10 1977) (2024 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Talking Heads/Talking Heads 77 (Super Deluxe Edition)/34 - Pulled Up (Live at CBGB, New York, NY, 10 10 1977) (2024 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Talking Heads/Talking Heads 77 (Super Deluxe Edition)/35 - Psycho Killer (Live at CBGB, New York, NY, 10 10 1977) (2024 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Talking Heads/Talking Heads 77 (Super Deluxe Edition)/36 - Stay Hungry (Live at CBGB, New York, NY, 10 10 1977) (2024 Remaster).opus
+[MISSING] /home/mrthingfish/Music/The Band/The Band/17 - Rockin’ Chair (A Cappella Stripped Down).opus
+[MISSING] /home/mrthingfish/Music/The Band/The Band/19 - Chest Fever (Live At Woodstock, 8 17 69).opus
+[MISSING] /home/mrthingfish/Music/The Band/The Band/20 - Tears Of Rage (Live At Woodstock, 8 17 69).opus
+[MISSING] /home/mrthingfish/Music/The Band/The Band/21 - We Can Talk About It Now (Live At Woodstock, 8 17 69).opus
+[MISSING] /home/mrthingfish/Music/The Band/The Band/22 - Don't Ya Tell Henry (Live At Woodstock, 8 17 69).opus
+[MISSING] /home/mrthingfish/Music/The Band/The Band/23 - Baby Don't You Do It (Live At Woodstock, 8 17 69).opus
+[MISSING] /home/mrthingfish/Music/The Band/The Band/24 - Ain't No More Cane on the Brazos (Live At Woodstock, 8 17 69).opus
+[MISSING] /home/mrthingfish/Music/The Band/The Band/25 - Long Black Veil (Live At Woodstock, 8 17 69).opus
+[MISSING] /home/mrthingfish/Music/The Band/The Band/26 - This Wheel's On Fire (Live At Woodstock, 8 17 69).opus
+[MISSING] /home/mrthingfish/Music/The Band/The Band/27 - I Shall Be Released (Live At Woodstock, 8 17 69).opus
+[MISSING] /home/mrthingfish/Music/The Band/The Band/28 - The Weight (Live At Woodstock, 8 17 69).opus
+[MISSING] /home/mrthingfish/Music/The Band/The Band/29 - Loving You Is Sweeter Than Ever (Live At Woodstock, 8 17 69).opus
+[MISSING] /home/mrthingfish/Music/The Band/The Band/30 - Get Up Jake (Outtake Stereo Remix).opus
+[MISSING] /home/mrthingfish/Music/The Beatles/Abbey Road/38 - The Long One (Comprising of ‘You Never Give Me Your Money’, ’Sun King’ ’Mean Mr.opus
+[MISSING] /home/mrthingfish/Music/The Beatles/Let It Be/41 - Medley I’m Ready (aka Rocker) Save The Last Dance For Me Don’t Let Me Down (1969 Glyn.opus
+[MISSING] /home/mrthingfish/Music/The Cure/Bloodflowers/06 - There Is No If.opus
+[MISSING] /home/mrthingfish/Music/The Cure/Pornography/15 - Airlock The Soundtrack (3 82).opus
+[MISSING] /home/mrthingfish/Music/The Cure/Pornography/16 - Cold (Live in the Hammersmith Odean 5 82).opus
+[MISSING] /home/mrthingfish/Music/The Cure/Pornography/17 - A Strange Day (Live in the Hammersmith Odean 5 82).opus
+[MISSING] /home/mrthingfish/Music/The Cure/Pornography/18 - Pornography (Live in the Hammersmith Odean 5 82).opus
+[MISSING] /home/mrthingfish/Music/The Cure/Pornography/19 - All Mine (Live in the Hammersmith Odean 5 82).opus
+[MISSING] /home/mrthingfish/Music/The Cure/Pornography/20 - A Short Term Effect (Live in Brussels 6 82).opus
+[MISSING] /home/mrthingfish/Music/The Cure/Pornography/21 - Siamese Twins (Live in Brussels 6 82).opus
+[MISSING] /home/mrthingfish/Music/The Cure/Pornography/22 - Temptation Two (aka LGTB) (Rhino Studio Demo 7 82).opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/80 - Hotel California (Live at Santa Monica Civic Auditorium, Santa Monica, CA, 7 29 1980) (2018.opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/81 - Heartache Tonight (Live at Santa Monica Civic Auditorium, Santa Monica, CA, 7 27 1980) (2018.opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/82 - I Can't Tell You Why (Live at Santa Monica Civic Auditorium, Santa Monica, CA, 7 28 1980) (2018.opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/85 - Life's Been Good (Live at Santa Monica Civic Auditorium, Santa Monica, CA, 7 29 1980) (2018.opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/86 - Seven Bridges Road (Live at Santa Monica Civic Auditorium, Santa Monica, CA, 7 28 1980) (2018.opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/93 - Life in the Fast Lane (Live at Santa Monica Civic Auditorium, Santa Monica, CA, 7 27 1980).opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/95 - Hotel California (Live at the Millennium Concert, Staples Center, Los Angeles, CA, 12 31 1999).opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/96 - Victim of Love (Live at the Millennium Concert, Staples Center, Los Angeles, CA, 12 31 1999).opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/97 - Peaceful Easy Feeling (Live at the Millennium Concert, Staples Center, Los Angeles, CA,.opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/98 - Please Come Home for Christmas (Live at the Millennium Concert, Staples Center, Los Angeles,.opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/99 - Ol' 55 (Live at the Millennium Concert, Staples Center, Los Angeles, CA, 12 31 1999) (2018.opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/100 - Take It to the Limit (Live at the Millennium Concert, Staples Center, Los Angeles, CA,.opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/101 - Those Shoes (Live at the Millennium Concert, Staples Center, Los Angeles, CA, 12 31 1999) (2018.opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/102 - Funky New Year (Live at the Millennium Concert, Staples Center, Los Angeles, CA, 12 31 1999).opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/103 - Dirty Laundry (Live at the Millennium Concert, Staples Center, Los Angeles, CA, 12 31 1999).opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/104 - Funk #49 (Live at the Millennium Concert, Staples Center, Los Angeles, CA, 12 31 1999) (2018.opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/105 - All She Wants to Do Is Dance (Live at the Millennium Concert, Staples Center, Los Angeles, CA,.opus
+[MISSING] /home/mrthingfish/Music/The Eagles/Legacy/106 - The Best of My Love (Live at the Millennium Concert, Staples Center, Los Angeles, CA,.opus
+[MISSING] /home/mrthingfish/Music/The Pretenders/Pretenders/24 - Precious (Live at the Paradise Theater, Boston, MA, 23 3 1980).opus
+[MISSING] /home/mrthingfish/Music/The Rolling Stones/12 X 5/04 - Time Is On My Side (Mono Version Organ Intro).opus
+[MISSING] /home/mrthingfish/Music/The Rolling Stones/Ballads/05 - Anybody Seen My Baby (Remastered 2009).opus
+[MISSING] /home/mrthingfish/Music/The Rolling Stones/Bridges To Babylon/02 - Anybody Seen My Baby (Remastered 2009).opus
+[MISSING] /home/mrthingfish/Music/The Rolling Stones/Flowers/02 - Have You Seen Your Mother, Baby, Standing In The Shadow (Mono Version).opus
+[MISSING] /home/mrthingfish/Music/The Rolling Stones/Forty Licks/01 - Street Fighting Man (50th Anniversary Edition Remastered 2018).opus
+[MISSING] /home/mrthingfish/Music/The Rolling Stones/Forty Licks/10 - Have You Seen Your Mother, Baby, Standing In The Shadow (Mono).opus
+[MISSING] /home/mrthingfish/Music/The Rolling Stones/Forty Licks/11 - Sympathy For The Devil (50th Anniversary Edition Remastered 2018).opus
+[MISSING] /home/mrthingfish/Music/The Rolling Stones/Forty Licks/34 - Anybody Seen My Baby (Remastered 2023).opus
+[MISSING] /home/mrthingfish/Music/The Rolling Stones/Hot Rocks 1964-1971/02 - Heart Of Stone (Stereo Version Remastered 2002).opus
+[MISSING] /home/mrthingfish/Music/The Rolling Stones/Hot Rocks 1964-1971/18 - Midnight Rambler (Live From Madison Square Garden, New York 1969).opus
+[MISSING] /home/mrthingfish/Music/The Rolling Stones/Sucking In The Seventies/06 - Mannish Boy (Live from El Mocambo Tavern, Toronto, Canada 1977 Remastered 2005).opus
+[MISSING] /home/mrthingfish/Music/The Rolling Stones/Sucking In The Seventies/07 - When The Whip Comes Down (Live from the Masonic Hall, Detroit, USA 1978 Remastered 2005).opus
+[MISSING] /home/mrthingfish/Music/The Rolling Stones/The Rolling Stones, Now!/04 - Heart Of Stone (Stereo Version Remastered 2002).opus
+[MISSING] /home/mrthingfish/Music/The Rolling Stones/Their Satanic Majesties Request/06 - She's A Rainbow (Full Version With Intro).opus
+[MISSING] /home/mrthingfish/Music/The Rolling Stones/Through The Past, Darkly (Big Hits Vol. 2)/03 - She's A Rainbow (Full Version With Intro).opus
+[MISSING] /home/mrthingfish/Music/The Rolling Stones/Through The Past, Darkly (Big Hits Vol. 2)/10 - Have You Seen Your Mother, Baby, Standing In The Shadow (Mono Version).opus
+[MISSING] /home/mrthingfish/Music/The Soft Machine/The Soft Machine/13 - Box 25 4 Lid.opus
+[MISSING] /home/mrthingfish/Music/The Soft Machine/Volume Two/17 - 10 30 Returns To The Bedroom.opus
+[MISSING] /home/mrthingfish/Music/The Verve/Urban Hymns/13 - Come On Deep Freeze (Hidden Track).opus
+[MISSING] /home/mrthingfish/Music/Tom Petty/Pack Up The Plantation Live!/01 - So You Want To Be A Rock & Roll Star (Live At The Wiltern 1985).opus
+[MISSING] /home/mrthingfish/Music/Tom Petty/Pack Up The Plantation Live!/02 - Needles And Pins (Live At The The Forum 1981).opus
+[MISSING] /home/mrthingfish/Music/Tom Petty/Pack Up The Plantation Live!/03 - The Waiting (Live At The Wiltern 1985).opus
+[MISSING] /home/mrthingfish/Music/Tom Petty/Pack Up The Plantation Live!/04 - Breakdown (Live At The Wiltern 1985).opus
+[MISSING] /home/mrthingfish/Music/Tom Petty/Pack Up The Plantation Live!/05 - American Girl (Live At The Wiltern 1985).opus
+[MISSING] /home/mrthingfish/Music/Tom Petty/Pack Up The Plantation Live!/06 - It Ain't Nothin' To Me (Live At The Wiltern 1985).opus
+[MISSING] /home/mrthingfish/Music/Tom Petty/Pack Up The Plantation Live!/07 - Insider (Live At The Forum 1981).opus
+[MISSING] /home/mrthingfish/Music/Tom Petty/Pack Up The Plantation Live!/08 - Rockin' Around (With You) (Live At The Irvine Meadows Amphitheater 1983).opus
+[MISSING] /home/mrthingfish/Music/Tom Petty/Pack Up The Plantation Live!/09 - Refugee (Live At The Wiltern 1985).opus
+[MISSING] /home/mrthingfish/Music/Tom Petty/Pack Up The Plantation Live!/10 - I Need To Know (Live At The Wiltern 1985).opus
+[MISSING] /home/mrthingfish/Music/Tom Petty/Pack Up The Plantation Live!/11 - Southern Accents (Live At The Wiltern 1985).opus
+[MISSING] /home/mrthingfish/Music/Tom Petty/Pack Up The Plantation Live!/12 - Rebels (Live At The Wiltern 1985).opus
+[MISSING] /home/mrthingfish/Music/Tom Petty/Pack Up The Plantation Live!/13 - Don't Bring Me Down (Live At The Paradise Theater 1978).opus
+[MISSING] /home/mrthingfish/Music/Tom Petty/Pack Up The Plantation Live!/14 - You Got Lucky (Live At The Wiltern 1985).opus
+[MISSING] /home/mrthingfish/Music/Tom Petty/Pack Up The Plantation Live!/15 - Shout (Live At The Richfield Coliseum 1983).opus
+[MISSING] /home/mrthingfish/Music/Tom Petty/Pack Up The Plantation Live!/16 - The Stories We Could Tell (Live At The Hammersmith Odeon, London 1985).opus
+[MISSING] /home/mrthingfish/Music/Tom Petty/The Live Anthology/40 - My Life Your World (Live).opus
+[MISSING] /home/mrthingfish/Music/Tom Waits/Blue Valentine/01 - Somewhere (From West Side Story ).opus
+[MISSING] /home/mrthingfish/Music/Tom Waits/Foreign Affairs/04 - Medley Jack & Neal California, Here I Come.opus
+[MISSING] /home/mrthingfish/Music/Tom Waits/Orphans Brawlers, Bawlers & Bastards/03 - 2 19.opus
+[MISSING] /home/mrthingfish/Music/Tom Waits/Small Change/03 - Jitterbug Boy (Sharing A Curbstone With Chuck E. Weiss, Robert Marchese, Paul Body and The Mug.opus
+[MISSING] /home/mrthingfish/Music/Tom Waits/The Black Rider/07 - Flash Pan Hunter Intro.opus
+[MISSING] /home/mrthingfish/Music/Tom Waits/The Black Rider/11 - Gospel Train Orchestra.opus
+[MISSING] /home/mrthingfish/Music/Tom Waits/Tom Waits Live in Boston at Paradise Theater, 1977/03 - Invitation To The Blues Eggs and Sausage (Live).opus
+[MISSING] /home/mrthingfish/Music/TOOL/Ænima/03 - H.opus
+[MISSING] /home/mrthingfish/Music/Uncle Tupelo/March 16-20, 1992/20 - Moonshiner (Live 1 24 1993).opus
+[MISSING] /home/mrthingfish/Music/Van Halen/Fair Warning/07 - So This Is Love (2015 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Van Halen/For Unlawful Carnal Knowledge/15 - Poundcake (Live at the West End Marketplace, Dallas, TX, 12 4 1991).opus
+[MISSING] /home/mrthingfish/Music/Van Halen/For Unlawful Carnal Knowledge/16 - Judgement Day (Live at the West End Marketplace, Dallas, TX, 12 4 1991).opus
+[MISSING] /home/mrthingfish/Music/Van Halen/For Unlawful Carnal Knowledge/17 - There's Only One Way to Rock (Live at the West End Marketplace, Dallas, TX, 12 4 1991).opus
+[MISSING] /home/mrthingfish/Music/Van Halen/For Unlawful Carnal Knowledge/18 - Runaround (Live at the West End Marketplace, Dallas, TX, 12 4 1991).opus
+[MISSING] /home/mrthingfish/Music/Van Halen/For Unlawful Carnal Knowledge/19 - Why Can't This Be Love (Live at the West End Marketplace, Dallas, TX, 12 4 1991).opus
+[MISSING] /home/mrthingfish/Music/Van Halen/For Unlawful Carnal Knowledge/20 - Panama (Live at the West End Marketplace, Dallas, TX, 12 4 1991).opus
+[MISSING] /home/mrthingfish/Music/Van Halen/For Unlawful Carnal Knowledge/21 - A Apolitical Blues (Live at the West End Marketplace, Dallas, TX, 12 4 1991).opus
+[MISSING] /home/mrthingfish/Music/Van Halen/For Unlawful Carnal Knowledge/22 - Finish What Ya Started (Live at the West End Marketplace, Dallas, TX, 12 4 1991).opus
+[MISSING] /home/mrthingfish/Music/Van Halen/For Unlawful Carnal Knowledge/23 - I Can't Drive 55 (Live at the West End Marketplace, Dallas, TX, 12 4 1991).opus
+[MISSING] /home/mrthingfish/Music/Van Halen/For Unlawful Carnal Knowledge/24 - Best of Both Worlds (Live at the West End Marketplace, Dallas, TX, 12 4 1991).opus
+[MISSING] /home/mrthingfish/Music/Van Halen/For Unlawful Carnal Knowledge/25 - Top of the World (Live at the West End Marketplace, Dallas, TX, 12 4 1991).opus
+[MISSING] /home/mrthingfish/Music/Van Halen/Women and Children First/08 - Could This Be Magic (2015 Remaster).opus
+[MISSING] /home/mrthingfish/Music/Violent Femmes/Violent Femmes/09 - Gone Daddy Gone I Just Want To Make Love To You.opus
+[MISSING] /home/mrthingfish/Music/Violent Femmes/Violent Femmes/22 - Special (Live At Beneath-It-All Cafè 1981).opus
+[MISSING] /home/mrthingfish/Music/Violent Femmes/Violent Femmes/23 - Country Death Song (Live At Beneath-It-All Cafè 1981).opus
+[MISSING] /home/mrthingfish/Music/Violent Femmes/Violent Femmes/24 - To The Kill (Live At Beneath-It-All Cafè 1981).opus
+[MISSING] /home/mrthingfish/Music/Violent Femmes/Violent Femmes/25 - Never Tell (Live At Beneath-It-All Cafè 1981).opus
+[MISSING] /home/mrthingfish/Music/Violent Femmes/Violent Femmes/26 - Break Song (Live At The Jazz Gallery 1981).opus
+[MISSING] /home/mrthingfish/Music/Violent Femmes/Violent Femmes/27 - Her Television (Live At The Jazz Gallery 1981).opus
+[MISSING] /home/mrthingfish/Music/Violent Femmes/Violent Femmes/28 - How Do You Say Goodbye (Live At The Jazz Gallery 1981).opus
+[MISSING] /home/mrthingfish/Music/Violent Femmes/Violent Femmes/29 - Theme And Variations (Live At The Jazz Gallery 1981).opus
+[MISSING] /home/mrthingfish/Music/Violent Femmes/Violent Femmes/30 - Prove My Love (Live At Folk City 1983).opus
+[MISSING] /home/mrthingfish/Music/Violent Femmes/Violent Femmes/31 - Gone Daddy Gone I Just Want To Make Love To You (Live At Folk City 1983).opus
+[MISSING] /home/mrthingfish/Music/Violent Femmes/Violent Femmes/32 - Promise (Live At Folk City 1983).opus
+[MISSING] /home/mrthingfish/Music/Violent Femmes/Violent Femmes/33 - In Style (Live At Folk City 1983).opus
+[MISSING] /home/mrthingfish/Music/Violent Femmes/Violent Femmes/34 - Add It Up (Live At Folk City 1983).opus
+[MISSING] /home/mrthingfish/Music/Wilco/Yankee Hotel Foxtrot/05 - Jesus, Etc.opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Naked Willie/01 - Bring Me Sunshine ( Naked Version).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Naked Willie/02 - Following Me Around ( Naked Version).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Naked Willie/03 - The Ghost ( Naked Version).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Naked Willie/04 - Happiness Lives Next Door ( Naked Version).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Naked Willie/05 - I Just Dropped By ( Naked Version).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Naked Willie/06 - Jimmy's Road ( Naked Version).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Naked Willie/07 - I Let My Mind Wander ( Naked Version).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Naked Willie/08 - If You Could See What's Going Through My Mind ( Naked Version).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Naked Willie/09 - Johnny One Time ( Naked Version).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Naked Willie/10 - The Local Memory ( Naked Version).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Naked Willie/11 - The Party's Over ( Naked Version).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Naked Willie/12 - Where Do You Stand ( Naked Version).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Naked Willie/13 - When We Live Again ( Naked Version).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Naked Willie/14 - What Can You Do To Me Now ( Naked Version).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Naked Willie/15 - I'm A Memory ( Naked Version).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Naked Willie/16 - Sunday Mornin' Comin' Down ( Naked Version).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Naked Willie/17 - Laying My Burdens Down ( Naked Version).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Phases And Stages/01 - Phases and Stages (Theme) Washing the Dishes.opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Phases And Stages/02 - Phases and Stages (Theme) Walkin'.opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Phases And Stages/04 - Sister's Coming Home Down at the Corner Beer Joint.opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Phases And Stages/07 - Phases and Stages (Theme) No Love Around.opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Phases And Stages/11 - Phases and Stages Pick Up the Tempo Phases and Stages (Theme).opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/Red Headed Stranger/04 - Medley Blue Rock Montana Red Headed Stranger.opus
+[MISSING] /home/mrthingfish/Music/Willie Nelson/The Sound In Your Mind/09 - Medley Funny How Time Slips Away Crazy Night Life.opus
+[MISSING] /home/mrthingfish/Music/Wings/All The Best/13 - Uncle Albert Admiral Halsey.opus
+[MISSING] /home/mrthingfish/Music/Wings/Back To The Egg/10 - After The Ball Million Miles (Remastered 1993).opus
+[MISSING] /home/mrthingfish/Music/Wings/Back To The Egg/11 - Winter Rose Love Awake (Remastered 1993).opus
+[MISSING] /home/mrthingfish/Music/Wings/Wingspan/15 - Uncle Albert Admiral Halsey.opus
+[MISSING] /home/mrthingfish/Music/Wings/Wingspan/30 - Venus And Mars Rockshow (Single Edit).opus
+[MISSING] /home/mrthingfish/Music/Wings/Wingspan/39 - Bip Bop Hey Diddle.opus
+[MISSING] /home/mrthingfish/Music/ZZ Top/Fandango!/03 - Backdoor Medley Backdoor Love Affair Mellow Down Easy Backdoor Love Affair No. 2 Long.opus
+[MISSING] /home/mrthingfish/Music/ZZ Top/Tres Hombres/10 - Have You Heard (2005 Remaster).opus
+
+Checked: 8744 track path(s)
+Found:   8276
+Missing: 468
+```
+
+## File: tools/rebuild-metadata.db.sh
+```bash
+#!/bin/bash
+# DESC: Robust rebuild using SQL stream for maximum compatibility
+set -euo pipefail
+
+# 1. Load Configuration
+# Since this script likely lives in ~/.bin/ytplm/bin/ or lib/
+# we source the config from the known location on your Zenbook
+source "$HOME/.bin/ytplm/lib/config.sh"
+
+# 2. Validate Input
+[[ -f "$RAW_DB_PATH" ]] || { 
+    echo -e "${RED}Error: Raw database not found at $RAW_DB_PATH${RESET}" >&2 
+    exit "$EXIT_FILE_NOT_FOUND" 
+}
+
+{
+    # 3. Output Schema Header
+    cat <<EOF
+PRAGMA journal_mode=WAL;
+PRAGMA synchronous=NORMAL;
+BEGIN;
+DROP TABLE IF EXISTS tracks;
+CREATE TABLE tracks (
+    id TEXT PRIMARY KEY,
+    playlist_id TEXT NOT NULL,
+    track_number INTEGER NOT NULL,
+    title TEXT NOT NULL,
+    artist TEXT NOT NULL,
+    album TEXT NOT NULL,
+    thumbnail_url TEXT,
+    downloaded INTEGER DEFAULT 0,
+    tagged INTEGER DEFAULT 0,
+    genre TEXT
+);
+EOF
+
+    # 4. Stream Data via AWK
+    # Uses SANITY_AWK variable now defined in config.sh
+    sqlite3 -readonly -separator $'\x1f' "$RAW_DB_PATH" \
+        "SELECT track_id, COALESCE(playlist_id, ''), COALESCE(track_number, 0), 
+                COALESCE(title, ''), COALESCE(artist, ''), COALESCE(album, ''), 
+                COALESCE(thumbnail, '') 
+         FROM raw_tracks WHERE track_id != '';" | \
+        awk -F $'\x1f' -v OFS=$'\x1f' -f "$SANITY_AWK"
+
+    # 5. Output Footer
+    cat <<EOF
+CREATE INDEX idx_playlist_id ON tracks(playlist_id);
+CREATE INDEX idx_track_number ON tracks(track_number);
+COMMIT;
+EOF
+
+} | sqlite3 "$DB_FULL_PATH"
+
+# 6. Apply manual rules
+echo "DEBUG: APPLY_NORM_SCRIPT is set to: '$APPLY_NORM_SCRIPT'"
+if [[ -x "$APPLY_NORM_SCRIPT" ]]; then
+	echo "APPLYING RULES"
+    "$APPLY_NORM_SCRIPT"
+fi
+
+echo -e "${GREEN}Rebuild complete: $DB_FULL_PATH${RESET}"
+```
+
+## File: tools/rebuild.sh
+```bash
+#!/bin/bash
+# DESC: Rebuild metadata.db from raw-metadata.db using awk stream processing
+
+set -euo pipefail
+
+METADATA_DB="${1:-metadata.db}"
+RAW_DB="${2:-raw-metadata.db}"
+
+[[ -f "$RAW_DB" ]] || { echo "Missing raw database: $RAW_DB" >&2; exit 1; }
+
+{
+    cat <<'SQL'
+PRAGMA journal_mode=WAL;
+PRAGMA synchronous=NORMAL;
+BEGIN;
+DROP TABLE IF EXISTS tracks;
+CREATE TABLE tracks (
+    id TEXT PRIMARY KEY, playlist_id TEXT NOT NULL, track_number INTEGER NOT NULL,
+    title TEXT NOT NULL, artist TEXT NOT NULL, album TEXT NOT NULL,
+    thumbnail_url TEXT, downloaded INTEGER DEFAULT 0, tagged INTEGER DEFAULT 0, genre TEXT
+);
+CREATE INDEX idx_playlist_id ON tracks(playlist_id);
+CREATE INDEX idx_track_number ON tracks(track_number);
+CREATE INDEX idx_downloaded ON tracks(downloaded);
+SQL
+
+    sqlite3 -separator $'\x1f' "$RAW_DB" "
+        SELECT track_id, COALESCE(playlist_id, ''), COALESCE(track_number, 0),
+               COALESCE(title, ''), COALESCE(artist, ''), COALESCE(album, ''), COALESCE(thumbnail, '')
+        FROM raw_tracks WHERE TRIM(COALESCE(track_id, '')) != '';
+    " | awk -F '\x1f' -f ~/.bin/ytplm/lib/ytplm_sanitize.awk
+    
+    echo "COMMIT;"
+
+} | sqlite3 "$METADATA_DB"
+
+echo "Rebuilt: $METADATA_DB"
+```
+
+## File: tools/reconcile-opus-names.sh
+```bash
+#!/usr/bin/env bash
+# DESC: Rename legacy opus files to current sanitized filenames
+# TAGS: bash, opus, rename, sanitize, ytplm
+
+set -euo pipefail
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+PROJECT_ROOT="$(cd -- "$SCRIPT_DIR/.." && pwd)"
+
+source "$PROJECT_ROOT/lib/config.sh"
+source "$PROJECT_ROOT/lib/common.sh"
+
+usage() {
+    cat <<'EOF'
+Usage: reconcile-opus-names.sh [OPTIONS] [DIR]
+
+Rename .opus files using ytplm's current sanitize_filename() helper.
+
+Arguments:
+  DIR             Root directory to scan (default: $HOME/Music)
+
+Options:
+  -n, --dry-run   Show proposed renames only (default)
+  -y, --apply     Perform the renames
+  -h, --help      Show this help
+
+Notes:
+- Only renames filenames, not directories.
+- Skips files whose sanitized name is unchanged.
+- Skips when destination already exists.
+EOF
+}
+
+main() {
+    local mode="dry-run"
+    local root="${HOME}/Music"
+
+    while [[ $# -gt 0 ]]; do
+        case "$1" in
+            -n|--dry-run)
+                mode="dry-run"
+                shift
+                ;;
+            -y|--apply)
+                mode="apply"
+                shift
+                ;;
+            -h|--help)
+                usage
+                exit 0
+                ;;
+            -*)
+                echo "Unknown option: $1" >&2
+                usage >&2
+                exit 1
+                ;;
+            *)
+                root="$1"
+                shift
+                ;;
+        esac
+    done
+
+    [[ -d "$root" ]] || {
+        echo "Directory not found: $root" >&2
+        exit 1
+    }
+
+    local changed=0
+    local skipped_same=0
+    local skipped_exists=0
+    local failed=0
+    local scanned=0
+
+    while IFS= read -r -d '' file; do
+        local dir base stem new_stem new_base target
+
+        ((scanned+=1))
+
+        dir="${file%/*}"
+        base="${file##*/}"
+        stem="${base%.opus}"
+        new_stem="$(sanitize_filename "$stem")"
+        new_base="${new_stem}.opus"
+        target="$dir/$new_base"
+
+        if [[ "$base" == "$new_base" ]]; then
+            ((skipped_same+=1))
+            continue
+        fi
+
+        if [[ -e "$target" ]]; then
+            printf '[SKIP exists] %s -> %s\n' "$base" "$new_base"
+            ((skipped_exists+=1))
+            continue
+        fi
+
+        if [[ "$mode" == "dry-run" ]]; then
+            printf '[RENAME] %s -> %s\n' "$base" "$new_base"
+            ((changed+=1))
+            continue
+        fi
+
+        if mv -n -- "$file" "$target"; then
+            printf '[OK] %s -> %s\n' "$base" "$new_base"
+            ((changed+=1))
+        else
+            printf '[FAIL] %s\n' "$base" >&2
+            ((failed+=1))
+        fi
+    done < <(find "$root" -type f -iname '*.opus' -print0)
+
+    echo
+    echo "Mode:           $mode"
+    echo "Scanned:        $scanned"
+    echo "Renamed/shown:  $changed"
+    echo "Skipped same:   $skipped_same"
+    echo "Skipped exists: $skipped_exists"
+    echo "Failed:         $failed"
+}
+
+main "$@"
+```
+
+## File: .gitignore
+```
+/data/BACKUP-metadata.db
+/data/metadata.db
+/data/metadata.db-shm
+/data/metadata.db-wal
+/data/raw-metadata.db
+/data/raw-metadata.db-shm
+/data/raw-metadata.db-wal
+/data/tracksOnDisk.db
+/tracksOnDisk.db
+/tracksOnDisk.db-shm
+/tracksOnDisk.db-wal
+```
+
+## File: check-album-opus-tags-vs-db.sh
+```bash
+#!/bin/bash
+# DESC: Check opus tag ids and playlist_ids under an artist or album dir against the ytplm database
+# TAGS: bash, sqlite, ffprobe, jq, opus, tags, ytplm, audit
+: << 'DOC'
+Scan either:
+  - one album directory, or
+  - an artist directory containing album subdirs
+
+For each directory that directly contains .opus files, extract track_id and
+playlist_id from tags and compare them against the ytplm SQLite database.
+
+Output format:
+  id|playlist_id|db data
+
+Color:
+  green = match
+  red   = problem
+
+Rules:
+  - If an id appears 2 or more times in the same scanned album directory,
+    every file with that id is red.
+  - In duplicate-id cases, show the actual filename on disk.
+  - Duplicate-id detection is per album directory, not global across all dirs.
+DOC
+
+set -euo pipefail
+
+usage() {
+    cat <<EOF
+Usage:
+  $(basename "$0") /path/to/artist-or-album [path/to/metadata.db]
+EOF
+}
+
+die() {
+    printf 'Error: %s\n' "$*" >&2
+    exit 1
+}
+
+need_cmd() {
+    command -v "$1" >/dev/null 2>&1 || die "Missing required command: $1"
+}
+
+get_tag_field() {
+    local file="$1"
+    local field="$2"
+
+    ffprobe -v quiet -print_format json -show_streams "$file" |
+        jq -r --arg field "$field" '
+            first(.streams[]? | select(.codec_type=="audio") | .tags[$field]) // ""
+        '
+}
+
+sql_escape() {
+    printf "%s" "$1" | sed "s/'/''/g"
+}
+
+print_album_report() {
+    local album_dir="$1"
+    local db="$2"
+
+    local total=0
+    local ok=0
+    local missing_id=0
+    local not_in_db=0
+    local duplicate_id_on_disk=0
+    local playlist_mismatch=0
+    local db_duplicate_id=0
+
+    local red green reset
+    if [[ -t 1 ]]; then
+        red=$'\033[31m'
+        green=$'\033[32m'
+        reset=$'\033[0m'
+    else
+        red=""
+        green=""
+        reset=""
+    fi
+
+    local -a files=()
+    local file
+    while IFS= read -r -d '' file; do
+        files+=("$file")
+    done < <(find "$album_dir" -maxdepth 1 -type f -name '*.opus' -print0 | sort -z)
+
+    ((${#files[@]} > 0)) || return 0
+
+    declare -A id_counts
+    declare -A file_track_id_map
+    declare -A file_playlist_id_map
+
+    local track_id
+    local playlist_id
+
+    for file in "${files[@]}"; do
+        track_id="$(get_tag_field "$file" track_id)"
+        [[ -n "$track_id" ]] || track_id="$(get_tag_field "$file" id)"
+        playlist_id="$(get_tag_field "$file" playlist_id)"
+
+        file_track_id_map["$file"]="$track_id"
+        file_playlist_id_map["$file"]="$playlist_id"
+
+        if [[ -n "$track_id" ]]; then
+            id_counts["$track_id"]=$(( ${id_counts["$track_id"]:-0} + 1 ))
+        fi
+    done
+
+    local db_rows
+    local db_playlist_id
+    local db_artist
+    local db_album
+    local db_title
+    local db_track_number
+    local db_data
+    local id_count
+
+    echo "Directory: $album_dir"
+
+    for file in "${files[@]}"; do
+        total=$((total + 1))
+
+        track_id="${file_track_id_map["$file"]}"
+        playlist_id="${file_playlist_id_map["$file"]}"
+
+        if [[ -z "$track_id" ]]; then
+            missing_id=$((missing_id + 1))
+            printf '%s%s|%s|%s%s\n' \
+                "$red" "<missing>" "${playlist_id:-<empty>}" "MISSING_ID" "$reset"
+            continue
+        fi
+
+        db_rows="$(sqlite3 "$db" "
+            SELECT COUNT(*)
+            FROM tracks
+            WHERE id = '$(sql_escape "$track_id")';
+        ")"
+
+        case "$db_rows" in
+            0)
+                not_in_db=$((not_in_db + 1))
+                printf '%s%s|%s|%s%s\n' \
+                    "$red" "$track_id" "${playlist_id:-<empty>}" "NOT_IN_DB" "$reset"
+                continue
+                ;;
+            1)
+                IFS='|' read -r db_playlist_id db_artist db_album db_title db_track_number < <(
+                    sqlite3 -separator '|' "$db" "
+                        SELECT
+                            COALESCE(playlist_id, ''),
+                            COALESCE(artist, ''),
+                            COALESCE(album, ''),
+                            COALESCE(title, ''),
+                            COALESCE(track_number, '')
+                        FROM tracks
+                        WHERE id = '$(sql_escape "$track_id")'
+                        LIMIT 1;
+                    "
+                )
+
+                db_data="${db_artist}/${db_album}/${db_track_number}/${db_title}"
+                id_count="${id_counts["$track_id"]:-0}"
+
+                if (( id_count > 1 )); then
+                    duplicate_id_on_disk=$((duplicate_id_on_disk + 1))
+                    printf '%s%s|%s|DUPLICATE_ID_ON_DISK(%s) | %s%s\n' \
+                        "$red" "$track_id" "${playlist_id:-<empty>}" \
+                        "$id_count" "$(basename "$file")" "$reset"
+                elif [[ "$playlist_id" != "$db_playlist_id" ]]; then
+                    playlist_mismatch=$((playlist_mismatch + 1))
+                    printf '%s%s|%s|DB=%s ; FILE_PLAYLIST_MISMATCH%s\n' \
+                        "$red" "$track_id" "${playlist_id:-<empty>}" "$db_data" "$reset"
+                else
+                    ok=$((ok + 1))
+                    printf '%s%s|%s|%s%s\n' \
+                        "$green" "$track_id" "${playlist_id:-<empty>}" "$db_data" "$reset"
+                fi
+                ;;
+            *)
+                db_duplicate_id=$((db_duplicate_id + 1))
+                printf '%s%s|%s|DB_DUPLICATE_ID(%s)%s\n' \
+                    "$red" "$track_id" "${playlist_id:-<empty>}" "$db_rows" "$reset"
+                ;;
+        esac
+    done
+
+    echo
+    echo "Checked files:          $total"
+    echo "OK:                     $ok"
+    echo "Missing track_id:       $missing_id"
+    echo "Not in DB:              $not_in_db"
+    echo "Duplicate id on disk:   $duplicate_id_on_disk"
+    echo "Playlist mismatch:      $playlist_mismatch"
+    echo "DB duplicate ids:       $db_duplicate_id"
+    echo
+}
+
+main() {
+    local root_dir="${1:-}"
+    local db="${2:-$HOME/.bin/ytplm/data/metadata.db}"
+
+    [[ -n "$root_dir" ]] || { usage; exit 1; }
+    [[ -d "$root_dir" ]] || die "Directory not found: $root_dir"
+    [[ -f "$db" ]] || die "Database not found: $db"
+
+    need_cmd ffprobe
+    need_cmd jq
+    need_cmd sqlite3
+
+    local found_any=0
+    local dir
+
+    while IFS= read -r -d '' dir; do
+        found_any=1
+        print_album_report "$dir" "$db"
+    done < <(
+        find "$root_dir" -type d -print0 |
+        while IFS= read -r -d '' dir; do
+            if find "$dir" -maxdepth 1 -type f -name '*.opus' | grep -q .; then
+                printf '%s\0' "$dir"
+            fi
+        done
+    )
+
+    (( found_any > 0 )) || die "No album directories containing .opus files found under: $root_dir"
+}
+
+main "$@"
+```
+
+## File: check-opus-tags-vs-db.sh
+```bash
+#!/bin/bash
+# DESC: Global scan of ~/Music → fix albums with issues
+# TAGS: bash, sqlite, ffprobe, jq, ytplm, audit, interactive
+
+set -euo pipefail
+
+source "$HOME/.bin/ytplm/lib/common.sh"
+
+MUSIC_ROOT="$HOME/Music"
+DB="$HOME/.bin/ytplm/data/metadata.db"
+
+########################################
+# utils
+########################################
+
+need_cmd() { command -v "$1" >/dev/null || { echo "Missing $1"; exit 1; }; }
+
+get_tag() {
+    ffprobe -v quiet -print_format json -show_streams "$1" |
+    jq -r --arg k "$2" '
+        first(.streams[]? | select(.codec_type=="audio") | .tags[$k]) // ""
+    '
+}
+
+sql_escape() { sed "s/'/''/g" <<<"$1"; }
+
+pause_refresh() {
+    read -r -p "Press Enter to refresh... " _
+    clear
+}
+
+########################################
+# detect album problems (FAST PASS)
+########################################
+
+album_has_problems() {
+    local dir="$1"
+    local f id count
+    declare -A seen=()
+
+    while IFS= read -r -d '' f; do
+        id="$(get_tag "$f" track_id)"
+        [[ -z "$id" ]] && return 0
+        seen["$id"]=$(( ${seen["$id"]:-0} + 1 ))
+    done < <(find "$dir" -maxdepth 1 -type f -name '*.opus' -print0)
+
+    for id in "${!seen[@]}"; do
+        (( seen[$id] > 1 )) && return 0
+    done
+
+    return 1
+}
+
+########################################
+# build problem index
+########################################
+
+build_problem_index() {
+    PROBLEM_ARTISTS=()
+    PROBLEM_ALBUMS=()
+
+    local artist album path
+
+    while IFS= read -r -d '' artist; do
+        while IFS= read -r -d '' album; do
+            if album_has_problems "$album"; then
+                PROBLEM_ARTISTS+=("$(basename "$artist")")
+                PROBLEM_ALBUMS+=("$album")
+            fi
+        done < <(find "$artist" -mindepth 1 -maxdepth 1 -type d -print0)
+    done < <(find "$MUSIC_ROOT" -mindepth 1 -maxdepth 1 -type d -print0)
+}
+
+########################################
+# menus
+########################################
+
+artist_menu() {
+    local i choice unique=()
+    mapfile -t unique < <(printf "%s\n" "${PROBLEM_ARTISTS[@]}" | sort -u)
+
+    echo "Artists with problems:"
+    for i in "${!unique[@]}"; do
+        printf "%d) %s\n" $((i+1)) "${unique[$i]}"
+    done
+    echo "q) quit"
+
+    read -r -p "> " choice
+    [[ "$choice" == q ]] && exit 0
+
+    SELECTED_ARTIST="${unique[$((choice-1))]}"
+}
+
+album_menu() {
+    local i idx=0 choice
+
+    echo
+    echo "Albums for: $SELECTED_ARTIST"
+
+    for i in "${!PROBLEM_ALBUMS[@]}"; do
+        if [[ "${PROBLEM_ARTISTS[$i]}" == "$SELECTED_ARTIST" ]]; then
+            idx=$((idx+1))
+            printf "%d) %s\n" "$idx" "$(basename "${PROBLEM_ALBUMS[$i]}")"
+            MAP[$idx]="$i"
+        fi
+    done
+
+    echo "b) back"
+    read -r -p "> " choice
+
+    [[ "$choice" == b ]] && return 1
+
+    SELECTED_ALBUM="${PROBLEM_ALBUMS[${MAP[$choice]}]}"
+}
+
+########################################
+# full audit (your previous logic simplified)
+########################################
+
+audit_album() {
+    local dir="$1"
+    local f id pid dbp artist album title tn
+    local parent expected actual
+
+    parent="$(dirname "$(dirname "$(realpath "$dir")")")"
+
+    declare -A seen=()
+
+    while IFS= read -r -d '' f; do
+        id="$(get_tag "$f" track_id)"
+        pid="$(get_tag "$f" playlist_id)"
+
+        seen["$id"]=$(( ${seen["$id"]:-0} + 1 ))
+
+        if [[ -z "$id" ]]; then
+            echo "MISSING_ID"
+            continue
+        fi
+
+        count=$(sqlite3 "$DB" "select count(*) from tracks where id='$(sql_escape <<<"$id")'")
+        (( count == 0 )) && echo "NOT_IN_DB $id" && continue
+        (( count > 1 )) && echo "DB_DUP $id" && continue
+
+        IFS='|' read -r dbp artist album title tn < <(
+            sqlite3 -separator '|' "$DB" "
+            select playlist_id,artist,album,title,track_number
+            from tracks where id='$(sql_escape <<<"$id")'"
+        )
+
+        (( seen[$id] > 1 )) && echo "DUP $id $(basename "$f")" && continue
+        [[ "$pid" != "$dbp" ]] && echo "PLAYLIST_MISMATCH $id" && continue
+
+        expected="$parent/$(sanitize_filename "$artist")/$(sanitize_filename "$album")/$(printf '%02d - %s.opus' "$tn" "$(sanitize_filename "$title")")"
+        actual="$(realpath "$f")"
+
+        if [[ "$actual" != "$expected" ]]; then
+            echo "PATH_MISMATCH $actual"
+            echo "RENAME $expected"
+        else
+            echo "OK $id"
+        fi
+
+    done < <(find "$dir" -maxdepth 1 -type f -name '*.opus' -print0)
+}
+
+########################################
+# fix loop
+########################################
+
+fix_loop() {
+    while true; do
+        clear
+        audit_album "$SELECTED_ALBUM" | tee /tmp/audit.out
+
+        if ! grep -q -v "^OK" /tmp/audit.out; then
+            echo
+            echo "No problems."
+            read -r -p "Press Enter..." _
+            return
+        fi
+
+        echo
+        echo "1) Fix renames"
+        echo "2) Fix duplicates"
+        echo "b) back"
+        read -r -p "> " c
+
+        case "$c" in
+            1)
+                grep "^RENAME " /tmp/audit.out | while read -r _ target; do
+                    echo "Rename → $target"
+                done
+                pause_refresh
+                ;;
+            2)
+                echo "Duplicate handling not fully wired yet"
+                pause_refresh
+                ;;
+            b) return ;;
+        esac
+    done
+}
+
+########################################
+# main loop
+########################################
+
+main() {
+    need_cmd ffprobe
+    need_cmd jq
+    need_cmd sqlite3
+
+    while true; do
+        clear
+        build_problem_index
+
+        [[ ${#PROBLEM_ALBUMS[@]} -eq 0 ]] && {
+            echo "No problems anywhere."
+            exit 0
+        }
+
+        artist_menu
+        album_menu || continue
+        fix_loop
+    done
+}
+
+main
+```
+
+## File: download.sh
+```bash
+#!/usr/bin/env bash
+# DESC: Download and tag tracks from normalized ytplm metadata
+# TAGS: bash, yt-dlp, ffmpeg, sqlite, download, tagging, ytplm
+
+set -euo pipefail
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+
+source "$SCRIPT_DIR/lib/config.sh"
+source "$SCRIPT_DIR/lib/bootstrap.sh"
+source "$SCRIPT_DIR/lib/common.sh"
+source "$SCRIPT_DIR/lib/download-db.sh"
+source "$SCRIPT_DIR/lib/download-tagging.sh"
+source "$SCRIPT_DIR/lib/download-genre.sh"
+source "$SCRIPT_DIR/lib/download-ui.sh"
+source "$SCRIPT_DIR/lib/download-lib.sh"
+
+download_main "$@"
+```
+
+## File: fetch-download.sh
+```bash
+#!/usr/bin/env bash
+# DESC: Fetch metadata from plist.txt, then download only normalized playlists
+# TAGS: bash, yt-dlp, sqlite, download, metadata, normalize, ytplm
+
+set -euo pipefail
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+
+source "$SCRIPT_DIR/lib/config.sh"
+source "$SCRIPT_DIR/lib/bootstrap.sh"
+source "$SCRIPT_DIR/lib/common.sh"
+source "$SCRIPT_DIR/lib/metadata.sh"
+source "$SCRIPT_DIR/lib/download-db.sh"
+source "$SCRIPT_DIR/lib/download-tagging.sh"
+source "$SCRIPT_DIR/lib/download-genre.sh"
+source "$SCRIPT_DIR/lib/download-ui.sh"
+source "$SCRIPT_DIR/lib/download-lib.sh"
+
+fetch_and_download_ready_main() {
+    ensure_environment || return $?
+    validate_metadata_dependencies || return $?
+    validate_download_dependencies || return $?
+
+    echo -e "${CYAN}=== Fetch metadata from playlist file ===${RESET}"
+    echo
+
+    get_metadata_main -f "$PLAYLIST_FILE" || {
+        log_error "Metadata fetch stage failed"
+        return 1
+    }
+
+    echo
+    echo -e "${CYAN}=== Download normalized playlists only ===${RESET}"
+    echo
+
+    download_main --all
+}
+
+fetch_and_download_ready_main "$@"
+```
+
+## File: fix-problem-albums.sh
+```bash
+#!/bin/bash
+# DESC: Read problem album queue, fix albums, and remove clean ones from the queue
+# TAGS: bash, sqlite, ffprobe, jq, ytplm, audit, queue, rename, interactive
+
+set -euo pipefail
+
+source "$HOME/.bin/ytplm/lib/common.sh"
+
+DB="${1:-$HOME/.bin/ytplm/data/metadata.db}"
+QUEUE_FILE="${2:-$HOME/.bin/ytplm/problem-albums.queue}"
+
+declare -a DUP_GROUP_IDS=()
+declare -a DUP_GROUP_PLAYLISTS=()
+declare -a DUP_GROUP_FILES=()
+
+declare -a RENAME_IDS=()
+declare -a RENAME_PLAYLISTS=()
+declare -a RENAME_ACTUALS=()
+declare -a RENAME_EXPECTEDS=()
+
+declare -a QUEUE_ARTISTS=()
+declare -a QUEUE_ALBUMS=()
+
+need_cmd() {
+    command -v "$1" >/dev/null || {
+        echo "Missing command: $1" >&2
+        exit 1
+    }
+}
+
+get_tag() {
+    local file="$1"
+    local key="$2"
+
+    ffprobe -v quiet -print_format json -show_streams "$file" |
+        jq -r --arg k "$key" '
+            first(.streams[]? | select(.codec_type=="audio") | .tags[$k]) // ""
+        '
+}
+
+sql_escape() {
+    printf "%s" "$1" | sed "s/'/''/g"
+}
+
+prompt_yes_no() {
+    local prompt="$1"
+    local reply
+    read -r -p "$prompt [y/N] " reply
+    [[ "$reply" =~ ^[Yy]$ ]]
+}
+
+pause_for_main_menu() {
+    read -r -p "Press Enter to return to the main menu... " _
+    clear
+}
+
+pause_and_refresh() {
+    read -r -p "Press Enter to refresh the audit... " _
+    clear
+    return 10
+}
+
+reset_scan_state() {
+    DUP_GROUP_IDS=()
+    DUP_GROUP_PLAYLISTS=()
+    DUP_GROUP_FILES=()
+
+    RENAME_IDS=()
+    RENAME_PLAYLISTS=()
+    RENAME_ACTUALS=()
+    RENAME_EXPECTEDS=()
+}
+
+load_queue() {
+    QUEUE_ARTISTS=()
+    QUEUE_ALBUMS=()
+
+    [[ -f "$QUEUE_FILE" ]] || touch "$QUEUE_FILE"
+
+    while IFS='|' read -r artist album; do
+        [[ -n "${artist:-}" && -n "${album:-}" ]] || continue
+        if [[ -d "$album" ]]; then
+            QUEUE_ARTISTS+=("$artist")
+            QUEUE_ALBUMS+=("$album")
+        fi
+    done < "$QUEUE_FILE"
+}
+
+remove_album_from_queue() {
+    local target="$1"
+    local tmp
+
+    tmp="$(mktemp)"
+    awk -F'|' -v target="$target" '$2 != target' "$QUEUE_FILE" > "$tmp"
+    mv -- "$tmp" "$QUEUE_FILE"
+}
+
+add_duplicate_file() {
+    local id="$1"
+    local playlist="$2"
+    local file="$3"
+    local i
+
+    for i in "${!DUP_GROUP_IDS[@]}"; do
+        if [[ "${DUP_GROUP_IDS[$i]}" == "$id" ]]; then
+            DUP_GROUP_FILES[$i]+=$'\n'"$file"
+            return
+        fi
+    done
+
+    DUP_GROUP_IDS+=("$id")
+    DUP_GROUP_PLAYLISTS+=("$playlist")
+    DUP_GROUP_FILES+=("$file")
+}
+
+print_duplicate_groups() {
+    local i
+    local group_num=1
+    local file_num
+    local file
+
+    echo
+    echo "Duplicate-id groups:"
+    for i in "${!DUP_GROUP_IDS[@]}"; do
+        printf '%d) %s | %s\n' \
+            "$group_num" "${DUP_GROUP_IDS[$i]}" "${DUP_GROUP_PLAYLISTS[$i]}"
+        file_num=1
+        while IFS= read -r file; do
+            [[ -n "$file" ]] || continue
+            printf '   %d.%d) %s\n' "$group_num" "$file_num" "$(basename "$file")"
+            file_num=$((file_num + 1))
+        done <<< "${DUP_GROUP_FILES[$i]}"
+        group_num=$((group_num + 1))
+    done
+    echo
+}
+
+duplicate_menu() {
+    local choice
+    local group_idx
+    local subchoice
+    local files=()
+    local file
+    local keep_idx
+    local del_idx
+    local idx
+
+    while true; do
+        print_duplicate_groups
+        echo "Duplicate options:"
+        echo "  number  inspect a group"
+        echo "  q       quit duplicate menu"
+        read -r -p "> " choice
+
+        case "$choice" in
+            q|Q) return 0 ;;
+            ''|*[!0-9]*) echo "Invalid selection." ;;
+            *)
+                group_idx=$((choice - 1))
+                if (( group_idx < 0 || group_idx >= ${#DUP_GROUP_IDS[@]} )); then
+                    echo "Invalid group."
+                    continue
+                fi
+
+                files=()
+                while IFS= read -r file; do
+                    [[ -n "$file" ]] || continue
+                    files+=("$file")
+                done <<< "${DUP_GROUP_FILES[$group_idx]}"
+
+                echo
+                echo "Group: ${DUP_GROUP_IDS[$group_idx]} | ${DUP_GROUP_PLAYLISTS[$group_idx]}"
+                for idx in "${!files[@]}"; do
+                    printf '  %d) %s\n' "$((idx + 1))" "${files[$idx]}"
+                done
+                echo
+                echo "Actions:"
+                echo "  d N   delete one file"
+                echo "  k N   keep file N, delete the others"
+                echo "  x     delete all files in this group"
+                echo "  b     back"
+                read -r -p "> " subchoice keep_idx
+
+                case "$subchoice" in
+                    d)
+                        [[ "${keep_idx:-}" =~ ^[0-9]+$ ]] || { echo "Need a file number."; continue; }
+                        del_idx=$((keep_idx - 1))
+                        (( del_idx >= 0 && del_idx < ${#files[@]} )) || { echo "Invalid file number."; continue; }
+
+                        if prompt_yes_no "Delete ${files[$del_idx]}?"; then
+                            rm -f -- "${files[$del_idx]}"
+                            echo "Deleted."
+                            pause_and_refresh
+                            return 10
+                        fi
+                        ;;
+                    k)
+                        [[ "${keep_idx:-}" =~ ^[0-9]+$ ]] || { echo "Need a file number."; continue; }
+                        keep_idx=$((keep_idx - 1))
+                        (( keep_idx >= 0 && keep_idx < ${#files[@]} )) || { echo "Invalid file number."; continue; }
+
+                        echo "Will keep: ${files[$keep_idx]}"
+                        for idx in "${!files[@]}"; do
+                            [[ "$idx" -eq "$keep_idx" ]] && continue
+                            echo "Will delete: ${files[$idx]}"
+                        done
+                        if prompt_yes_no "Proceed?"; then
+                            for idx in "${!files[@]}"; do
+                                [[ "$idx" -eq "$keep_idx" ]] && continue
+                                rm -f -- "${files[$idx]}"
+                            done
+                            echo "Done."
+                            pause_and_refresh
+                            return 10
+                        fi
+                        ;;
+                    x)
+                        for idx in "${!files[@]}"; do
+                            echo "Will delete: ${files[$idx]}"
+                        done
+                        if prompt_yes_no "Delete all files in this duplicate group?"; then
+                            for idx in "${!files[@]}"; do
+                                rm -f -- "${files[$idx]}"
+                            done
+                            echo "Done."
+                            pause_and_refresh
+                            return 10
+                        fi
+                        ;;
+                    b|B) ;;
+                    *) echo "Invalid action." ;;
+                esac
+                ;;
+        esac
+    done
+}
+
+print_rename_candidates() {
+    local i
+
+    echo
+    echo "Rename candidates:"
+    for i in "${!RENAME_IDS[@]}"; do
+        printf '%d) %s | %s\n' "$((i + 1))" "${RENAME_IDS[$i]}" "${RENAME_PLAYLISTS[$i]}"
+        printf '   FROM: %s\n' "${RENAME_ACTUALS[$i]}"
+        printf '     TO: %s\n' "${RENAME_EXPECTEDS[$i]}"
+    done
+    echo
+}
+
+do_rename_one() {
+    local idx="$1"
+    local actual="${RENAME_ACTUALS[$idx]}"
+    local expected="${RENAME_EXPECTEDS[$idx]}"
+
+    mkdir -p -- "$(dirname "$expected")"
+
+    if [[ -e "$expected" ]]; then
+        echo "Target already exists:"
+        echo "  $expected"
+        return 1
+    fi
+
+    if prompt_yes_no "Rename to canonical path?"; then
+        mv -- "$actual" "$expected"
+        echo "Renamed."
+        pause_and_refresh
+        return 10
+    fi
+
+    return 0
+}
+
+do_rename_all() {
+    local i
+    local actual
+    local expected
+
+    for i in "${!RENAME_IDS[@]}"; do
+        actual="${RENAME_ACTUALS[$i]}"
+        expected="${RENAME_EXPECTEDS[$i]}"
+
+        mkdir -p -- "$(dirname "$expected")"
+
+        if [[ -e "$expected" ]]; then
+            echo "Skipping, target exists:"
+            echo "  $expected"
+            continue
+        fi
+
+        echo "Rename:"
+        echo "  FROM: $actual"
+        echo "    TO: $expected"
+        mv -- "$actual" "$expected"
+    done
+
+    echo "Done."
+    pause_and_refresh
+    return 10
+}
+
+rename_menu() {
+    local choice
+    local idx
+    local rc
+
+    while true; do
+        print_rename_candidates
+        echo "Rename options:"
+        echo "  number  rename one"
+        echo "  a       rename all"
+        echo "  q       quit rename menu"
+        read -r -p "> " choice
+
+        case "$choice" in
+            q|Q) return 0 ;;
+            a|A)
+                if prompt_yes_no "Rename all listed candidates?"; then
+                    rc=0
+                    do_rename_all || rc=$?
+                    if (( rc == 10 )); then
+                        return 10
+                    fi
+                fi
+                ;;
+            ''|*[!0-9]*) echo "Invalid selection." ;;
+            *)
+                idx=$((choice - 1))
+                if (( idx < 0 || idx >= ${#RENAME_IDS[@]} )); then
+                    echo "Invalid candidate."
+                    continue
+                fi
+                rc=0
+                do_rename_one "$idx" || rc=$?
+                if (( rc == 10 )); then
+                    return 10
+                fi
+                ;;
+        esac
+    done
+}
+
+main_menu() {
+    local choice
+    local rc
+
+    while true; do
+        echo
+        echo "Problems found. Choose one:"
+        if (( ${#DUP_GROUP_IDS[@]} > 0 )); then
+            echo "  1) Duplicates"
+        fi
+        if (( ${#RENAME_IDS[@]} > 0 )); then
+            echo "  2) Renames"
+        fi
+        echo "  q) Quit"
+        read -r -p "> " choice
+
+        case "$choice" in
+            1)
+                if (( ${#DUP_GROUP_IDS[@]} > 0 )); then
+                    rc=0
+                    duplicate_menu || rc=$?
+                    if (( rc == 10 )); then
+                        return 10
+                    fi
+                fi
+                ;;
+            2)
+                if (( ${#RENAME_IDS[@]} > 0 )); then
+                    rc=0
+                    rename_menu || rc=$?
+                    if (( rc == 10 )); then
+                        return 10
+                    fi
+                fi
+                ;;
+            q|Q) return 0 ;;
+            *) echo "Invalid selection." ;;
+        esac
+    done
+}
+
+run_album_audit() {
+    local album_dir="$1"
+
+    reset_scan_state
+
+    local red green yellow reset
+    if [[ -t 1 ]]; then
+        red=$'\033[31m'
+        green=$'\033[32m'
+        yellow=$'\033[33m'
+        reset=$'\033[0m'
+    else
+        red=""
+        green=""
+        yellow=""
+        reset=""
+    fi
+
+    local album_dir_abs
+    album_dir_abs="$(realpath "$album_dir")"
+
+    local parent_dir
+    parent_dir="$(dirname "$(dirname "$album_dir_abs")")"
+
+    local -a files=()
+    local file
+    while IFS= read -r -d '' file; do
+        files+=("$file")
+    done < <(find "$album_dir_abs" -maxdepth 1 -type f -name '*.opus' -print0 | sort -z)
+
+    ((${#files[@]} > 0)) || {
+        remove_album_from_queue "$album_dir_abs"
+        return 20
+    }
+
+    declare -A id_counts=()
+    declare -A file_track_id=()
+    declare -A file_playlist_id=()
+
+    local track_id
+    local file_playlist_id
+
+    for file in "${files[@]}"; do
+        track_id="$(get_tag "$file" track_id)"
+        [[ -n "$track_id" ]] || track_id="$(get_tag "$file" id)"
+        file_playlist_id="$(get_tag "$file" playlist_id)"
+
+        file_track_id["$file"]="$track_id"
+        file_playlist_id["$file"]="$file_playlist_id"
+
+        if [[ -n "$track_id" ]]; then
+            id_counts["$track_id"]=$(( ${id_counts["$track_id"]:-0} + 1 ))
+        fi
+    done
+
+    local db_rows
+    local db_playlist_id
+    local db_artist
+    local db_album
+    local db_title
+    local db_track_number
+    local db_data
+    local safe_artist
+    local safe_album
+    local safe_title
+    local expected_path
+    local actual_path
+    local actual_rel
+    local expected_rel
+    local id_count
+    local problems_found=0
+
+    for file in "${files[@]}"; do
+        track_id="${file_track_id["$file"]}"
+        file_playlist_id="${file_playlist_id["$file"]}"
+
+        if [[ -z "$track_id" ]]; then
+            printf '%s%s|%s|%s%s\n' \
+                "$red" "<missing>" "${file_playlist_id:-<empty>}" "MISSING_ID" "$reset"
+            problems_found=1
+            continue
+        fi
+
+        db_rows="$(sqlite3 "$DB" "
+            SELECT COUNT(*)
+            FROM tracks
+            WHERE id = '$(sql_escape "$track_id")';
+        ")"
+
+        case "$db_rows" in
+            0)
+                printf '%s%s|%s|%s%s\n' \
+                    "$red" "$track_id" "${file_playlist_id:-<empty>}" "NOT_IN_DB" "$reset"
+                problems_found=1
+                continue
+                ;;
+            1)
+                IFS='|' read -r db_playlist_id db_artist db_album db_title db_track_number < <(
+                    sqlite3 -separator '|' "$DB" "
+                        SELECT
+                            COALESCE(playlist_id, ''),
+                            COALESCE(artist, ''),
+                            COALESCE(album, ''),
+                            COALESCE(title, ''),
+                            COALESCE(track_number, '')
+                        FROM tracks
+                        WHERE id = '$(sql_escape "$track_id")'
+                        LIMIT 1;
+                    "
+                )
+
+                db_data="${db_artist}/${db_album}/${db_track_number}/${db_title}"
+                id_count="${id_counts["$track_id"]:-0}"
+
+                if (( id_count > 1 )); then
+                    printf '%s%s|%s|DUPLICATE_ID_ON_DISK(%s) | %s%s\n' \
+                        "$red" "$track_id" "${file_playlist_id:-<empty>}" \
+                        "$id_count" "$(basename "$file")" "$reset"
+                    add_duplicate_file "$track_id" "${file_playlist_id:-<empty>}" "$file"
+                    problems_found=1
+                    continue
+                fi
+
+                if [[ "$file_playlist_id" != "$db_playlist_id" ]]; then
+                    printf '%s%s|%s|DB=%s ; FILE_PLAYLIST_MISMATCH%s\n' \
+                        "$red" "$track_id" "${file_playlist_id:-<empty>}" "$db_data" "$reset"
+                    problems_found=1
+                    continue
+                fi
+
+                safe_artist="$(sanitize_filename "$db_artist")"
+                safe_album="$(sanitize_filename "$db_album")"
+                safe_title="$(sanitize_filename "$db_title")"
+
+                expected_path="$parent_dir/$safe_artist/$safe_album/$(printf '%02d - %s.opus' "$db_track_number" "$safe_title")"
+                actual_path="$(realpath "$file")"
+
+                if [[ "$actual_path" != "$expected_path" ]]; then
+                    actual_rel="${actual_path#"$parent_dir/"}"
+                    expected_rel="${expected_path#"$parent_dir/"}"
+
+                    printf '%s%s|%s|PATH_MISMATCH | %s%s\n' \
+                        "$red" "$track_id" "${file_playlist_id:-<empty>}" \
+                        "$actual_rel" "$reset"
+
+                    printf '%s%s|%s|RENAME | %s%s\n' \
+                        "$yellow" "$track_id" "${file_playlist_id:-<empty>}" \
+                        "$expected_rel" "$reset"
+
+                    RENAME_IDS+=("$track_id")
+                    RENAME_PLAYLISTS+=("${file_playlist_id:-<empty>}")
+                    RENAME_ACTUALS+=("$actual_path")
+                    RENAME_EXPECTEDS+=("$expected_path")
+                    problems_found=1
+                else
+                    printf '%s%s|%s|%s%s\n' \
+                        "$green" "$track_id" "${file_playlist_id:-<empty>}" "$db_data" "$reset"
+                fi
+                ;;
+            *)
+                printf '%s%s|%s|DB_DUPLICATE_ID(%s)%s\n' \
+                    "$red" "$track_id" "${file_playlist_id:-<empty>}" "$db_rows" "$reset"
+                problems_found=1
+                ;;
+        esac
+    done
+
+    if (( problems_found == 0 )); then
+        remove_album_from_queue "$album_dir_abs"
+        echo
+        echo "No problems found. Removed from queue."
+        pause_for_main_menu
+        return 20
+    fi
+
+    if [[ -t 0 && -t 1 ]]; then
+        local rc=0
+        main_menu || rc=$?
+        if (( rc == 10 )); then
+            return 10
+        fi
+    fi
+
+    return 0
+}
+
+choose_artist() {
+    local -a unique_artists=()
+    local i
+    local choice
+
+    mapfile -t unique_artists < <(printf '%s\n' "${QUEUE_ARTISTS[@]}" | sort -u)
+
+    echo "Artists with queued problem albums:"
+    for i in "${!unique_artists[@]}"; do
+        printf "%d) %s\n" "$((i + 1))" "${unique_artists[$i]}"
+    done
+    echo "q) quit"
+
+    read -r -p "> " choice
+
+    case "$choice" in
+        q|Q) return 1 ;;
+        ''|*[!0-9]*) echo "Invalid selection."; return 2 ;;
+    esac
+
+    choice=$((choice - 1))
+    (( choice >= 0 && choice < ${#unique_artists[@]} )) || { echo "Invalid selection."; return 2; }
+
+    SELECTED_ARTIST="${unique_artists[$choice]}"
+    return 0
+}
+
+choose_album_for_artist() {
+    local -a matches=()
+    local i
+    local choice
+
+    echo
+    echo "Problem albums for: $SELECTED_ARTIST"
+
+    for i in "${!QUEUE_ALBUMS[@]}"; do
+        if [[ "${QUEUE_ARTISTS[$i]}" == "$SELECTED_ARTIST" ]]; then
+            matches+=("${QUEUE_ALBUMS[$i]}")
+        fi
+    done
+
+    for i in "${!matches[@]}"; do
+        printf "%d) %s\n" "$((i + 1))" "$(basename "${matches[$i]}")"
+    done
+    echo "b) back"
+
+    read -r -p "> " choice
+
+    case "$choice" in
+        b|B) return 1 ;;
+        ''|*[!0-9]*) echo "Invalid selection."; return 2 ;;
+    esac
+
+    choice=$((choice - 1))
+    (( choice >= 0 && choice < ${#matches[@]} )) || { echo "Invalid selection."; return 2; }
+
+    SELECTED_ALBUM="${matches[$choice]}"
+    return 0
+}
+
+main() {
+    local rc
+
+    need_cmd ffprobe
+    need_cmd jq
+    need_cmd sqlite3
+    [[ -f "$DB" ]] || die "Database not found: $DB"
+
+    while true; do
+        clear
+        load_queue
+
+        if (( ${#QUEUE_ALBUMS[@]} == 0 )); then
+            echo "Queue is empty."
+            echo "Run the scan script again when you want a fresh snapshot."
+            exit 0
+        fi
+
+        SELECTED_ARTIST=""
+        SELECTED_ALBUM=""
+
+        if ! choose_artist; then
+            exit 0
+        fi
+
+        while true; do
+            if ! choose_album_for_artist; then
+                break
+            fi
+
+            clear
+            while true; do
+                rc=0
+                run_album_audit "$SELECTED_ALBUM" || rc=$?
+
+                case "$rc" in
+                    10) continue ;;
+                    20) break ;;
+                    0) break ;;
+                    *) exit "$rc" ;;
+                esac
+            done
+
+            break
+        done
+    done
+}
+
+main "$@"
+```
+
+## File: get-metadata.sh
+```bash
+#!/usr/bin/env bash
+# DESC: Fetch playlist and track metadata into the ytplm database
+# TAGS: bash, yt-dlp, jq, sqlite, metadata, ytplm
+
+set -euo pipefail
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+
+source "$SCRIPT_DIR/lib/config.sh"
+source "$SCRIPT_DIR/lib/bootstrap.sh"
+source "$SCRIPT_DIR/lib/common.sh"
+source "$SCRIPT_DIR/lib/metadata.sh"
+
+get_metadata_main "$@"
+```
+
+## File: normalize.sh
+```bash
+#!/usr/bin/env bash
+# DESC: Normalize inconsistent artist/album metadata within a playlist
+# TAGS: bash, sqlite, metadata, normalize, ytplm
+
+set -euo pipefail
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+
+source "$SCRIPT_DIR/lib/config.sh"
+source "$SCRIPT_DIR/lib/bootstrap.sh"
+source "$SCRIPT_DIR/lib/common.sh"
+source "$SCRIPT_DIR/lib/normalize-lib.sh"
+
+normalize_main "$@"
+```
+
+## File: old-2-check-opus-tags-vs-db.sh
+```bash
+#!/bin/bash
+# DESC: Audit one album dir against ytplm db; offer duplicate cleanup and rename fixes
+# TAGS: bash, sqlite, ffprobe, jq, opus, tags, ytplm, audit, paths, rename, interactive
+: << 'DOC'
+Scan all .opus files in a single directory, extract track_id and playlist_id
+from tags, and compare them against the ytplm SQLite database.
+
+Checks:
+  - id exists in DB
+  - playlist_id matches DB
+  - duplicate ids on disk
+  - actual full path matches expected sanitized path derived from DB
+
+Output:
+  - color-coded lines only
+  - no summary footer
+
+If problems are found and stdout/stdin are interactive, a simple menu is shown:
+  1) Duplicates
+  2) Renames
+
+Duplicate menu:
+  - inspect duplicate-id groups
+  - delete one file
+  - delete all files in a group
+  - keep one file and delete the rest
+
+Rename menu:
+  - rename one candidate
+  - rename all candidates
+
+Rules:
+  - duplicate-id files are never auto-renamed
+  - rename candidates are only offered when:
+      * id exists in DB
+      * exactly one DB row exists
+      * playlist_id matches
+      * id is not duplicated on disk
+      * expected target path differs from actual path
+DOC
+
+set -euo pipefail
+
+source "$HOME/.bin/ytplm/lib/common.sh"
+
+usage() {
+    cat <<EOF
+Usage:
+  $(basename "$0") /path/to/album [path/to/metadata.db]
+EOF
+}
+
+die() {
+    printf 'Error: %s\n' "$*" >&2
+    exit 1
+}
+
+need_cmd() {
+    command -v "$1" >/dev/null 2>&1 || die "Missing required command: $1"
+}
+
+get_tag_field() {
+    local file="$1"
+    local field="$2"
+
+    ffprobe -v quiet -print_format json -show_streams "$file" |
+        jq -r --arg field "$field" '
+            first(.streams[]? | select(.codec_type=="audio") | .tags[$field]) // ""
+        '
+}
+
+sql_escape() {
+    printf "%s" "$1" | sed "s/'/''/g"
+}
+
+prompt_yes_no() {
+    local prompt="$1"
+    local reply
+    read -r -p "$prompt [y/N] " reply
+    [[ "$reply" =~ ^[Yy]$ ]]
+}
+
+pause_and_refresh() {
+    read -r -p "Press Enter to refresh the audit... " _
+    clear
+    return 10
+}
+
+# Globals populated by scan
+declare -a DUP_GROUP_IDS=()
+declare -a DUP_GROUP_PLAYLISTS=()
+declare -a DUP_GROUP_FILES=()
+
+declare -a RENAME_IDS=()
+declare -a RENAME_PLAYLISTS=()
+declare -a RENAME_ACTUALS=()
+declare -a RENAME_EXPECTEDS=()
+
+reset_scan_state() {
+    DUP_GROUP_IDS=()
+    DUP_GROUP_PLAYLISTS=()
+    DUP_GROUP_FILES=()
+
+    RENAME_IDS=()
+    RENAME_PLAYLISTS=()
+    RENAME_ACTUALS=()
+    RENAME_EXPECTEDS=()
+}
+
+add_duplicate_file() {
+    local id="$1"
+    local playlist="$2"
+    local file="$3"
+    local i
+
+    for i in "${!DUP_GROUP_IDS[@]}"; do
+        if [[ "${DUP_GROUP_IDS[$i]}" == "$id" ]]; then
+            DUP_GROUP_FILES[$i]+=$'\n'"$file"
+            return
+        fi
+    done
+
+    DUP_GROUP_IDS+=("$id")
+    DUP_GROUP_PLAYLISTS+=("$playlist")
+    DUP_GROUP_FILES+=("$file")
+}
+
+print_duplicate_groups() {
+    local i
+    local group_num=1
+    local file_num
+    local file
+
+    echo
+    echo "Duplicate-id groups:"
+    for i in "${!DUP_GROUP_IDS[@]}"; do
+        printf '%d) %s | %s\n' \
+            "$group_num" "${DUP_GROUP_IDS[$i]}" "${DUP_GROUP_PLAYLISTS[$i]}"
+        file_num=1
+        while IFS= read -r file; do
+            [[ -n "$file" ]] || continue
+            printf '   %d.%d) %s\n' "$group_num" "$file_num" "$(basename "$file")"
+            file_num=$((file_num + 1))
+        done <<< "${DUP_GROUP_FILES[$i]}"
+        group_num=$((group_num + 1))
+    done
+    echo
+}
+
+duplicate_menu() {
+    local choice
+    local group_idx
+    local subchoice
+    local files=()
+    local file
+    local keep_idx
+    local del_idx
+    local idx
+
+    while true; do
+        print_duplicate_groups
+        echo "Duplicate options:"
+        echo "  number  inspect a group"
+        echo "  q       quit duplicate menu"
+        read -r -p "> " choice
+
+        case "$choice" in
+            q|Q)
+                return 0
+                ;;
+            ''|*[!0-9]*)
+                echo "Invalid selection."
+                ;;
+            *)
+                group_idx=$((choice - 1))
+                if (( group_idx < 0 || group_idx >= ${#DUP_GROUP_IDS[@]} )); then
+                    echo "Invalid group."
+                    continue
+                fi
+
+                files=()
+                while IFS= read -r file; do
+                    [[ -n "$file" ]] || continue
+                    files+=("$file")
+                done <<< "${DUP_GROUP_FILES[$group_idx]}"
+
+                echo
+                echo "Group: ${DUP_GROUP_IDS[$group_idx]} | ${DUP_GROUP_PLAYLISTS[$group_idx]}"
+                for idx in "${!files[@]}"; do
+                    printf '  %d) %s\n' "$((idx + 1))" "${files[$idx]}"
+                done
+                echo
+                echo "Actions:"
+                echo "  d N   delete one file"
+                echo "  k N   keep file N, delete the others"
+                echo "  x     delete all files in this group"
+                echo "  b     back"
+                read -r -p "> " subchoice keep_idx
+
+                case "$subchoice" in
+                    d)
+                        [[ "${keep_idx:-}" =~ ^[0-9]+$ ]] || { echo "Need a file number."; continue; }
+                        del_idx=$((keep_idx - 1))
+                        (( del_idx >= 0 && del_idx < ${#files[@]} )) || { echo "Invalid file number."; continue; }
+
+                        if prompt_yes_no "Delete ${files[$del_idx]}?"; then
+                            rm -f -- "${files[$del_idx]}"
+                            echo "Deleted."
+                            pause_and_refresh
+                            return 10
+                        fi
+                        ;;
+                    k)
+                        [[ "${keep_idx:-}" =~ ^[0-9]+$ ]] || { echo "Need a file number."; continue; }
+                        keep_idx=$((keep_idx - 1))
+                        (( keep_idx >= 0 && keep_idx < ${#files[@]} )) || { echo "Invalid file number."; continue; }
+
+                        echo "Will keep: ${files[$keep_idx]}"
+                        for idx in "${!files[@]}"; do
+                            [[ "$idx" -eq "$keep_idx" ]] && continue
+                            echo "Will delete: ${files[$idx]}"
+                        done
+                        if prompt_yes_no "Proceed?"; then
+                            for idx in "${!files[@]}"; do
+                                [[ "$idx" -eq "$keep_idx" ]] && continue
+                                rm -f -- "${files[$idx]}"
+                            done
+                            echo "Done."
+                            pause_and_refresh
+                            return 10
+                        fi
+                        ;;
+                    x)
+                        for idx in "${!files[@]}"; do
+                            echo "Will delete: ${files[$idx]}"
+                        done
+                        if prompt_yes_no "Delete all files in this duplicate group?"; then
+                            for idx in "${!files[@]}"; do
+                                rm -f -- "${files[$idx]}"
+                            done
+                            echo "Done."
+                            pause_and_refresh
+                            return 10
+                        fi
+                        ;;
+                    b|B)
+                        ;;
+                    *)
+                        echo "Invalid action."
+                        ;;
+                esac
+                ;;
+        esac
+    done
+}
+
+print_rename_candidates() {
+    local i
+
+    echo
+    echo "Rename candidates:"
+    for i in "${!RENAME_IDS[@]}"; do
+        printf '%d) %s | %s\n' "$((i + 1))" "${RENAME_IDS[$i]}" "${RENAME_PLAYLISTS[$i]}"
+        printf '   FROM: %s\n' "${RENAME_ACTUALS[$i]}"
+        printf '     TO: %s\n' "${RENAME_EXPECTEDS[$i]}"
+    done
+    echo
+}
+
+do_rename_one() {
+    local idx="$1"
+    local actual="${RENAME_ACTUALS[$idx]}"
+    local expected="${RENAME_EXPECTEDS[$idx]}"
+
+    mkdir -p -- "$(dirname "$expected")"
+
+    if [[ -e "$expected" ]]; then
+        echo "Target already exists:"
+        echo "  $expected"
+        return 1
+    fi
+
+    if prompt_yes_no "Rename to canonical path?"; then
+        mv -- "$actual" "$expected"
+        echo "Renamed."
+        pause_and_refresh
+        return 10
+    fi
+
+    return 0
+}
+
+do_rename_all() {
+    local i
+    local actual
+    local expected
+
+    for i in "${!RENAME_IDS[@]}"; do
+        actual="${RENAME_ACTUALS[$i]}"
+        expected="${RENAME_EXPECTEDS[$i]}"
+
+        mkdir -p -- "$(dirname "$expected")"
+
+        if [[ -e "$expected" ]]; then
+            echo "Skipping, target exists:"
+            echo "  $expected"
+            continue
+        fi
+
+        echo "Rename:"
+        echo "  FROM: $actual"
+        echo "    TO: $expected"
+        mv -- "$actual" "$expected"
+    done
+
+    echo "Done."
+    pause_and_refresh
+    return 10
+}
+
+rename_menu() {
+    local choice
+    local idx
+    local rc
+
+    while true; do
+        print_rename_candidates
+        echo "Rename options:"
+        echo "  number  rename one"
+        echo "  a       rename all"
+        echo "  q       quit rename menu"
+        read -r -p "> " choice
+
+        case "$choice" in
+            q|Q)
+                return 0
+                ;;
+            a|A)
+                if prompt_yes_no "Rename all listed candidates?"; then
+                    do_rename_all || rc=$?
+                    rc="${rc:-0}"
+                    if (( rc == 10 )); then
+                        return 10
+                    fi
+                fi
+                ;;
+            ''|*[!0-9]*)
+                echo "Invalid selection."
+                ;;
+            *)
+                idx=$((choice - 1))
+                if (( idx < 0 || idx >= ${#RENAME_IDS[@]} )); then
+                    echo "Invalid candidate."
+                    continue
+                fi
+                do_rename_one "$idx" || rc=$?
+                rc="${rc:-0}"
+                if (( rc == 10 )); then
+                    return 10
+                fi
+                ;;
+        esac
+        rc=0
+    done
+}
+
+main_menu() {
+    local choice
+    local rc
+
+    while true; do
+        echo
+        echo "Problems found. Choose one:"
+        if (( ${#DUP_GROUP_IDS[@]} > 0 )); then
+            echo "  1) Duplicates"
+        fi
+        if (( ${#RENAME_IDS[@]} > 0 )); then
+            echo "  2) Renames"
+        fi
+        echo "  q) Quit"
+        read -r -p "> " choice
+
+        case "$choice" in
+            1)
+                if (( ${#DUP_GROUP_IDS[@]} > 0 )); then
+                    duplicate_menu || rc=$?
+                    rc="${rc:-0}"
+                    if (( rc == 10 )); then
+                        return 10
+                    fi
+                else
+                    echo "No duplicate groups."
+                fi
+                ;;
+            2)
+                if (( ${#RENAME_IDS[@]} > 0 )); then
+                    rename_menu || rc=$?
+                    rc="${rc:-0}"
+                    if (( rc == 10 )); then
+                        return 10
+                    fi
+                else
+                    echo "No rename candidates."
+                fi
+                ;;
+            q|Q)
+                return 0
+                ;;
+            *)
+                echo "Invalid selection."
+                ;;
+        esac
+        rc=0
+    done
+}
+
+run_audit() {
+    local album_dir="$1"
+    local db="$2"
+
+    reset_scan_state
+
+    local red green yellow reset
+    if [[ -t 1 ]]; then
+        red=$'\033[31m'
+        green=$'\033[32m'
+        yellow=$'\033[33m'
+        reset=$'\033[0m'
+    else
+        red=""
+        green=""
+        yellow=""
+        reset=""
+    fi
+
+    local album_dir_abs
+    album_dir_abs="$(realpath "$album_dir")"
+
+    local parent_dir
+    parent_dir="$(dirname "$(dirname "$album_dir_abs")")"
+
+    local -a files=()
+    local file
+    while IFS= read -r -d '' file; do
+        files+=("$file")
+    done < <(find "$album_dir_abs" -maxdepth 1 -type f -name '*.opus' -print0 | sort -z)
+
+    ((${#files[@]} > 0)) || die "No .opus files found in: $album_dir"
+
+    declare -A id_counts
+    declare -A file_track_id
+    declare -A file_playlist_id
+
+    local track_id
+    local file_playlist_id
+
+    for file in "${files[@]}"; do
+        track_id="$(get_tag_field "$file" track_id)"
+        [[ -n "$track_id" ]] || track_id="$(get_tag_field "$file" id)"
+        file_playlist_id="$(get_tag_field "$file" playlist_id)"
+
+        file_track_id["$file"]="$track_id"
+        file_playlist_id["$file"]="$file_playlist_id"
+
+        if [[ -n "$track_id" ]]; then
+            id_counts["$track_id"]=$(( ${id_counts["$track_id"]:-0} + 1 ))
+        fi
+    done
+
+    local db_rows
+    local db_playlist_id
+    local db_artist
+    local db_album
+    local db_title
+    local db_track_number
+    local db_data
+    local safe_artist
+    local safe_album
+    local safe_title
+    local expected_path
+    local actual_path
+    local actual_rel
+    local expected_rel
+    local id_count
+    local rc=0
+
+    for file in "${files[@]}"; do
+        track_id="${file_track_id["$file"]}"
+        file_playlist_id="${file_playlist_id["$file"]}"
+
+        if [[ -z "$track_id" ]]; then
+            printf '%s%s|%s|%s%s\n' \
+                "$red" "<missing>" "${file_playlist_id:-<empty>}" "MISSING_ID" "$reset"
+            continue
+        fi
+
+        db_rows="$(sqlite3 "$db" "
+            SELECT COUNT(*)
+            FROM tracks
+            WHERE id = '$(sql_escape "$track_id")';
+        ")"
+
+        case "$db_rows" in
+            0)
+                printf '%s%s|%s|%s%s\n' \
+                    "$red" "$track_id" "${file_playlist_id:-<empty>}" "NOT_IN_DB" "$reset"
+                continue
+                ;;
+            1)
+                IFS='|' read -r db_playlist_id db_artist db_album db_title db_track_number < <(
+                    sqlite3 -separator '|' "$db" "
+                        SELECT
+                            COALESCE(playlist_id, ''),
+                            COALESCE(artist, ''),
+                            COALESCE(album, ''),
+                            COALESCE(title, ''),
+                            COALESCE(track_number, '')
+                        FROM tracks
+                        WHERE id = '$(sql_escape "$track_id")'
+                        LIMIT 1;
+                    "
+                )
+
+                db_data="${db_artist}/${db_album}/${db_track_number}/${db_title}"
+                id_count="${id_counts["$track_id"]:-0}"
+
+                if (( id_count > 1 )); then
+                    printf '%s%s|%s|DUPLICATE_ID_ON_DISK(%s) | %s%s\n' \
+                        "$red" "$track_id" "${file_playlist_id:-<empty>}" \
+                        "$id_count" "$(basename "$file")" "$reset"
+                    add_duplicate_file "$track_id" "${file_playlist_id:-<empty>}" "$file"
+                    continue
+                fi
+
+                if [[ "$file_playlist_id" != "$db_playlist_id" ]]; then
+                    printf '%s%s|%s|DB=%s ; FILE_PLAYLIST_MISMATCH%s\n' \
+                        "$red" "$track_id" "${file_playlist_id:-<empty>}" "$db_data" "$reset"
+                    continue
+                fi
+
+                safe_artist="$(sanitize_filename "$db_artist")"
+                safe_album="$(sanitize_filename "$db_album")"
+                safe_title="$(sanitize_filename "$db_title")"
+
+                expected_path="$parent_dir/$safe_artist/$safe_album/$(printf '%02d - %s.opus' "$db_track_number" "$safe_title")"
+                actual_path="$(realpath "$file")"
+
+                if [[ "$actual_path" != "$expected_path" ]]; then
+                    actual_rel="${actual_path#"$parent_dir/"}"
+                    expected_rel="${expected_path#"$parent_dir/"}"
+
+                    printf '%s%s|%s|PATH_MISMATCH | %s%s\n' \
+                        "$red" "$track_id" "${file_playlist_id:-<empty>}" \
+                        "$actual_rel" "$reset"
+
+                    printf '%s%s|%s|RENAME | %s%s\n' \
+                        "$yellow" "$track_id" "${file_playlist_id:-<empty>}" \
+                        "$expected_rel" "$reset"
+
+                    RENAME_IDS+=("$track_id")
+                    RENAME_PLAYLISTS+=("${file_playlist_id:-<empty>}")
+                    RENAME_ACTUALS+=("$actual_path")
+                    RENAME_EXPECTEDS+=("$expected_path")
+                else
+                    printf '%s%s|%s|%s%s\n' \
+                        "$green" "$track_id" "${file_playlist_id:-<empty>}" "$db_data" "$reset"
+                fi
+                ;;
+            *)
+                printf '%s%s|%s|DB_DUPLICATE_ID(%s)%s\n' \
+                    "$red" "$track_id" "${file_playlist_id:-<empty>}" "$db_rows" "$reset"
+                ;;
+        esac
+    done
+
+    if [[ -t 0 && -t 1 ]]; then
+        if (( ${#DUP_GROUP_IDS[@]} > 0 || ${#RENAME_IDS[@]} > 0 )); then
+            main_menu || rc=$?
+            rc="${rc:-0}"
+            if (( rc == 10 )); then
+                return 10
+            fi
+        fi
+    fi
+
+    return 0
+}
+
+main() {
+    local album_dir="${1:-}"
+    local db="${2:-$HOME/.bin/ytplm/data/metadata.db}"
+    local rc
+
+    [[ -n "$album_dir" ]] || { usage; exit 1; }
+    [[ -d "$album_dir" ]] || die "Directory not found: $album_dir"
+    [[ -f "$db" ]] || die "Database not found: $db"
+
+    need_cmd ffprobe
+    need_cmd jq
+    need_cmd sqlite3
+    need_cmd realpath
+
+    while true; do
+        if run_audit "$album_dir" "$db"; then
+            break
+        else
+            rc=$?
+            if (( rc == 10 )); then
+                continue
+            fi
+            return "$rc"
+        fi
+    done
+}
+
+main "$@"
+```
+
+## File: old-3-check-opus-tags-vs-db.sh
+```bash
+#!/bin/bash
+# DESC: Audit one album dir against ytplm db; offer duplicate cleanup and rename fixes
+# TAGS: bash, sqlite, ffprobe, jq, opus, tags, ytplm, audit, paths, rename, interactive
+: << 'DOC'
+Start in ~/Music, prompt the user for an artist/album directory to scan, then:
+  - audit ids, playlist_ids, duplicate ids on disk, and canonical DB-derived paths
+  - offer duplicate cleanup and rename fixes when problems exist
+  - keep looping through correction menus until no problems remain
+  - when an album is clean, wait for Enter and return to the main prompt
+
+Rules:
+  - duplicate-id files are never auto-renamed
+  - rename candidates are only offered when:
+      * id exists in DB
+      * exactly one DB row exists
+      * playlist_id matches
+      * id is not duplicated on disk
+      * expected target path differs from actual path
+DOC
+
+set -euo pipefail
+
+source "$HOME/.bin/ytplm/lib/common.sh"
+
+MUSIC_ROOT="$HOME/Music"
+DB_DEFAULT="$HOME/.bin/ytplm/data/metadata.db"
+
+usage() {
+    cat <<EOF
+Usage:
+  $(basename "$0") [path/to/metadata.db]
+EOF
+}
+
+die() {
+    printf 'Error: %s\n' "$*" >&2
+    exit 1
+}
+
+need_cmd() {
+    command -v "$1" >/dev/null 2>&1 || die "Missing required command: $1"
+}
+
+get_tag_field() {
+    local file="$1"
+    local field="$2"
+
+    ffprobe -v quiet -print_format json -show_streams "$file" |
+        jq -r --arg field "$field" '
+            first(.streams[]? | select(.codec_type=="audio") | .tags[$field]) // ""
+        '
+}
+
+sql_escape() {
+    printf "%s" "$1" | sed "s/'/''/g"
+}
+
+prompt_yes_no() {
+    local prompt="$1"
+    local reply
+    read -r -p "$prompt [y/N] " reply
+    [[ "$reply" =~ ^[Yy]$ ]]
+}
+
+pause_for_main_menu() {
+    read -r -p "Press Enter to return to the main menu... " _
+    clear
+}
+
+pause_and_refresh() {
+    read -r -p "Press Enter to refresh the audit... " _
+    clear
+    return 10
+}
+
+# Globals populated by scan
+declare -a DUP_GROUP_IDS=()
+declare -a DUP_GROUP_PLAYLISTS=()
+declare -a DUP_GROUP_FILES=()
+
+declare -a RENAME_IDS=()
+declare -a RENAME_PLAYLISTS=()
+declare -a RENAME_ACTUALS=()
+declare -a RENAME_EXPECTEDS=()
+
+reset_scan_state() {
+    DUP_GROUP_IDS=()
+    DUP_GROUP_PLAYLISTS=()
+    DUP_GROUP_FILES=()
+
+    RENAME_IDS=()
+    RENAME_PLAYLISTS=()
+    RENAME_ACTUALS=()
+    RENAME_EXPECTEDS=()
+}
+
+add_duplicate_file() {
+    local id="$1"
+    local playlist="$2"
+    local file="$3"
+    local i
+
+    for i in "${!DUP_GROUP_IDS[@]}"; do
+        if [[ "${DUP_GROUP_IDS[$i]}" == "$id" ]]; then
+            DUP_GROUP_FILES[$i]+=$'\n'"$file"
+            return
+        fi
+    done
+
+    DUP_GROUP_IDS+=("$id")
+    DUP_GROUP_PLAYLISTS+=("$playlist")
+    DUP_GROUP_FILES+=("$file")
+}
+
+print_duplicate_groups() {
+    local i
+    local group_num=1
+    local file_num
+    local file
+
+    echo
+    echo "Duplicate-id groups:"
+    for i in "${!DUP_GROUP_IDS[@]}"; do
+        printf '%d) %s | %s\n' \
+            "$group_num" "${DUP_GROUP_IDS[$i]}" "${DUP_GROUP_PLAYLISTS[$i]}"
+        file_num=1
+        while IFS= read -r file; do
+            [[ -n "$file" ]] || continue
+            printf '   %d.%d) %s\n' "$group_num" "$file_num" "$(basename "$file")"
+            file_num=$((file_num + 1))
+        done <<< "${DUP_GROUP_FILES[$i]}"
+        group_num=$((group_num + 1))
+    done
+    echo
+}
+
+duplicate_menu() {
+    local choice
+    local group_idx
+    local subchoice
+    local files=()
+    local file
+    local keep_idx
+    local del_idx
+    local idx
+
+    while true; do
+        print_duplicate_groups
+        echo "Duplicate options:"
+        echo "  number  inspect a group"
+        echo "  q       quit duplicate menu"
+        read -r -p "> " choice
+
+        case "$choice" in
+            q|Q)
+                return 0
+                ;;
+            ''|*[!0-9]*)
+                echo "Invalid selection."
+                ;;
+            *)
+                group_idx=$((choice - 1))
+                if (( group_idx < 0 || group_idx >= ${#DUP_GROUP_IDS[@]} )); then
+                    echo "Invalid group."
+                    continue
+                fi
+
+                files=()
+                while IFS= read -r file; do
+                    [[ -n "$file" ]] || continue
+                    files+=("$file")
+                done <<< "${DUP_GROUP_FILES[$group_idx]}"
+
+                echo
+                echo "Group: ${DUP_GROUP_IDS[$group_idx]} | ${DUP_GROUP_PLAYLISTS[$group_idx]}"
+                for idx in "${!files[@]}"; do
+                    printf '  %d) %s\n' "$((idx + 1))" "${files[$idx]}"
+                done
+                echo
+                echo "Actions:"
+                echo "  d N   delete one file"
+                echo "  k N   keep file N, delete the others"
+                echo "  x     delete all files in this group"
+                echo "  b     back"
+                read -r -p "> " subchoice keep_idx
+
+                case "$subchoice" in
+                    d)
+                        [[ "${keep_idx:-}" =~ ^[0-9]+$ ]] || { echo "Need a file number."; continue; }
+                        del_idx=$((keep_idx - 1))
+                        (( del_idx >= 0 && del_idx < ${#files[@]} )) || { echo "Invalid file number."; continue; }
+
+                        if prompt_yes_no "Delete ${files[$del_idx]}?"; then
+                            rm -f -- "${files[$del_idx]}"
+                            echo "Deleted."
+                            pause_and_refresh
+                            return 10
+                        fi
+                        ;;
+                    k)
+                        [[ "${keep_idx:-}" =~ ^[0-9]+$ ]] || { echo "Need a file number."; continue; }
+                        keep_idx=$((keep_idx - 1))
+                        (( keep_idx >= 0 && keep_idx < ${#files[@]} )) || { echo "Invalid file number."; continue; }
+
+                        echo "Will keep: ${files[$keep_idx]}"
+                        for idx in "${!files[@]}"; do
+                            [[ "$idx" -eq "$keep_idx" ]] && continue
+                            echo "Will delete: ${files[$idx]}"
+                        done
+                        if prompt_yes_no "Proceed?"; then
+                            for idx in "${!files[@]}"; do
+                                [[ "$idx" -eq "$keep_idx" ]] && continue
+                                rm -f -- "${files[$idx]}"
+                            done
+                            echo "Done."
+                            pause_and_refresh
+                            return 10
+                        fi
+                        ;;
+                    x)
+                        for idx in "${!files[@]}"; do
+                            echo "Will delete: ${files[$idx]}"
+                        done
+                        if prompt_yes_no "Delete all files in this duplicate group?"; then
+                            for idx in "${!files[@]}"; do
+                                rm -f -- "${files[$idx]}"
+                            done
+                            echo "Done."
+                            pause_and_refresh
+                            return 10
+                        fi
+                        ;;
+                    b|B)
+                        ;;
+                    *)
+                        echo "Invalid action."
+                        ;;
+                esac
+                ;;
+        esac
+    done
+}
+
+print_rename_candidates() {
+    local i
+
+    echo
+    echo "Rename candidates:"
+    for i in "${!RENAME_IDS[@]}"; do
+        printf '%d) %s | %s\n' "$((i + 1))" "${RENAME_IDS[$i]}" "${RENAME_PLAYLISTS[$i]}"
+        printf '   FROM: %s\n' "${RENAME_ACTUALS[$i]}"
+        printf '     TO: %s\n' "${RENAME_EXPECTEDS[$i]}"
+    done
+    echo
+}
+
+do_rename_one() {
+    local idx="$1"
+    local actual="${RENAME_ACTUALS[$idx]}"
+    local expected="${RENAME_EXPECTEDS[$idx]}"
+
+    mkdir -p -- "$(dirname "$expected")"
+
+    if [[ -e "$expected" ]]; then
+        echo "Target already exists:"
+        echo "  $expected"
+        return 1
+    fi
+
+    if prompt_yes_no "Rename to canonical path?"; then
+        mv -- "$actual" "$expected"
+        echo "Renamed."
+        pause_and_refresh
+        return 10
+    fi
+
+    return 0
+}
+
+do_rename_all() {
+    local i
+    local actual
+    local expected
+
+    for i in "${!RENAME_IDS[@]}"; do
+        actual="${RENAME_ACTUALS[$i]}"
+        expected="${RENAME_EXPECTEDS[$i]}"
+
+        mkdir -p -- "$(dirname "$expected")"
+
+        if [[ -e "$expected" ]]; then
+            echo "Skipping, target exists:"
+            echo "  $expected"
+            continue
+        fi
+
+        echo "Rename:"
+        echo "  FROM: $actual"
+        echo "    TO: $expected"
+        mv -- "$actual" "$expected"
+    done
+
+    echo "Done."
+    pause_and_refresh
+    return 10
+}
+
+rename_menu() {
+    local choice
+    local idx
+    local rc
+
+    while true; do
+        print_rename_candidates
+        echo "Rename options:"
+        echo "  number  rename one"
+        echo "  a       rename all"
+        echo "  q       quit rename menu"
+        read -r -p "> " choice
+
+        case "$choice" in
+            q|Q)
+                return 0
+                ;;
+            a|A)
+                if prompt_yes_no "Rename all listed candidates?"; then
+                    rc=0
+                    do_rename_all || rc=$?
+                    if (( rc == 10 )); then
+                        return 10
+                    fi
+                fi
+                ;;
+            ''|*[!0-9]*)
+                echo "Invalid selection."
+                ;;
+            *)
+                idx=$((choice - 1))
+                if (( idx < 0 || idx >= ${#RENAME_IDS[@]} )); then
+                    echo "Invalid candidate."
+                    continue
+                fi
+                rc=0
+                do_rename_one "$idx" || rc=$?
+                if (( rc == 10 )); then
+                    return 10
+                fi
+                ;;
+        esac
+    done
+}
+
+main_menu() {
+    local choice
+    local rc
+
+    while true; do
+        echo
+        echo "Problems found. Choose one:"
+        if (( ${#DUP_GROUP_IDS[@]} > 0 )); then
+            echo "  1) Duplicates"
+        fi
+        if (( ${#RENAME_IDS[@]} > 0 )); then
+            echo "  2) Renames"
+        fi
+        echo "  q) Quit"
+        read -r -p "> " choice
+
+        case "$choice" in
+            1)
+                if (( ${#DUP_GROUP_IDS[@]} > 0 )); then
+                    rc=0
+                    duplicate_menu || rc=$?
+                    if (( rc == 10 )); then
+                        return 10
+                    fi
+                else
+                    echo "No duplicate groups."
+                fi
+                ;;
+            2)
+                if (( ${#RENAME_IDS[@]} > 0 )); then
+                    rc=0
+                    rename_menu || rc=$?
+                    if (( rc == 10 )); then
+                        return 10
+                    fi
+                else
+                    echo "No rename candidates."
+                fi
+                ;;
+            q|Q)
+                return 0
+                ;;
+            *)
+                echo "Invalid selection."
+                ;;
+        esac
+    done
+}
+
+run_audit() {
+    local album_dir="$1"
+    local db="$2"
+
+    reset_scan_state
+
+    local red green yellow reset
+    if [[ -t 1 ]]; then
+        red=$'\033[31m'
+        green=$'\033[32m'
+        yellow=$'\033[33m'
+        reset=$'\033[0m'
+    else
+        red=""
+        green=""
+        yellow=""
+        reset=""
+    fi
+
+    local album_dir_abs
+    album_dir_abs="$(realpath "$album_dir")"
+
+    local parent_dir
+    parent_dir="$(dirname "$(dirname "$album_dir_abs")")"
+
+    local -a files=()
+    local file
+    while IFS= read -r -d '' file; do
+        files+=("$file")
+    done < <(find "$album_dir_abs" -maxdepth 1 -type f -name '*.opus' -print0 | sort -z)
+
+    ((${#files[@]} > 0)) || die "No .opus files found in: $album_dir"
+
+    declare -A id_counts
+    declare -A file_track_id
+    declare -A file_playlist_id
+
+    local track_id
+    local file_playlist_id
+
+    for file in "${files[@]}"; do
+        track_id="$(get_tag_field "$file" track_id)"
+        [[ -n "$track_id" ]] || track_id="$(get_tag_field "$file" id)"
+        file_playlist_id="$(get_tag_field "$file" playlist_id)"
+
+        file_track_id["$file"]="$track_id"
+        file_playlist_id["$file"]="$file_playlist_id"
+
+        if [[ -n "$track_id" ]]; then
+            id_counts["$track_id"]=$(( ${id_counts["$track_id"]:-0} + 1 ))
+        fi
+    done
+
+    local db_rows
+    local db_playlist_id
+    local db_artist
+    local db_album
+    local db_title
+    local db_track_number
+    local db_data
+    local safe_artist
+    local safe_album
+    local safe_title
+    local expected_path
+    local actual_path
+    local actual_rel
+    local expected_rel
+    local id_count
+
+    for file in "${files[@]}"; do
+        track_id="${file_track_id["$file"]}"
+        file_playlist_id="${file_playlist_id["$file"]}"
+
+        if [[ -z "$track_id" ]]; then
+            printf '%s%s|%s|%s%s\n' \
+                "$red" "<missing>" "${file_playlist_id:-<empty>}" "MISSING_ID" "$reset"
+            continue
+        fi
+
+        db_rows="$(sqlite3 "$db" "
+            SELECT COUNT(*)
+            FROM tracks
+            WHERE id = '$(sql_escape "$track_id")';
+        ")"
+
+        case "$db_rows" in
+            0)
+                printf '%s%s|%s|%s%s\n' \
+                    "$red" "$track_id" "${file_playlist_id:-<empty>}" "NOT_IN_DB" "$reset"
+                continue
+                ;;
+            1)
+                IFS='|' read -r db_playlist_id db_artist db_album db_title db_track_number < <(
+                    sqlite3 -separator '|' "$db" "
+                        SELECT
+                            COALESCE(playlist_id, ''),
+                            COALESCE(artist, ''),
+                            COALESCE(album, ''),
+                            COALESCE(title, ''),
+                            COALESCE(track_number, '')
+                        FROM tracks
+                        WHERE id = '$(sql_escape "$track_id")'
+                        LIMIT 1;
+                    "
+                )
+
+                db_data="${db_artist}/${db_album}/${db_track_number}/${db_title}"
+                id_count="${id_counts["$track_id"]:-0}"
+
+                if (( id_count > 1 )); then
+                    printf '%s%s|%s|DUPLICATE_ID_ON_DISK(%s) | %s%s\n' \
+                        "$red" "$track_id" "${file_playlist_id:-<empty>}" \
+                        "$id_count" "$(basename "$file")" "$reset"
+                    add_duplicate_file "$track_id" "${file_playlist_id:-<empty>}" "$file"
+                    continue
+                fi
+
+                if [[ "$file_playlist_id" != "$db_playlist_id" ]]; then
+                    printf '%s%s|%s|DB=%s ; FILE_PLAYLIST_MISMATCH%s\n' \
+                        "$red" "$track_id" "${file_playlist_id:-<empty>}" "$db_data" "$reset"
+                    continue
+                fi
+
+                safe_artist="$(sanitize_filename "$db_artist")"
+                safe_album="$(sanitize_filename "$db_album")"
+                safe_title="$(sanitize_filename "$db_title")"
+
+                expected_path="$parent_dir/$safe_artist/$safe_album/$(printf '%02d - %s.opus' "$db_track_number" "$safe_title")"
+                actual_path="$(realpath "$file")"
+
+                if [[ "$actual_path" != "$expected_path" ]]; then
+                    actual_rel="${actual_path#"$parent_dir/"}"
+                    expected_rel="${expected_path#"$parent_dir/"}"
+
+                    printf '%s%s|%s|PATH_MISMATCH | %s%s\n' \
+                        "$red" "$track_id" "${file_playlist_id:-<empty>}" \
+                        "$actual_rel" "$reset"
+
+                    printf '%s%s|%s|RENAME | %s%s\n' \
+                        "$yellow" "$track_id" "${file_playlist_id:-<empty>}" \
+                        "$expected_rel" "$reset"
+
+                    RENAME_IDS+=("$track_id")
+                    RENAME_PLAYLISTS+=("${file_playlist_id:-<empty>}")
+                    RENAME_ACTUALS+=("$actual_path")
+                    RENAME_EXPECTEDS+=("$expected_path")
+                else
+                    printf '%s%s|%s|%s%s\n' \
+                        "$green" "$track_id" "${file_playlist_id:-<empty>}" "$db_data" "$reset"
+                fi
+                ;;
+            *)
+                printf '%s%s|%s|DB_DUPLICATE_ID(%s)%s\n' \
+                    "$red" "$track_id" "${file_playlist_id:-<empty>}" "$db_rows" "$reset"
+                ;;
+        esac
+    done
+
+    if (( ${#DUP_GROUP_IDS[@]} == 0 && ${#RENAME_IDS[@]} == 0 )); then
+        echo
+        echo "No problems found."
+        pause_for_main_menu
+        return 20
+    fi
+
+    if [[ -t 0 && -t 1 ]]; then
+        local rc=0
+        main_menu || rc=$?
+        if (( rc == 10 )); then
+            return 10
+        fi
+    fi
+
+    return 0
+}
+
+prompt_for_album_dir() {
+    local input
+    local oldpwd
+
+    while true; do
+        echo "Music root: $MUSIC_ROOT"
+
+        oldpwd="$PWD"
+        cd "$MUSIC_ROOT" || return 1
+        read -e -r -p "Enter artist/album dir (relative to ~/Music, or q to quit): " input
+	input="${input//\\ / }"
+	input="${input//\\(/(}"
+	input="${input//\\)/)}"
+
+        cd "$oldpwd" || return 1
+
+        case "$input" in
+            q|Q)
+                return 1
+                ;;
+            "")
+                clear
+                continue
+                ;;
+        esac
+
+        SELECTED_ALBUM_DIR="$MUSIC_ROOT/$input"
+
+        if [[ ! -d "$SELECTED_ALBUM_DIR" ]]; then
+            echo "Directory not found: $SELECTED_ALBUM_DIR"
+            echo
+            continue
+        fi
+
+        return 0
+    done
+}
+
+main() {
+    local db="${1:-$DB_DEFAULT}"
+    local album_dir
+    local rc
+
+    [[ -d "$MUSIC_ROOT" ]] || die "Music root not found: $MUSIC_ROOT"
+    [[ -f "$db" ]] || die "Database not found: $db"
+
+    need_cmd ffprobe
+    need_cmd jq
+    need_cmd sqlite3
+    need_cmd realpath
+
+    clear
+
+    while true; do
+        if ! prompt_for_album_dir; then
+            exit 0
+        fi
+
+        clear
+
+        while true; do
+            rc=0
+            run_audit "$SELECTED_ALBUM_DIR" "$db" || rc=$?
+
+            case "$rc" in
+                10)
+                    continue
+                    ;;
+                20)
+                    break
+                    ;;
+                0)
+                    break
+                    ;;
+                *)
+                    exit "$rc"
+                    ;;
+            esac
+        done
+    done
+}
+
+main "$@"
+```
+
+## File: old-check-opus-tags-vs-db.sh
+```bash
+#!/bin/bash
+# DESC: Check opus tag ids and playlist_ids in one album dir against the ytplm database
+# TAGS: bash, sqlite, ffprobe, jq, opus, tags, ytplm, audit, paths, rename
+: << 'DOC'
+Scan all .opus files in a single directory, extract track_id and playlist_id
+from tags, and compare them against the ytplm SQLite database.
+
+Checks:
+  - id exists in DB
+  - playlist_id matches DB
+  - duplicate ids on disk
+  - actual full path matches expected sanitized path derived from DB
+
+Output format:
+  id|playlist_id|db data
+
+Color:
+  green  = match
+  red    = problem
+  yellow = dry-run rename target
+
+Rules:
+  - If an id appears 2 or more times in the scanned directory, every file with
+    that id is red.
+  - In duplicate-id cases, show the actual filename on disk.
+  - Path mismatch compares the real full path to the expected sanitized full path
+    built from DB artist/album/track_number/title using the real ytplm
+    sanitize_filename() from lib/common.sh.
+  - With --dry-run, show proposed rename targets for safe path mismatches.
+
+Usage:
+  check-opus-tags-vs-db.sh /path/to/album
+  check-opus-tags-vs-db.sh --dry-run /path/to/album
+  check-opus-tags-vs-db.sh /path/to/album /path/to/metadata.db
+DOC
+
+set -euo pipefail
+
+source "$HOME/.bin/ytplm/lib/common.sh"
+
+usage() {
+    cat <<EOF
+Usage:
+  $(basename "$0") [--dry-run] /path/to/album [path/to/metadata.db]
+EOF
+}
+
+die() {
+    printf 'Error: %s\n' "$*" >&2
+    exit 1
+}
+
+need_cmd() {
+    command -v "$1" >/dev/null 2>&1 || die "Missing required command: $1"
+}
+
+get_tag_field() {
+    local file="$1"
+    local field="$2"
+
+    ffprobe -v quiet -print_format json -show_streams "$file" |
+        jq -r --arg field "$field" '
+            first(.streams[]? | select(.codec_type=="audio") | .tags[$field]) // ""
+        '
+}
+
+sql_escape() {
+    printf "%s" "$1" | sed "s/'/''/g"
+}
+
+main() {
+    local dry_run=0
+
+    while [[ $# -gt 0 ]]; do
+        case "$1" in
+            --dry-run)
+                dry_run=1
+                shift
+                ;;
+            -h|--help)
+                usage
+                exit 0
+                ;;
+            --)
+                shift
+                break
+                ;;
+            -*)
+                die "Unknown option: $1"
+                ;;
+            *)
+                break
+                ;;
+        esac
+    done
+
+    local album_dir="${1:-}"
+    local db="${2:-$HOME/.bin/ytplm/data/metadata.db}"
+
+    [[ -n "$album_dir" ]] || { usage; exit 1; }
+    [[ -d "$album_dir" ]] || die "Directory not found: $album_dir"
+    [[ -f "$db" ]] || die "Database not found: $db"
+
+    need_cmd ffprobe
+    need_cmd jq
+    need_cmd sqlite3
+    need_cmd realpath
+
+    local total=0
+    local ok=0
+    local missing_id=0
+    local not_in_db=0
+    local duplicate_id_on_disk=0
+    local playlist_mismatch=0
+    local path_mismatch=0
+    local rename_proposals=0
+    local db_duplicate_id=0
+
+    local red green yellow reset
+    if [[ -t 1 ]]; then
+        red=$'\033[31m'
+        green=$'\033[32m'
+        yellow=$'\033[33m'
+        reset=$'\033[0m'
+    else
+        red=""
+        green=""
+        yellow=""
+        reset=""
+    fi
+
+    local album_dir_abs
+    album_dir_abs="$(realpath "$album_dir")"
+
+    local parent_dir
+    parent_dir="$(dirname "$(dirname "$album_dir_abs")")"
+
+    local -a files=()
+    local file
+    while IFS= read -r -d '' file; do
+        files+=("$file")
+    done < <(find "$album_dir_abs" -maxdepth 1 -type f -name '*.opus' -print0 | sort -z)
+
+    ((${#files[@]} > 0)) || die "No .opus files found in: $album_dir"
+
+    declare -A id_counts
+    declare -A file_track_id
+    declare -A file_playlist_id
+
+    local track_id
+    local file_playlist_id
+    local id_count
+
+    for file in "${files[@]}"; do
+        track_id="$(get_tag_field "$file" track_id)"
+        [[ -n "$track_id" ]] || track_id="$(get_tag_field "$file" id)"
+        file_playlist_id="$(get_tag_field "$file" playlist_id)"
+
+        file_track_id["$file"]="$track_id"
+        file_playlist_id["$file"]="$file_playlist_id"
+
+        if [[ -n "$track_id" ]]; then
+            id_counts["$track_id"]=$(( ${id_counts["$track_id"]:-0} + 1 ))
+        fi
+    done
+
+    local db_rows
+    local db_playlist_id
+    local db_artist
+    local db_album
+    local db_title
+    local db_track_number
+    local db_data
+    local safe_artist
+    local safe_album
+    local safe_title
+    local expected_path
+    local actual_path
+    local actual_rel
+    local expected_rel
+
+    for file in "${files[@]}"; do
+        total=$((total + 1))
+
+        track_id="${file_track_id["$file"]}"
+        file_playlist_id="${file_playlist_id["$file"]}"
+
+        if [[ -z "$track_id" ]]; then
+            missing_id=$((missing_id + 1))
+            printf '%s%s|%s|%s%s\n' \
+                "$red" "<missing>" "${file_playlist_id:-<empty>}" "MISSING_ID" "$reset"
+            continue
+        fi
+
+        db_rows="$(sqlite3 "$db" "
+            SELECT COUNT(*)
+            FROM tracks
+            WHERE id = '$(sql_escape "$track_id")';
+        ")"
+
+        case "$db_rows" in
+            0)
+                not_in_db=$((not_in_db + 1))
+                printf '%s%s|%s|%s%s\n' \
+                    "$red" "$track_id" "${file_playlist_id:-<empty>}" "NOT_IN_DB" "$reset"
+                continue
+                ;;
+            1)
+                IFS='|' read -r db_playlist_id db_artist db_album db_title db_track_number < <(
+                    sqlite3 -separator '|' "$db" "
+                        SELECT
+                            COALESCE(playlist_id, ''),
+                            COALESCE(artist, ''),
+                            COALESCE(album, ''),
+                            COALESCE(title, ''),
+                            COALESCE(track_number, '')
+                        FROM tracks
+                        WHERE id = '$(sql_escape "$track_id")'
+                        LIMIT 1;
+                    "
+                )
+
+                db_data="${db_artist}/${db_album}/${db_track_number}/${db_title}"
+                id_count="${id_counts["$track_id"]:-0}"
+
+                if (( id_count > 1 )); then
+                    duplicate_id_on_disk=$((duplicate_id_on_disk + 1))
+                    printf '%s%s|%s|DUPLICATE_ID_ON_DISK(%s) | %s%s\n' \
+                        "$red" "$track_id" "${file_playlist_id:-<empty>}" \
+                        "$id_count" "$(basename "$file")" "$reset"
+                elif [[ "$file_playlist_id" != "$db_playlist_id" ]]; then
+                    playlist_mismatch=$((playlist_mismatch + 1))
+                    printf '%s%s|%s|DB=%s ; FILE_PLAYLIST_MISMATCH%s\n' \
+                        "$red" "$track_id" "${file_playlist_id:-<empty>}" "$db_data" "$reset"
+                else
+                    safe_artist="$(sanitize_filename "$db_artist")"
+                    safe_album="$(sanitize_filename "$db_album")"
+                    safe_title="$(sanitize_filename "$db_title")"
+
+                    expected_path="$parent_dir/$safe_artist/$safe_album/$(printf '%02d - %s.opus' "$db_track_number" "$safe_title")"
+                    actual_path="$(realpath "$file")"
+
+                    if [[ "$actual_path" != "$expected_path" ]]; then
+                        path_mismatch=$((path_mismatch + 1))
+
+                        actual_rel="${actual_path#"$parent_dir/"}"
+                        expected_rel="${expected_path#"$parent_dir/"}"
+
+                        printf '%s%s|%s|PATH_MISMATCH | %s%s\n' \
+                            "$red" "$track_id" "${file_playlist_id:-<empty>}" \
+                            "$actual_rel" "$reset"
+
+                        if (( dry_run == 1 )); then
+                            rename_proposals=$((rename_proposals + 1))
+                            printf '%s%s|%s|RENAME | %s%s\n' \
+                                "$yellow" "$track_id" "${file_playlist_id:-<empty>}" \
+                                "$expected_rel" "$reset"
+                        fi
+                    else
+                        ok=$((ok + 1))
+                        printf '%s%s|%s|%s%s\n' \
+                            "$green" "$track_id" "${file_playlist_id:-<empty>}" "$db_data" "$reset"
+                    fi
+                fi
+                ;;
+            *)
+                db_duplicate_id=$((db_duplicate_id + 1))
+                printf '%s%s|%s|DB_DUPLICATE_ID(%s)%s\n' \
+                    "$red" "$track_id" "${file_playlist_id:-<empty>}" "$db_rows" "$reset"
+                ;;
+        esac
+    done
+
+    echo
+    echo "Directory:              $album_dir_abs"
+    echo "Checked files:          $total"
+    echo "OK:                     $ok"
+    echo "Missing track_id:       $missing_id"
+    echo "Not in DB:              $not_in_db"
+    echo "Duplicate id on disk:   $duplicate_id_on_disk"
+    echo "Playlist mismatch:      $playlist_mismatch"
+    echo "Path mismatch:          $path_mismatch"
+    echo "Rename proposals:       $rename_proposals"
+    echo "DB duplicate ids:       $db_duplicate_id"
+}
+
+main "$@"
+```
+
+## File: problem-albums.queue
+```
+Badgerino|/home/mrthingfish/Music/Badgerino/Blues Covers
+Tom Waits|/home/mrthingfish/Music/Tom Waits/Orphans Brawlers, Bawlers & Bastards
+Tom Waits|/home/mrthingfish/Music/Tom Waits/Small Change
+Tom Waits|/home/mrthingfish/Music/Tom Waits/Tom Waits Live in Boston at Paradise Theater, 1977
+Tom Waits|/home/mrthingfish/Music/Tom Waits/Blue Valentine
+Tom Waits|/home/mrthingfish/Music/Tom Waits/The Black Rider
+Tom Waits|/home/mrthingfish/Music/Tom Waits/Foreign Affairs
+Pink Floyd|/home/mrthingfish/Music/Pink Floyd/The Dark Side of the Moon
+Pink Floyd|/home/mrthingfish/Music/Pink Floyd/A Momentary Lapse of Reason
+Pink Floyd|/home/mrthingfish/Music/Pink Floyd/Wish You Were Here
+Pink Floyd|/home/mrthingfish/Music/Pink Floyd/Obscured by Clouds
+Pink Floyd|/home/mrthingfish/Music/Pink Floyd/The Wall
+Pink Floyd|/home/mrthingfish/Music/Pink Floyd/Animals
+Pink Floyd|/home/mrthingfish/Music/Pink Floyd/The Endless River
+Pink Floyd|/home/mrthingfish/Music/Pink Floyd/Atom Heart Mother
+Elvis Costello|/home/mrthingfish/Music/Elvis Costello/Spike
+Elvis Costello|/home/mrthingfish/Music/Elvis Costello/Imperial Bedroom
+Elvis Costello|/home/mrthingfish/Music/Elvis Costello/When I Was Cruel
+Bonnie Raitt|/home/mrthingfish/Music/Bonnie Raitt/Home Plate
+Bonnie Raitt|/home/mrthingfish/Music/Bonnie Raitt/Takin' My Time
+Bonnie Raitt|/home/mrthingfish/Music/Bonnie Raitt/Road Tested
+Frank Zappa|/home/mrthingfish/Music/Frank Zappa/Uncle Meat
+Frank Zappa|/home/mrthingfish/Music/Frank Zappa/Ship Arriving Too Late To Save A Drowning Witch
+Frank Zappa|/home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 2 - The Helsinki Concert
+Frank Zappa|/home/mrthingfish/Music/Frank Zappa/Thing-Fish
+Frank Zappa|/home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 1
+Frank Zappa|/home/mrthingfish/Music/Frank Zappa/Cruising With Ruben & The Jets
+Frank Zappa|/home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 5
+Frank Zappa|/home/mrthingfish/Music/Frank Zappa/Guitar
+Frank Zappa|/home/mrthingfish/Music/Frank Zappa/Fillmore East - June 1971
+Frank Zappa|/home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 4
+Frank Zappa|/home/mrthingfish/Music/Frank Zappa/Waka_Wazoo
+Frank Zappa|/home/mrthingfish/Music/Frank Zappa/We're Only In It For The Money
+Frank Zappa|/home/mrthingfish/Music/Frank Zappa/Waka Jawaka
+Frank Zappa|/home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 3
+Jeff Buckley|/home/mrthingfish/Music/Jeff Buckley/Sketches for My Sweetheart The Drunk (Expanded Edition)
+Edie Brickell|/home/mrthingfish/Music/Edie Brickell/Shooting Rubberbands At The Stars
+Skid Row|/home/mrthingfish/Music/Skid Row/Skid Row
+Tom Petty|/home/mrthingfish/Music/Tom Petty/Pack Up The Plantation Live!
+Tom Petty|/home/mrthingfish/Music/Tom Petty/The Live Anthology
+Motorhead|/home/mrthingfish/Music/Motorhead/Motorhead
+Motorhead|/home/mrthingfish/Music/Motorhead/Ace of Spades
+Steely Dan|/home/mrthingfish/Music/Steely Dan/Countdown To Ecstasy
+Rory Gallagher|/home/mrthingfish/Music/Rory Gallagher/Rory Gallagher
+Rory Gallagher|/home/mrthingfish/Music/Rory Gallagher/Irish Tour ‘74
+Ozzy Osbourne|/home/mrthingfish/Music/Ozzy Osbourne/No More Tears (30th Anniversary Expanded Edition)
+Ozzy Osbourne|/home/mrthingfish/Music/Ozzy Osbourne/Blizzard Of Ozz
+Bob Seger|/home/mrthingfish/Music/Bob Seger/Ultimate Hits Rock And Roll Never Forgets
+Prince|/home/mrthingfish/Music/Prince/One Nite Alone... The Aftershow_ It Ain't Over! (Up Late with Prince & The NPG)
+Prince|/home/mrthingfish/Music/Prince/The Hits 2
+Prince|/home/mrthingfish/Music/Prince/The Hits 1
+Prince|/home/mrthingfish/Music/Prince/The Very Best Of Prince
+The Band|/home/mrthingfish/Music/The Band/The Band
+The Band|/home/mrthingfish/Music/The Band/Northern Lights-Southern Cross
+The Band|/home/mrthingfish/Music/The Band/Cahoots
+Pearl Jam|/home/mrthingfish/Music/Pearl Jam/Vitalogy
+Pearl Jam|/home/mrthingfish/Music/Pearl Jam/Vs.
+Pearl Jam|/home/mrthingfish/Music/Pearl Jam/No Code
+Genesis|/home/mrthingfish/Music/Genesis/Abacab
+Marvin Gaye|/home/mrthingfish/Music/Marvin Gaye/The Very Best Of Marvin Gaye
+Marvin Gaye|/home/mrthingfish/Music/Marvin Gaye/Marvin Gaye Live!
+Marvin Gaye|/home/mrthingfish/Music/Marvin Gaye/What's Going On
+Marvin Gaye|/home/mrthingfish/Music/Marvin Gaye/Anthology_ The Best Of Marvin Gaye
+John Lennon|/home/mrthingfish/Music/John Lennon/Rock 'N' Roll
+John Lennon|/home/mrthingfish/Music/John Lennon/Imagine
+John Lennon|/home/mrthingfish/Music/John Lennon/John Lennon in Jazz
+John Lennon|/home/mrthingfish/Music/John Lennon/Sometime In New York City
+John Lennon|/home/mrthingfish/Music/John Lennon/Double Fantasy
+Lou Reed|/home/mrthingfish/Music/Lou Reed/Rock 'n' Roll Animal (Live)
+Willie Nelson|/home/mrthingfish/Music/Willie Nelson/Phases And Stages
+Willie Nelson|/home/mrthingfish/Music/Willie Nelson/Red Headed Stranger
+Willie Nelson|/home/mrthingfish/Music/Willie Nelson/The Early Years
+Willie Nelson|/home/mrthingfish/Music/Willie Nelson/Greatest Hits (& Some That Will Be)
+Willie Nelson|/home/mrthingfish/Music/Willie Nelson/Without A Song
+Willie Nelson|/home/mrthingfish/Music/Willie Nelson/Naked Willie
+Willie Nelson|/home/mrthingfish/Music/Willie Nelson/The Sound In Your Mind
+Neil Young|/home/mrthingfish/Music/Neil Young/Harvest
+The Bluerunners|/home/mrthingfish/Music/The Bluerunners/Various
+Counting Crows|/home/mrthingfish/Music/Counting Crows/Films About Ghosts The Best Of
+Elton John|/home/mrthingfish/Music/Elton John/Goodbye Yellow Brick Road
+Elton John|/home/mrthingfish/Music/Elton John/Blue Moves
+Elton John|/home/mrthingfish/Music/Elton John/Regimental Sgt. Zippo
+Elton John|/home/mrthingfish/Music/Elton John/Tumbleweed Connection
+Elton John|/home/mrthingfish/Music/Elton John/Honky Chateau
+Elton John|/home/mrthingfish/Music/Elton John/Madman Across The Water
+fIREHOSE|/home/mrthingfish/Music/fIREHOSE/Ragin', Full-On
+fIREHOSE|/home/mrthingfish/Music/fIREHOSE/If'n
+Hitsville USA|/home/mrthingfish/Music/Hitsville USA/The Motown Singles Collection Vol. 1
+Violent Femmes|/home/mrthingfish/Music/Violent Femmes/Violent Femmes
+John Coltrane|/home/mrthingfish/Music/John Coltrane/A Love Supreme
+Soundgarden|/home/mrthingfish/Music/Soundgarden/Badmotorfinger
+Rush|/home/mrthingfish/Music/Rush/Exit ... Stage Left
+Rush|/home/mrthingfish/Music/Rush/2112
+Rush|/home/mrthingfish/Music/Rush/Moving Pictures
+Rush|/home/mrthingfish/Music/Rush/Hemispheres
+Howlin' Wolf|/home/mrthingfish/Music/Howlin' Wolf/20th Century Masters_ The Millennium Collection_ The Best Of Howlin' Wolf
+Megadeth|/home/mrthingfish/Music/Megadeth/Peace Sells... But Who's Buying
+Ramones|/home/mrthingfish/Music/Ramones/Rocket to Russia
+Ramones|/home/mrthingfish/Music/Ramones/Ramones
+Van Halen|/home/mrthingfish/Music/Van Halen/Women and Children First
+Van Halen|/home/mrthingfish/Music/Van Halen/For Unlawful Carnal Knowledge
+Van Halen|/home/mrthingfish/Music/Van Halen/Fair Warning
+Yo-Yo Ma|/home/mrthingfish/Music/Yo-Yo Ma/Portrait of Yo-Yo Ma
+Wilco|/home/mrthingfish/Music/Wilco/Yankee Hotel Foxtrot
+Bill Evans Trio|/home/mrthingfish/Music/Bill Evans Trio/Sunday At The Village Vanguard
+The Cure|/home/mrthingfish/Music/The Cure/Pornography
+The Cure|/home/mrthingfish/Music/The Cure/Bloodflowers
+Sex Pistols|/home/mrthingfish/Music/Sex Pistols/Never Mind The Bollocks, Here's The Sex Pistols
+TOOL|/home/mrthingfish/Music/TOOL/Ænima
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Red Rocks Amphitheatre, Morrison, CO 7_8_78
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Live Albums Collection
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Skeletons from the Closet_ The Best of the Grateful Dead
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Dick's Picks Vol. 5_ Oakland Auditorium Arena, Oakland, CA 12_26_79
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Blues for Allah
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Wake up to Find Out Nassau Coliseum Uniondale; NY 3 29 1990
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Complete Studio Albums Collection
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Blues For Allah
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/To Terrapin_ May 28, 1977 Hartford, CT
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Blues For Allah The Angel's Share
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Wake of the Flood
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Spring 1990 The Other One Sampler
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Hundred Year Hall
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Workingman's Dead_ The Angel's Share
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Veneta, OR 8_27_72_ The Complete Sunshine Daydream Concert
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/From the Mars Hotel
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Download Series Vol. 5_ Hampton Coliseum, Hampton, VA 3_27_88
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/In the Dark
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Dead Set
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Anthem of the Sun
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Dick's Picks Vol. 3_ Hollywood Sportatorium, Pembroke Pines, FL 5_22_77
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Wake of the Flood The Angel's Share
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Cornell 5_8_77
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Madison Square Garden, New York, NY 3_9_81
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Thankfully Grateful
+Grateful Dead|/home/mrthingfish/Music/Grateful Dead/Workingman’s Dead
+Waylon Jennings|/home/mrthingfish/Music/Waylon Jennings/Waylon & Willie
+Black Rebel Motorcycle Club|/home/mrthingfish/Music/Black Rebel Motorcycle Club/B.R.M.C.
+Wings|/home/mrthingfish/Music/Wings/Back To The Egg
+Wings|/home/mrthingfish/Music/Wings/Wingspan
+The Beatles|/home/mrthingfish/Music/The Beatles/Anthology 4
+The Beatles|/home/mrthingfish/Music/The Beatles/The Beatles 1967 - 1970
+The Beatles|/home/mrthingfish/Music/The Beatles/Full Albums in Mono
+The Beatles|/home/mrthingfish/Music/The Beatles/The Beatles In Mono
+The Beatles|/home/mrthingfish/Music/The Beatles/Anthology 1
+The Beatles|/home/mrthingfish/Music/The Beatles/Let It Be
+The Beatles|/home/mrthingfish/Music/The Beatles/Abbey Road
+The Beatles|/home/mrthingfish/Music/The Beatles/Mono Masters
+Fugazi|/home/mrthingfish/Music/Fugazi/Live at Tempodrome Berlin Germany 06_28_92_FLS0478
+Dead Kennedys|/home/mrthingfish/Music/Dead Kennedys/Bedtime For Democracy
+Fleetwood Mac|/home/mrthingfish/Music/Fleetwood Mac/Then Play On
+The Black Crowes|/home/mrthingfish/Music/The Black Crowes/Three Snakes And One Charm
+The Soft Machine|/home/mrthingfish/Music/The Soft Machine/The Soft Machine
+The Soft Machine|/home/mrthingfish/Music/The Soft Machine/Volume Two
+The Rolling Stones|/home/mrthingfish/Music/The Rolling Stones/12 X 5
+The Rolling Stones|/home/mrthingfish/Music/The Rolling Stones/Ballads
+The Rolling Stones|/home/mrthingfish/Music/The Rolling Stones/Hot Rocks 1964-1971
+The Rolling Stones|/home/mrthingfish/Music/The Rolling Stones/Bridges To Babylon
+The Rolling Stones|/home/mrthingfish/Music/The Rolling Stones/Forty Licks
+The Rolling Stones|/home/mrthingfish/Music/The Rolling Stones/Hackney Diamonds
+The Rolling Stones|/home/mrthingfish/Music/The Rolling Stones/The Rolling Stones, Now!
+The Rolling Stones|/home/mrthingfish/Music/The Rolling Stones/Honk
+The Rolling Stones|/home/mrthingfish/Music/The Rolling Stones/Between The Buttons
+The Rolling Stones|/home/mrthingfish/Music/The Rolling Stones/Through The Past, Darkly (Big Hits Vol. 2)
+The Rolling Stones|/home/mrthingfish/Music/The Rolling Stones/Flowers
+The Rolling Stones|/home/mrthingfish/Music/The Rolling Stones/Sucking In The Seventies
+The Rolling Stones|/home/mrthingfish/Music/The Rolling Stones/Rock And Roll Circus
+Cello Music|/home/mrthingfish/Music/Cello Music/Cello Music
+The Pretenders|/home/mrthingfish/Music/The Pretenders/Pretenders
+Bryan Adams|/home/mrthingfish/Music/Bryan Adams/Anthology
+Bryan Adams|/home/mrthingfish/Music/Bryan Adams/Classic Pt. II
+Bruce Springsteen|/home/mrthingfish/Music/Bruce Springsteen/Born In The U.S.A.
+Kansas|/home/mrthingfish/Music/Kansas/Leftoverture
+Uncle Tupelo|/home/mrthingfish/Music/Uncle Tupelo/March 16-20, 1992
+```
+
+## File: rebuild-music2.sh
+```bash
+#!/bin/bash
+# DESC: Rebuild a clean ~/Music2 tree from files in ~/Music using DB-backed IDs
+# TAGS: bash, sqlite, ffprobe, jq, ytplm, music, rebuild, dedupe, filesystem
+: << 'DOC'
+Walk ~/Music recursively, newest files first, and rebuild a canonical library in
+~/Music2 using the ytplm database as the source of truth.
+
+For each .opus file:
+  - read track_id tag (fallback: id)
+  - if no id tag, leave file in ~/Music
+  - if id not found in DB, leave file in ~/Music
+  - if id found in DB, build canonical target path in ~/Music2:
+      ~/Music2/Artist/Album/NN - Title.opus
+  - if target does not exist, move file there
+  - if target already exists, leave file in ~/Music
+
+This naturally deduplicates by canonical target path. Files that cannot be
+resolved, or that collide with an existing target, remain in ~/Music.
+
+Behavior:
+  - verbose output
+  - newest files first by mtime
+  - no overwrite
+  - uses the real sanitize_filename() from ytplm lib/common.sh
+
+Usage:
+  rebuild-music2.sh
+  rebuild-music2.sh --dry-run
+  rebuild-music2.sh --src ~/Music --dst ~/Music2
+  rebuild-music2.sh --db ~/.bin/ytplm/data/metadata.db
+DOC
+
+set -euo pipefail
+
+source "$HOME/.bin/ytplm/lib/common.sh"
+
+SRC_DIR="$HOME/Music"
+DST_DIR="$HOME/Music2"
+DB="$HOME/.bin/ytplm/data/metadata.db"
+DRY_RUN=0
+LOG_FILE="$HOME/.bin/ytplm/rebuild-music2.log"
+
+usage() {
+    sed -n '/^: << '\''DOC'\''$/,/^DOC$/p' "$0" | sed '1d;$d'
+}
+
+need_cmd() {
+    command -v "$1" >/dev/null 2>&1 || {
+        printf 'Missing command: %s\n' "$1" >&2
+        exit 1
+    }
+}
+
+log() {
+    printf '%s\n' "$*" | tee -a "$LOG_FILE"
+}
+
+sql_escape() {
+    printf "%s" "$1" | sed "s/'/''/g"
+}
+
+get_tag_field() {
+    local file="$1"
+    local field="$2"
+
+    ffprobe -v quiet -print_format json -show_streams "$file" |
+        jq -r --arg field "$field" '
+            first(.streams[]? | select(.codec_type=="audio") | .tags[$field]) // ""
+        '
+}
+
+resolve_track_id() {
+    local file="$1"
+    local id
+
+    id="$(get_tag_field "$file" track_id)"
+    [[ -n "$id" ]] || id="$(get_tag_field "$file" id)"
+    printf '%s\n' "$id"
+}
+
+move_or_report() {
+    local src="$1"
+    local dst="$2"
+
+    if [[ "$DRY_RUN" -eq 1 ]]; then
+        log "[MOVE] $src -> $dst"
+        return 0
+    fi
+
+    mkdir -p -- "$(dirname "$dst")"
+    mv -- "$src" "$dst"
+    log "[MOVE] $src -> $dst"
+}
+
+main() {
+    local file_count=0
+    local moved_count=0
+    local missing_id_count=0
+    local not_in_db_count=0
+    local collision_count=0
+    local error_count=0
+
+    local file
+    local track_id
+    local db_row
+    local track_number
+    local title
+    local artist
+    local album
+    local safe_artist
+    local safe_album
+    local safe_title
+    local target
+
+    while [[ $# -gt 0 ]]; do
+        case "$1" in
+            --dry-run)
+                DRY_RUN=1
+                shift
+                ;;
+            --src)
+                SRC_DIR="${2:?Missing value for --src}"
+                shift 2
+                ;;
+            --dst)
+                DST_DIR="${2:?Missing value for --dst}"
+                shift 2
+                ;;
+            --db)
+                DB="${2:?Missing value for --db}"
+                shift 2
+                ;;
+            -h|--help)
+                usage
+                exit 0
+                ;;
+            *)
+                printf 'Unknown option: %s\n' "$1" >&2
+                exit 1
+                ;;
+        esac
+    done
+
+    need_cmd ffprobe
+    need_cmd jq
+    need_cmd sqlite3
+    need_cmd find
+    need_cmd sort
+    need_cmd realpath
+
+    [[ -d "$SRC_DIR" ]] || { printf 'Source dir not found: %s\n' "$SRC_DIR" >&2; exit 1; }
+    [[ -f "$DB" ]] || { printf 'Database not found: %s\n' "$DB" >&2; exit 1; }
+
+    : > "$LOG_FILE"
+
+    log "[INFO] Source:   $SRC_DIR"
+    log "[INFO] Target:   $DST_DIR"
+    log "[INFO] DB:       $DB"
+    log "[INFO] Log:      $LOG_FILE"
+    [[ "$DRY_RUN" -eq 1 ]] && log "[INFO] Mode:     dry-run" || log "[INFO] Mode:     move"
+    log "[INFO] Starting rebuild..."
+
+    while IFS= read -r -d '' file; do
+        file_count=$((file_count + 1))
+        log "[FILE] $file"
+
+        track_id="$(resolve_track_id "$file")"
+
+        if [[ -z "$track_id" ]]; then
+            missing_id_count=$((missing_id_count + 1))
+            log "  [SKIP] missing id tag"
+            continue
+        fi
+
+        db_row="$(sqlite3 -separator '|' "$DB" "
+            SELECT track_number, title, artist, album
+            FROM tracks
+            WHERE id = '$(sql_escape "$track_id")'
+            LIMIT 1;
+        ")"
+
+        if [[ -z "$db_row" ]]; then
+            not_in_db_count=$((not_in_db_count + 1))
+            log "  [SKIP] id not found in DB: $track_id"
+            continue
+        fi
+
+        IFS='|' read -r track_number title artist album <<< "$db_row"
+
+        if [[ -z "${track_number:-}" || -z "${title:-}" || -z "${artist:-}" || -z "${album:-}" ]]; then
+            error_count=$((error_count + 1))
+            log "  [ERROR] incomplete DB row for id: $track_id"
+            continue
+        fi
+
+        safe_artist="$(sanitize_filename "$artist")"
+        safe_album="$(sanitize_filename "$album")"
+        safe_title="$(sanitize_filename "$title")"
+
+        target="$DST_DIR/$safe_artist/$safe_album/$(printf '%02d - %s.opus' "$track_number" "$safe_title")"
+
+        if [[ -e "$target" ]]; then
+            collision_count=$((collision_count + 1))
+            log "  [SKIP] target exists: $target"
+            continue
+        fi
+
+        if move_or_report "$file" "$target"; then
+            moved_count=$((moved_count + 1))
+        else
+            error_count=$((error_count + 1))
+            log "  [ERROR] failed to move"
+        fi
+    done < <(
+        find "$SRC_DIR" -type f -name '*.opus' -printf '%T@|%p\0' |
+        sort -z -t '|' -k1,1nr |
+        while IFS= read -r -d '' line; do
+            printf '%s\0' "${line#*|}"
+        done
+    )
+
+    log
+    log "[DONE] Rebuild complete."
+    log "[DONE] Scanned:          $file_count"
+    log "[DONE] Moved:            $moved_count"
+    log "[DONE] Missing id:       $missing_id_count"
+    log "[DONE] Not in DB:        $not_in_db_count"
+    log "[DONE] Target exists:    $collision_count"
+    log "[DONE] Errors:           $error_count"
+    log "[DONE] Left in source:   $((missing_id_count + not_in_db_count + collision_count + error_count))"
+}
+
+main "$@"
+```
+
+## File: renameThese.txt
+```
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/80 - Hotel California (Live at Santa Monica Civic Auditorium, Santa Monica, CA, 7 29 1980) (2018....opus
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/100 - Take It to the Limit (Live at the Millennium Concert, Staples Center, Los Angeles, CA,....opus
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/103 - Dirty Laundry (Live at the Millennium Concert, Staples Center, Los Angeles, CA, 12 31 1999)....opus
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/82 - I Can't Tell You Why (Live at Santa Monica Civic Auditorium, Santa Monica, CA, 7 28 1980) (2018....opus
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/99 - Ol' 55 (Live at the Millennium Concert, Staples Center, Los Angeles, CA, 12 31 1999) (2018....opus
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/86 - Seven Bridges Road (Live at Santa Monica Civic Auditorium, Santa Monica, CA, 7 28 1980) (2018....opus
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/81 - Heartache Tonight (Live at Santa Monica Civic Auditorium, Santa Monica, CA, 7 27 1980) (2018....opus
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/93 - Life in the Fast Lane (Live at Santa Monica Civic Auditorium, Santa Monica, CA, 7 27 1980)....opus
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/104 - Funk #49 (Live at the Millennium Concert, Staples Center, Los Angeles, CA, 12 31 1999) (2018....opus
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/98 - Please Come Home for Christmas (Live at the Millennium Concert, Staples Center, Los Angeles,....opus
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/97 - Peaceful Easy Feeling (Live at the Millennium Concert, Staples Center, Los Angeles, CA,....opus
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/102 - Funky New Year (Live at the Millennium Concert, Staples Center, Los Angeles, CA, 12 31 1999)....opus
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/96 - Victim of Love (Live at the Millennium Concert, Staples Center, Los Angeles, CA, 12 31 1999)....opus
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/95 - Hotel California (Live at the Millennium Concert, Staples Center, Los Angeles, CA, 12 31 1999)....opus
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/85 - Life's Been Good (Live at Santa Monica Civic Auditorium, Santa Monica, CA, 7 29 1980) (2018....opus
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/101 - Those Shoes (Live at the Millennium Concert, Staples Center, Los Angeles, CA, 12 31 1999) (2018....opus
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/105 - All She Wants to Do Is Dance (Live at the Millennium Concert, Staples Center, Los Angeles, CA,....opus
+[RENAME] /home/mrthingfish/Music/The Eagles/Legacy/106 - The Best of My Love (Live at the Millennium Concert, Staples Center, Los Angeles, CA,....opus
+[RENAME] /home/mrthingfish/Music/Tom Waits/Small Change/03 - Jitterbug Boy (Sharing A Curbstone With Chuck E. Weiss, Robert Marchese, Paul Body and The Mug....opus
+[RENAME] /home/mrthingfish/Music/ZZ Top/Fandango!/03 - Backdoor Medley_ Backdoor Love Affair _ Mellow Down Easy _ Backdoor Love Affair No. 2 _ Long....opus
+[RENAME] /home/mrthingfish/Music/Suicidal Tendencies/Suicidal Tendencies/09 - I Saw Your Mommy....opus
+[RENAME] /home/mrthingfish/Music/Pink Floyd/The Piper at the Gates of Dawn/05 - Pow R. Toc. H..opus
+[RENAME] /home/mrthingfish/Music/Pink Floyd/Ummagumma/10 - Several Species Of Small Furry Animals Gathered Together In A Cave And Grooving With A Pict....opus
+[RENAME] /home/mrthingfish/Music/Pink Floyd/Obscured by Clouds/04 - The Gold It's in the....opus
+[RENAME] /home/mrthingfish/Music/Elvis Costello/Spike/01 - ... This Town....opus
+[RENAME] /home/mrthingfish/Music/Elvis Costello/When I Was Cruel/08 - Dust 2 ....opus
+[RENAME] /home/mrthingfish/Music/Frank Zappa/Uncle Meat/31 - King Kong (Live On A Flat Bed Diesel In The Middle Of A Race Track At A Miami Pop Festival.......opus
+[RENAME] /home/mrthingfish/Music/Frank Zappa/You Can't Do That On Stage Anymore, Vol. 1/14 - Don't Eat the Yellow Snow_Nanook Rubs It_St. Alphonzo's Pancake Breakfast_Father....opus
+[RENAME] /home/mrthingfish/Music/Frank Zappa/Cruising With Ruben & The Jets/11 - No. No. No..opus
+[RENAME] /home/mrthingfish/Music/Frank Zappa/Waka_Wazoo/24 - Winterland '72 Opening and Band Introductions (Live At Winterland Ballroom, San Francisco -....opus
+[RENAME] /home/mrthingfish/Music/Jane's Addiction/Ritual De Lo Habitual/07 - Then She Did....opus
+[RENAME] /home/mrthingfish/Music/Jeff Buckley/Sketches for My Sweetheart The Drunk (Expanded Edition)/16 - Back In N.Y.C..opus
+[RENAME] /home/mrthingfish/Music/Edie Brickell/Shooting Rubberbands At The Stars/02 - Little Miss S..opus
+[RENAME] /home/mrthingfish/Music/The Breeders/Last Splash/11 - S.O.S..opus
+[RENAME] /home/mrthingfish/Music/Ozzy Osbourne/Diary Of A Madman/07 - S.A.T.O..opus
+[RENAME] /home/mrthingfish/Music/Ozzy Osbourne/No More Tears (30th Anniversary Expanded Edition)/10 - A.V.H..opus
+[RENAME] /home/mrthingfish/Music/Prince/One Nite Alone... The Aftershow_ It Ain't Over! (Up Late with Prince & The NPG)/03 - Medley_ Just Friends (Sunny) _ If You Want Me to Stay (Live from One Nite Alone Tour... The....opus
+[RENAME] /home/mrthingfish/Music/Prince/The Hits 2/14 - Sexy M.F..opus
+[RENAME] /home/mrthingfish/Music/Prince/The Hits 1/14 - Alphabet St..opus
+[RENAME] /home/mrthingfish/Music/Prince/The Very Best Of Prince/12 - Alphabet St..opus
+[RENAME] /home/mrthingfish/Music/Motley Crue/Girls, Girls, Girls/07 - All In The Name Of....opus
+[RENAME] /home/mrthingfish/Music/Elton John/Blue Moves/01 - Your Starter For....opus
+[RENAME] /home/mrthingfish/Music/fIREHOSE/If'n/08 - For The Singer Of R.E.M..opus
+[RENAME] /home/mrthingfish/Music/Minutemen/Double Nickels on the Dime/21 - Take 5, D..opus
+[RENAME] /home/mrthingfish/Music/John Coltrane/A Love Supreme/02 - A Love Supreme, Pt. II -  Resolution.opus
+[RENAME] /home/mrthingfish/Music/Rush/Moving Pictures/25 - Working Man _ Cygnus X-1 Book II_ Hemispheres - Armageddon_ The Battle Of Heart And Mind _....opus
+[RENAME] /home/mrthingfish/Music/Ramones/Ramones/59 - I Don't Wanna Walk Around with You (Live at the Roxy, Hollywood, CA, 8_12_76) (Set 1) (2016....opus
+[RENAME] /home/mrthingfish/Music/Ramones/Ramones/60 - Today Your Love, Tomorrow the World (Live at the Roxy, Hollywood, CA 8_12_76) (Set 1) (2016....opus
+[RENAME] /home/mrthingfish/Music/Wilco/Yankee Hotel Foxtrot/05 - Jesus, Etc..opus
+[RENAME] /home/mrthingfish/Music/The Cure/Bloodflowers/06 - There Is No If....opus
+[RENAME] /home/mrthingfish/Music/Sex Pistols/Never Mind The Bollocks, Here's The Sex Pistols/08 - Anarchy in the U.K..opus
+[RENAME] /home/mrthingfish/Music/TOOL/Ænima/03 - H..opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/The Best Of The Grateful Dead Live/09 - The Music Never Stopped (Live at the Great American Music Hall, San Francisco, CA 8_13_75)....opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/Live Albums Collection/41 - Smokestack Lightnin' (Live at the Fillmore East in New York City, NY February 13, 1970) (2001....opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/Live Albums Collection/39 - Wake up Little Susie (Live at the Fillmore East in New York City, NY February 13, 1970) (2001....opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/Live Albums Collection/18 - Not Fade Away _ Goin' down the Road Feeling Bad (Live at Manhattan Center, New York, NY, April....opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/Live Albums Collection/38 - I've Been All Around This World (Live at Fillmore East, New York City, NY February 14, 1970)....opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/Complete Studio Albums Collection/10 - That's It for the Other One_ Cryptical Envelopment _ Quadlibet for Tender Feet _ The Faster We....opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/Blues For Allah/10 - Franklin's Tower (Live at Great American Music Hall, San Francisco, CA, Soundcheck_Rehearsal,....opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/Blues For Allah/15 - Crazy Fingers (Live at Great American Music Hall, San Francisco, CA, Soundcheck_Rehearsal,....opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/Blues For Allah/13 - Franklin's Tower (Reprise) [Live at Great American Music Hall, San Francisco, CA,....opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/Blues For Allah/11 - Help on the Way ᐳ (Reprise) [Live at Great American Music Hall, San Francisco, CA,....opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/Blues For Allah/08 - Help on the Way ᐳ (Live at Great American Music Hall, San Francisco, CA, Soundcheck_Rehearsal,....opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/Blues For Allah/20 - Stronger Than Dirt (Or Milkin' the Turkey) [Reprise] [Live at Kezar Stadium, San Francisco, CA,....opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/Blues For Allah/12 - Slipknot! (Reprise) [Live at Great American Music Hall, San Francisco, CA,....opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/Blues For Allah/14 - King Solomon's Marbles (Live at Great American Music Hall, San Francisco, CA,....opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/Blues For Allah/16 - Sage and Spirit (Live at Great American Music Hall, San Francisco, CA, Soundcheck_Rehearsal,....opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/Anthem of the Sun/01 - That's It for the Other One_ Cryptical Envelopment _ Quadlibet for Tender Feet _ The Faster We....opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/Thankfully Grateful/12 - Stuck Inside of Mobile with the Memphis Blues Again (Live at Hampton Coliseum, Hampton, VA,....opus
+[RENAME] /home/mrthingfish/Music/Grateful Dead/Thankfully Grateful/15 - Weather Report Suite_ Prelude _ Pt. 1_Pt. 2 (Let It Grow) (Live at Boston Music Hall, November....opus
+[RENAME] /home/mrthingfish/Music/The Beatles/Let It Be/41 - Medley I’m Ready (aka Rocker) Save The Last Dance For Me Don’t Let Me Down (1969 Glyn....opus
+[RENAME] /home/mrthingfish/Music/The Beatles/Abbey Road/38 - The Long One (Comprising of ‘You Never Give Me Your Money’, ’Sun King’ ’Mean Mr....opus
+[RENAME] /home/mrthingfish/Music/The Beatles/Mono Masters/26 - The Beatles _ Sgt  Pepper's Lonely Hearts Club Band (Mono) Instrumental (Take 1).opus
+[RENAME] /home/mrthingfish/Music/Dead Kennedys/Bedtime For Democracy/20 - D.M.S.O..opus
+[RENAME] /home/mrthingfish/Music/Misfits/Collection/16 - Earth A.D..opus
+[RENAME] /home/mrthingfish/Music/Misfits/Earth A.D. Die, Die My Darling/01 - Earth A.D..opus
+[RENAME] /home/mrthingfish/Music/Cello Music/Cello Music/26 - Forgotten Fairy Tales, Op. 4, No. 1_ Sung Outside a Prince's Door (Arr. for Cello & Piano by....opus
+[RENAME] /home/mrthingfish/Music/Cello Music/Cello Music/07 - 6 Songs, Op. 4 (Transcr. D. Müller-Schott for Cello & Piano) _ No. 1, Den forældreløse.....opus
+[RENAME] /home/mrthingfish/Music/Cello Music/Cello Music/25 - Dvořák_ 4 Romantic Pieces, Op. 75, B. 150 - I. Allegro moderato (Arr. Soltani For Solo Cello....opus
+[RENAME] /home/mrthingfish/Music/Bruce Springsteen/Born In The U.S.A./01 - Born in the U.S.A..opus
+[RENAME] /home/mrthingfish/Music/Kansas/Leftoverture/08 - Magnum Opus Father Padilla Meets the Perfect Gnat Howling at the Moon Man Overboard ....opus
+```
+
+## File: scan-problem-albums.sh
+```bash
+#!/bin/bash
+# DESC: Scan ~/Music once and write album dirs with problems to a queue file
+# TAGS: bash, sqlite, ffprobe, jq, ytplm, audit, queue
+
+set -euo pipefail
+
+source "$HOME/.bin/ytplm/lib/common.sh"
+
+MUSIC_ROOT="$HOME/Music"
+DB="${1:-$HOME/.bin/ytplm/data/metadata.db}"
+QUEUE_FILE="${2:-$HOME/.bin/ytplm/problem-albums.queue}"
+
+need_cmd() {
+    command -v "$1" >/dev/null || {
+        echo "Missing command: $1" >&2
+        exit 1
+    }
+}
+
+get_tag() {
+    local file="$1"
+    local key="$2"
+
+    ffprobe -v quiet -print_format json -show_streams "$file" |
+        jq -r --arg k "$key" '
+            first(.streams[]? | select(.codec_type=="audio") | .tags[$k]) // ""
+        '
+}
+
+sql_escape() {
+    printf "%s" "$1" | sed "s/'/''/g"
+}
+
+album_has_problems() {
+    local dir="$1"
+    local parent_dir
+    local file
+    local id
+    local playlist_id
+    local db_rows
+    local db_playlist_id
+    local db_artist
+    local db_album
+    local db_title
+    local db_track_number
+    local safe_artist
+    local safe_album
+    local safe_title
+    local expected_path
+    local actual_path
+
+    declare -A id_counts=()
+
+    parent_dir="$(dirname "$(dirname "$(realpath "$dir")")")"
+
+    while IFS= read -r -d '' file; do
+        id="$(get_tag "$file" track_id)"
+        [[ -n "$id" ]] || id="$(get_tag "$file" id)"
+
+        if [[ -z "$id" ]]; then
+            return 0
+        fi
+
+        id_counts["$id"]=$(( ${id_counts["$id"]:-0} + 1 ))
+    done < <(find "$dir" -maxdepth 1 -type f -name '*.opus' -print0)
+
+    for id in "${!id_counts[@]}"; do
+        if (( id_counts["$id"] > 1 )); then
+            return 0
+        fi
+    done
+
+    while IFS= read -r -d '' file; do
+        id="$(get_tag "$file" track_id)"
+        [[ -n "$id" ]] || id="$(get_tag "$file" id)"
+        playlist_id="$(get_tag "$file" playlist_id)"
+
+        [[ -n "$id" ]] || return 0
+
+        db_rows="$(sqlite3 "$DB" "
+            SELECT COUNT(*)
+            FROM tracks
+            WHERE id = '$(sql_escape "$id")';
+        ")"
+
+        case "$db_rows" in
+            0) return 0 ;;
+            1)
+                IFS='|' read -r db_playlist_id db_artist db_album db_title db_track_number < <(
+                    sqlite3 -separator '|' "$DB" "
+                        SELECT
+                            COALESCE(playlist_id, ''),
+                            COALESCE(artist, ''),
+                            COALESCE(album, ''),
+                            COALESCE(title, ''),
+                            COALESCE(track_number, '')
+                        FROM tracks
+                        WHERE id = '$(sql_escape "$id")'
+                        LIMIT 1;
+                    "
+                )
+
+                if [[ "$playlist_id" != "$db_playlist_id" ]]; then
+                    return 0
+                fi
+
+                safe_artist="$(sanitize_filename "$db_artist")"
+                safe_album="$(sanitize_filename "$db_album")"
+                safe_title="$(sanitize_filename "$db_title")"
+
+                expected_path="$parent_dir/$safe_artist/$safe_album/$(printf '%02d - %s.opus' "$db_track_number" "$safe_title")"
+                actual_path="$(realpath "$file")"
+
+                if [[ "$actual_path" != "$expected_path" ]]; then
+                    return 0
+                fi
+                ;;
+            *)
+                return 0
+                ;;
+        esac
+    done < <(find "$dir" -maxdepth 1 -type f -name '*.opus' -print0)
+
+    return 1
+}
+
+main() {
+    echo "[INFO] Music root: $MUSIC_ROOT"
+    echo "[INFO] Database:   $DB"
+    echo "[INFO] Queue file: $QUEUE_FILE"
+    echo "[INFO] Starting scan..."
+
+    local artist_dir
+    local album_dir
+    local artist_name
+    local count=0
+
+    need_cmd ffprobe
+    need_cmd jq
+    need_cmd sqlite3
+    [[ -d "$MUSIC_ROOT" ]] || { echo "Music root not found: $MUSIC_ROOT" >&2; exit 1; }
+    [[ -f "$DB" ]] || { echo "Database not found: $DB" >&2; exit 1; }
+
+    : > "$QUEUE_FILE"
+
+    while IFS= read -r -d '' artist_dir; do
+        artist_name="$(basename "$artist_dir")"
+        echo "[ARTIST] $artist_name"
+
+
+        while IFS= read -r -d '' album_dir; do
+            echo "  [CHECK] $(basename "$album_dir")"
+
+            if find "$album_dir" -maxdepth 1 -type f -name '*.opus' | grep -q .; then
+                if album_has_problems "$album_dir"; then
+                    printf '%s|%s\n' "$artist_name" "$(realpath "$album_dir")" >> "$QUEUE_FILE"
+                    echo "  [PROBLEM] $(basename "$album_dir")"
+
+                    count=$((count + 1))
+                fi
+            fi
+        done < <(find "$artist_dir" -mindepth 1 -maxdepth 1 -type d -print0)
+
+    done < <(find "$MUSIC_ROOT" -mindepth 1 -maxdepth 1 -type d -print0)
+
+    echo "[DONE] Wrote $count problem album(s) to:"
+    echo "  $QUEUE_FILE"
+}
+
+main "$@"
+```
+
+## File: test.txt
+```
+playlist_id                                title                                                        playlist_count  raw_track_rows  missing_count
+-----------------------------------------  -----------------------------------------------------------  --------------  --------------  -------------
+OLAK5uy_lScsDKDTMLRU739uuA1pVp1MYCQP94PI4  Album - Anthology                                            36              8               28           
+OLAK5uy_k6DQIzfcQ94K-SZ2nlQicUOafxFeTCRaQ  Album - The Endless River                                    18              0               18           
+OLAK5uy_kzeFzqprHkQM8-VhF8ZfdnXbXa90yoyvM  Album - Nothing's Shocking                                   11              6               5            
+OLAK5uy_l0Nk0p9e2YptXqZz0MeGG13yGijONsKyk  Album - Legacy                                               116             112             4            
+PLLIRtkuwE0TseYzsI4N-AEwNokkIx9jFy         Bryan Adams - “Classic Pt. II” (Full Album)                  53              49              4            
+OLAK5uy_lhNc2Lur7AwLhM-PTQ3D5dCECGz4mhT8Q  Album - Star Time                                            71              68              3            
+OLAK5uy_nEbMw9FToP5riZ-fOhZbRnG8NnFgZFBP8  Album - Honk (Deluxe)                                        47              45              2            
+OLAK5uy_k5TQ1P3EgIgG3ZA0Qqjr2-YKhoV3Awkks  Album - John Lennon in Jazz (A Jazz Tribute to John Lennon)  17              15              2            
+OLAK5uy_lIzq3mtJrIEo2RsGP8sJ6AXWYZBXsd84k  Album - Pretenders II                                        12              10              2            
+OLAK5uy_ms4gaa32_AAiAZZNr0t8mekuDtkaHq6q4  Album - The Bottom Line 1979 (live)                          12              10              2            
+OLAK5uy_m6Eb8Tmj_vCs0Gl3_-4IQiSAyVyWRFBU8  Album - 30 Greatest Hits                                     30              29              1            
+OLAK5uy_k3eeaTNdPpwG8mFKNSNhNhX4RNAa-55nc  Album - Danzig                                               10              9               1            
+OLAK5uy_lETvxzRtORYQtaEiNU3qfsWcprSps9_Ec  Album - Down Every Road 1962-1994                            100             99              1            
+OLAK5uy_nx4LqjNrBbNQF86kPPO2VMw_mGgg9oF9c  Album - Moontan (Remastered & Expanded)                      21              20              1            
+OLAK5uy_mPOpG9nPewSF2Lwni-YSc8UX7dkERtzT0  Album - No Depression                                        19              18              1            
+OLAK5uy_n9WUTB_4OQrdWpYLJE6XEWZi9UswQjD7E  Album - Plastic Surgery Disasters/In God We Trust, Inc.      22              21              1            
+OLAK5uy_mT4_wj5w5pfWHUCiv3sW_vGWaIydqurM4  Album - Portrait of Yo-Yo Ma                                 13              12              1            
+OLAK5uy_mghP0aAiAdau-mMijnbWpGx8upiisA39c  Album - Static Age                                           17              16              1            
+OLAK5uy_mnQmwmdTbuQRCxN6NpUB9VNJl9B1ZEJ6c  Album - The Very Best Of Marvin Gaye                         22              21              1
+```
+
+## File: menu
+```
+#!/usr/bin/env bash
+# THIS IS A TEST
+# DESC: Main menu for ytplm
+# TAGS: bash, menu, ytplm
+
+set -euo pipefail
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+cd "$SCRIPT_DIR"
+
+source "lib/config.sh"
+source "lib/bootstrap.sh"
+source "lib/common.sh"
+
+ensure_environment || exit $?
+
+declare -a MENU_ORDER=()
+declare -A MENU_LABELS=()
+declare -A MENU_FUNCS=()
+
+register_menu_item() {
+    local key="$1"
+    local label="$2"
+    local func="$3"
+
+    MENU_ORDER+=("$key")
+    MENU_LABELS["$key"]="$label"
+    MENU_FUNCS["$key"]="$func"
+}
+
+count_available_playlists() {
+    awk '
+        /^[[:space:]]*$/ { next }
+        /^[[:space:]]*#/ { next }
+        { count++ }
+        END { print count + 0 }
+    ' "$PLAYLIST_FILE" 2>/dev/null
+}
+
+has_metadata_inconsistencies() {
+    sqlite3 "$DB" "
+        SELECT 1
+        FROM tracks
+        WHERE artist IS NOT NULL
+          AND artist != ''
+          AND album IS NOT NULL
+          AND album != ''
+        GROUP BY playlist_id
+        HAVING COUNT(DISTINCT artist) > 1
+            OR COUNT(DISTINCT album) > 1
+        LIMIT 1;
+    "
+}
+
+build_menu() {
+    MENU_ORDER=()
+    MENU_LABELS=()
+    MENU_FUNCS=()
+
+    register_menu_item "1" "Fetch and update playlist metadata" "run_fetch_metadata"
+
+    if [[ "$(has_metadata_inconsistencies)" == "1" ]]; then
+        register_menu_item "2" "Normalize playlist artist/album metadata (inconsistencies found)" "run_normalize"
+    else
+        register_menu_item "2" "Normalize playlist artist/album metadata" "run_normalize"
+    fi
+
+    register_menu_item "3" "Download tracks with metadata tagging" "run_download"
+    register_menu_item "4" "Fetch metadata, then download ready playlists" "run_fetch_and_download_ready"
+}
+
+show_main_menu() {
+    local key
+    local label
+
+    build_menu
+
+    echo -e "${CYAN}=== YouTube Music Playlist Manager ===${RESET}"
+
+    for key in "${MENU_ORDER[@]}"; do
+        label="${MENU_LABELS[$key]}"
+
+        if [[ "$key" == "2" && "$label" == *"(inconsistencies found)"* ]]; then
+            echo -e "${RED}${key}) ${label}${RESET}"
+        else
+            echo -e "${GREEN}${key})${RESET} ${label}"
+        fi
+    done
+
+    echo -e "${GREEN}0)${RESET} Exit"
+    echo
+}
+
+run_fetch_metadata() {
+	clear
+    local playlist_count
+
+    echo -e "${CYAN}=== Fetch and Update Playlist Metadata ===${RESET}"
+    echo
+
+    playlist_count="$(count_available_playlists)"
+
+    if [[ "$playlist_count" -eq 0 ]]; then
+        echo -e "${RED}No available playlists${RESET}"
+        echo
+        return 0
+    fi
+
+    ./get-metadata.sh -f "$PLAYLIST_FILE"
+    echo
+    return 0
+}
+
+run_normalize() {
+	clear
+    ./normalize.sh
+    echo
+    return 0
+}
+
+run_download() {
+	clear
+    echo -e "${CYAN}=== Download Tracks ===${RESET}"
+    echo
+    ./download.sh
+    echo
+    return 0
+}
+
+run_fetch_and_download_ready() {
+	clear
+    local playlist_count
+    local metadata_status=0
+
+    echo -e "${CYAN}=== Fetch Metadata and Download Ready Playlists ===${RESET}"
+    echo
+
+    playlist_count="$(count_available_playlists)"
+
+    if [[ "$playlist_count" -eq 0 ]]; then
+        echo -e "${RED}No available playlists${RESET}"
+        echo
+        return 0
+    fi
+
+    if ./get-metadata.sh -f "$PLAYLIST_FILE"; then
+        metadata_status=0
+    else
+        metadata_status=$?
+    fi
+
+    echo
+
+    if [[ "$metadata_status" -ne 0 ]]; then
+        echo -e "${RED}Metadata fetch failed. Skipping download step.${RESET}"
+        echo
+        return 0
+    fi
+
+    ./download.sh --all
+    echo
+    return 0
+}
+
+dispatch_menu_choice() {
+    local choice="$1"
+    local func="${MENU_FUNCS[$choice]:-}"
+
+    if [[ -n "$func" ]]; then
+        "$func"
+        return 0
+    fi
+
+    return 1
+}
+
+main() {
+    local option
+
+    while true; do
+        show_main_menu
+        read -rp "Choose an option: " option
+
+        case "$option" in
+            0|q|"")
+                echo -e "${YELLOW}Exiting...${RESET}"
+                break
+                ;;
+        esac
+
+        if ! dispatch_menu_choice "$option"; then
+            echo -e "${RED}Invalid option.${RESET}"
+            sleep 1
+        fi
+    done
+}
+
+main "$@"
+```
